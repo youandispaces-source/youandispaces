@@ -39,6 +39,11 @@ window.PORTFOLIO_IMAGES = {
       title: 'Bespoke Dining Collection',
       subtitle: 'Custom Furniture'
     },
+     {
+      src: './images/dining.jpg',
+      title: '2nd Dining Collection',
+      subtitle: 'Custom Furniture'
+    },
    
   ]
 };
