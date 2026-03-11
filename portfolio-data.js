@@ -1,0 +1,45 @@
+// Simple configuration file for portfolio images.
+// Non-technical users only need to:
+// 1. Upload image files into the "images" folder (or subfolders).
+// 2. Add an entry here with the correct relative path.
+
+window.PORTFOLIO_IMAGES = {
+  residential: [
+    {
+      src: './images/bedroom.jpg',
+      title: 'Luxurious Bedroom Suite',
+      subtitle: 'Residential Design'
+    },
+    {
+      src: './images/modern.jpg',
+      title: 'Modern Living Space',
+      subtitle: 'Residential Design'
+    },
+    {
+      src: './images/kitchen.jpg',
+      title: 'Contemporary Kitchen',
+      subtitle: 'Residential Design'
+    }
+  ],
+  commercial: [
+    {
+      src: './images/workspace.jpg',
+      title: 'Collaborative Workspace',
+      subtitle: 'Commercial Design'
+    },
+    {
+      src: './images/luxuary.jpg',
+      title: 'Luxury Retail Experience',
+      subtitle: 'Commercial Design'
+    }
+  ],
+  furniture: [
+    {
+      src: './images/dining.jpg',
+      title: 'Bespoke Dining Collection',
+      subtitle: 'Custom Furniture'
+    },
+   
+  ]
+};
+

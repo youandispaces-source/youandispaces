@@ -1004,91 +1004,8 @@
                   data-filter="furniture">Custom Furniture</button>
               </div>
 
-              <!-- Portfolio Grid -->
+              <!-- Portfolio Grid (items are injected from portfolio-data.js) -->
               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
-                <!-- Portfolio Item 1 -->
-                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="./images/bedroom.jpg" alt="Contemporary bedroom design with workspace"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">Luxurious Bedroom Suite</h3>
-                      <p class="text-white/80">Residential Design</p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Portfolio Item 2 -->
-                <div class="portfolio-item commercial cursor-pointer group" data-category="commercial">
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="./images/workspace.jpg" alt="Modern collaborative workspace design"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">Collaborative Workspace</h3>
-                      <p class="text-white/80">Commercial Design</p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Portfolio Item 3 -->
-                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="./images/modern.jpg" alt="Elegant living room design with natural light"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">Modern Living Space</h3>
-                      <p class="text-white/80">Residential Design</p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Portfolio Item 4 -->
-                <div class="portfolio-item commercial cursor-pointer group" data-category="commercial">
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="./images/luxuary.jpg" alt="High-end retail space design"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">Luxury Retail Experience</h3>
-                      <p class="text-white/80">Commercial Design</p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Portfolio Item 5 -->
-                <div class="portfolio-item furniture cursor-pointer group" data-category="furniture">
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="./images/dining.jpg" alt="Custom designed dining table"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">Bespoke Dining Collection</h3>
-                      <p class="text-white/80">Custom Furniture</p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Portfolio Item 6 -->
-                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="./images/kitchen.jpg" alt="Minimalist kitchen design with island"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">Contemporary Kitchen</h3>
-                      <p class="text-white/80">Residential Design</p>
-                    </div>
-                  </div>
-                </div>
               </div>
 
               <!-- Load More Button -->
@@ -1178,24 +1095,18 @@
             </div>
           </section>
 
-          <!-- Portfolio JavaScript -->
+          <!-- Portfolio JavaScript (uses portfolio-data.js config) -->
+          <script src="./portfolio-data.js"></script>
           <script>
             document.addEventListener('DOMContentLoaded', function () {
-              // Get DOM elements
               const filterButtons = document.querySelectorAll('.filter-btn');
-              const portfolioItems = document.querySelectorAll('.portfolio-item');
-              const loadMoreButton = document.getElementById('load-more');
+              const portfolioGrid = document.getElementById('portfolio-grid');
               const modal = document.getElementById('project-modal');
               const modalClose = document.getElementById('modal-close');
               const modalOverlay = document.querySelector('.modal-overlay');
               const nextProjectButton = document.getElementById('next-project');
 
-              // Initial items to show
-              const initialItemsToShow = 6;
-              let currentItemsShown = initialItemsToShow;
-              const itemsPerLoad = 3;
-
-              // Sample project data (would come from a database in a real application)
+              // Basic project info used inside modal
               const projectData = [
                 {
                   id: 1,
@@ -1205,8 +1116,7 @@
                   location: "Pune, India",
                   area: "450 sq. ft.",
                   year: "2023",
-                  description: "A beautifully designed bedroom suite that combines luxury and comfort. Custom-designed furniture pieces and thoughtful lighting create a serene atmosphere.",
-                  gallery: ["#", "#", "#", "#"]
+                  description: "A beautifully designed bedroom suite that combines luxury and comfort. Custom-designed furniture pieces and thoughtful lighting create a serene atmosphere."
                 },
                 {
                   id: 2,
@@ -1216,103 +1126,137 @@
                   location: "Mumbai, India",
                   area: "2800 sq. ft.",
                   year: "2022",
-                  description: "A modern workspace designed to foster creativity and collaboration. The open layout with strategic private areas balances team interaction and focused work.",
-                  gallery: ["#", "#", "#", "#"]
-                },
-                // Additional project data would follow the same pattern
+                  description: "A modern workspace designed to foster creativity and collaboration. The open layout with strategic private areas balances team interaction and focused work."
+                }
               ];
 
-              // Filter functionality
-              filterButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                  // Remove active class from all buttons
-                  filterButtons.forEach(btn => btn.classList.remove('active', 'bg-red-600', 'text-white'));
-                  filterButtons.forEach(btn => btn.classList.add('text-red-600', 'bg-transparent'));
+              // Build flat list from window.PORTFOLIO_IMAGES
+              let allPortfolioItems = [];
+              if (window.PORTFOLIO_IMAGES) {
+                Object.keys(window.PORTFOLIO_IMAGES).forEach((category) => {
+                  const items = window.PORTFOLIO_IMAGES[category] || [];
+                  items.forEach((item) => {
+                    allPortfolioItems.push({
+                      src: item.src,
+                      title: item.title,
+                      subtitle: item.subtitle,
+                      category
+                    });
+                  });
+                });
+              }
 
-                  // Add active class to clicked button
+              function createPortfolioItemElement(item, index) {
+                const wrapper = document.createElement('div');
+                wrapper.className = `portfolio-item ${item.category} cursor-pointer group`;
+                wrapper.setAttribute('data-category', item.category);
+
+                wrapper.innerHTML = `
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="${item.src}" alt="${item.title}"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">${item.title}</h3>
+                      <p class="text-white/80">${item.subtitle}</p>
+                    </div>
+                  </div>
+                `;
+
+                wrapper.addEventListener('click', () => {
+                  const projectId = (index % projectData.length) + 1;
+                  openModal(projectId);
+                });
+
+                return wrapper;
+              }
+
+              function renderPortfolioItems(filterValue) {
+                portfolioGrid.innerHTML = '';
+
+                const itemsToShow =
+                  !filterValue || filterValue === 'all'
+                    ? allPortfolioItems
+                    : allPortfolioItems.filter(
+                        (item) => item.category === filterValue
+                      );
+
+                itemsToShow.forEach((item, index) => {
+                  const el = createPortfolioItemElement(item, index);
+                  portfolioGrid.appendChild(el);
+                });
+              }
+
+              // Filter buttons
+              filterButtons.forEach((button) => {
+                button.addEventListener('click', () => {
+                  filterButtons.forEach((btn) =>
+                    btn.classList.remove('active', 'bg-red-600', 'text-white')
+                  );
+                  filterButtons.forEach((btn) =>
+                    btn.classList.add('text-red-600', 'bg-transparent')
+                  );
+
                   button.classList.add('active', 'bg-red-600', 'text-white');
                   button.classList.remove('text-red-600', 'bg-transparent');
 
                   const filterValue = button.getAttribute('data-filter');
-
-                  // Show/hide items based on filter
-                  portfolioItems.forEach(item => {
-                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
-                      item.style.display = 'block';
-                    } else {
-                      item.style.display = 'none';
-                    }
-                  });
+                  renderPortfolioItems(filterValue);
                 });
-              });
-
-              // Load More functionality
-              loadMoreButton.addEventListener('click', function () {
-                // Logic to show more items would go here
-                // For demonstration purposes, we'll just console log
-                console.log('Load more clicked');
-
-                // Hide load more button when no more items to load
-                // loadMoreButton.style.display = 'none';
               });
 
               // Modal functionality
               function openModal(projectId) {
-                // Get project data by ID
-                const project = projectData.find(p => p.id === projectId) || projectData[0];
+                const project =
+                  projectData.find((p) => p.id === projectId) || projectData[0];
 
-                // Populate modal with project data
-                document.getElementById('modal-title').textContent = project.title;
-                document.getElementById('modal-category').textContent = project.category;
-                document.getElementById('modal-client').textContent = project.client;
-                document.getElementById('modal-location').textContent = project.location;
-                document.getElementById('modal-area').textContent = project.area;
-                document.getElementById('modal-year').textContent = project.year;
-                document.getElementById('modal-description').textContent = project.description;
+                document.getElementById('modal-title').textContent =
+                  project.title;
+                document.getElementById('modal-category').textContent =
+                  project.category;
+                document.getElementById('modal-client').textContent =
+                  project.client;
+                document.getElementById('modal-location').textContent =
+                  project.location;
+                document.getElementById('modal-area').textContent =
+                  project.area;
+                document.getElementById('modal-year').textContent =
+                  project.year;
+                document.getElementById('modal-description').textContent =
+                  project.description;
 
-                // Show modal
                 modal.classList.remove('hidden');
-                document.body.style.overflow = 'hidden'; // Prevent body scrolling
-
-                // Set focus on modal container for accessibility
+                document.body.style.overflow = 'hidden';
                 modal.querySelector('.modal-container').focus();
               }
 
               function closeModal() {
                 modal.classList.add('hidden');
-                document.body.style.overflow = ''; // Restore body scrolling
+                document.body.style.overflow = '';
               }
 
-
-              portfolioItems.forEach((item, index) => {
-                item.addEventListener('click', () => {
-                  openModal(index + 1);
-                });
-              });
-
-
               modalClose.addEventListener('click', closeModal);
-
-              // Close modal when clicking overlay
               modalOverlay.addEventListener('click', closeModal);
 
-              // Close modal on ESC key press
               document.addEventListener('keydown', function (event) {
                 if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
                   closeModal();
                 }
               });
 
-              // Prevent click inside modal from closing it
-              modal.querySelector('.modal-container').addEventListener('click', function (event) {
-                event.stopPropagation();
-              });
+              modal
+                .querySelector('.modal-container')
+                .addEventListener('click', function (event) {
+                  event.stopPropagation();
+                });
 
-              // Next project button functionality
               nextProjectButton.addEventListener('click', function () {
-                // Logic to show next project would go here
                 console.log('Next project clicked');
               });
+
+              // Initial render (all items)
+              renderPortfolioItems('all');
             });
           </script>
         </div>
@@ -2784,30 +2728,9 @@
           </div>
 
           <!-- Cookie Consent Banner -->
-          <div id="cookie-banner"
-            class="fixed bottom-0 left-0 right-0 bg-neutral-800 p-4 flex flex-col sm:flex-row items-center justify-between z-50 transform translate-y-full transition-transform duration-300 shadow-lg"
-            aria-hidden="true">
-            <div class="flex-1 mb-4 sm:mb-0 sm:mr-8">
-              <p class="text-sm text-neutral-300">
-                We use cookies to enhance your experience. By continuing to visit this site you agree to our use of
-                cookies.
-                <a href="#" class="text-red-400 hover:text-red-300">Learn more</a>
-              </p>
-            </div>
-            <div class="flex flex-shrink-0 gap-3">
-              <button id="reject-cookies"
-                class="px-4 py-2 bg-neutral-700 text-white rounded-lg hover:bg-neutral-600 transition-colors text-sm">
-                Reject All
-              </button>
-              <button id="accept-cookies"
-                class="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors text-sm">
-                Accept All
-              </button>
-            </div>
-          </div>
         </footer>
 
-        <!-- JavaScript for Footer Functionality -->
+        <!-- JavaScript for Footer Functionality (newsletter + scroll-to-top only) -->
         <script>
           document.addEventListener('DOMContentLoaded', function () {
             // Newsletter Form
@@ -2815,11 +2738,6 @@
 
             // Scroll to Top functionality
             const scrollToTopBtn = document.getElementById('scroll-to-top');
-
-            // Cookie Banner
-            const cookieBanner = document.getElementById('cookie-banner');
-            const acceptCookiesBtn = document.getElementById('accept-cookies');
-            const rejectCookiesBtn = document.getElementById('reject-cookies');
 
             // Newsletter Form Submission
             if (newsletterForm) {
@@ -2830,12 +2748,10 @@
                 const submitBtn = newsletterForm.querySelector('button[type="submit"]');
 
                 if (emailInput.value && isValidEmail(emailInput.value)) {
-                  // In a real application, you would send this to your server
                   const originalBtnText = submitBtn.textContent;
                   submitBtn.textContent = 'Subscribed!';
                   submitBtn.disabled = true;
 
-                  // Reset form after 2 seconds
                   setTimeout(() => {
                     submitBtn.textContent = originalBtnText;
                     submitBtn.disabled = false;
@@ -2847,7 +2763,6 @@
 
             // Scroll to Top Button
             if (scrollToTopBtn) {
-              // Show/hide button based on scroll position
               window.addEventListener('scroll', function () {
                 if (window.pageYOffset > 300) {
                   scrollToTopBtn.classList.add('opacity-100');
@@ -2858,53 +2773,12 @@
                 }
               });
 
-              // Scroll to top when clicked
               scrollToTopBtn.addEventListener('click', function () {
                 window.scrollTo({
                   top: 0,
                   behavior: 'smooth'
                 });
               });
-            }
-
-            // Cookie Banner Functionality
-            if (cookieBanner) {
-              // Check if user has already made a choice
-              const cookieConsent = localStorage.getItem('cookieConsent');
-
-              if (!cookieConsent) {
-                // Show cookie banner after 2 seconds
-                setTimeout(() => {
-                  cookieBanner.classList.remove('translate-y-full');
-                  cookieBanner.setAttribute('aria-hidden', 'false');
-                }, 2000);
-              }
-
-              // Accept Cookies
-              if (acceptCookiesBtn) {
-                acceptCookiesBtn.addEventListener('click', function () {
-                  localStorage.setItem('cookieConsent', 'accepted');
-                  hideCookieBanner();
-                });
-              }
-
-              // Reject Cookies
-              if (rejectCookiesBtn) {
-                rejectCookiesBtn.addEventListener('click', function () {
-                  localStorage.setItem('cookieConsent', 'rejected');
-                  hideCookieBanner();
-                });
-              }
-
-              // Function to hide cookie banner
-              function hideCookieBanner() {
-                cookieBanner.classList.add('translate-y-full');
-
-                // After transition finishes, set aria-hidden
-                setTimeout(() => {
-                  cookieBanner.setAttribute('aria-hidden', 'true');
-                }, 300);
-              }
             }
 
             // Helper function to validate email
