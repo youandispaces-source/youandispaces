@@ -1,2 +1,2 @@
 # youandispaces
-You and I soaces website
+You and I spaces website
