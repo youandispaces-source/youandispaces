@@ -8,17 +8,17 @@ window.PORTFOLIO_IMAGES = {
     {
       src: './images/bedroom.jpg',
       title: 'Luxurious Bedroom Suite',
-      subtitle: 'Residential Design'
+      subtitle: 'Residential Designs'
     },
     {
       src: './images/modern.jpg',
       title: 'Modern Living Space',
-      subtitle: 'Residential Design'
+      subtitle: 'Residential Designs'
     },
     {
       src: './images/kitchen.jpg',
       title: 'Contemporary Kitchen',
-      subtitle: 'Residential Design'
+      subtitle: 'Residential Designs'
     }
   ],
   commercial: [
