@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/about-us",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

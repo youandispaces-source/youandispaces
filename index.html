@@ -1,0 +1,2926 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="description"
+    content="Premium residential and commercial interior design services in Pune. U & I Spaces combines creativity, luxury, and functionality for sophisticated living and working spaces.">
+  <meta name="theme-color" content="#ffffff">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="robots" content="index, follow">
+
+
+  <!-- Preload critical resources -->
+  <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" as="style">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet"
+    as="style">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style">
+
+  <!-- Alpine.js - Load first -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.3/cdn.min.js"></script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+
+  <!-- Critical CSS -->
+  <style>
+    /* Critical styles that prevent layout shift */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Lexend", sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: "DM Sans", sans-serif;
+    }
+
+    /* Add any other critical styles here */
+  </style>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <title>U & I Spaces </title>
+  <!-- SEO Description -->
+  <meta name="description"
+    content="Premium residential and commercial interior design services in Pune. U &amp; I Spaces combines creativity, luxury, and functionality for sophisticated living and working spaces.">
+
+  <!-- Performance optimization: Preload critical resources -->
+  <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+
+  <!-- Header Scripts -->
+  <script id="header-scripts">
+    // This script tag will be replaced with actual scripts.head content
+    if (window.scripts && window.scripts.head) {
+      document.getElementById('header-scripts').outerHTML = window.scripts.head;
+    }
+  </script>
+
+  <!-- Core CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // render the settings object
+    //console.log('settings', [object Object]);
+    document.addEventListener('DOMContentLoaded', function () {
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                DEFAULT: '#F5F5F5',
+                50: '#f8f8f8',
+                100: '#e8e8e8',
+                200: '#d3d3d3',
+                300: '#a3a3a3',
+                400: '#737373',
+                500: '#525252',
+                600: '#404040',
+                700: '#262626',
+                800: '#171717',
+                900: '#0a0a0a',
+                950: '#030303',
+              },
+              secondary: {
+                DEFAULT: '#333333',
+                50: '#f8f8f8',
+                100: '#e8e8e8',
+                200: '#d3d3d3',
+                300: '#a3a3a3',
+                400: '#737373',
+                500: '#525252',
+                600: '#404040',
+                700: '#262626',
+                800: '#171717',
+                900: '#0a0a0a',
+                950: '#030303',
+              },
+              accent: {
+                DEFAULT: '',
+                50: '#f8f8f8',
+                100: '#e8e8e8',
+                200: '#d3d3d3',
+                300: '#a3a3a3',
+                400: '#737373',
+                500: '#525252',
+                600: '#404040',
+                700: '#262626',
+                800: '#171717',
+                900: '#0a0a0a',
+                950: '#030303',
+              },
+            },
+            fontFamily: {
+              sans: ['DM Sans', 'Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Helvetica Neue', 'Arial', 'sans-serif'],
+              heading: ['Lexend', 'Inter', 'system-ui', 'sans-serif'],
+              body: ['Lexend', 'Inter', 'system-ui', 'sans-serif'],
+            },
+            spacing: {
+              '18': '4.5rem',
+              '22': '5.5rem',
+              '30': '7.5rem',
+            },
+            maxWidth: {
+              '8xl': '88rem',
+              '9xl': '96rem',
+            },
+            aspectRatio: {
+              'portrait': '3/4',
+              'landscape': '4/3',
+              'ultrawide': '21/9',
+            },
+          },
+        },
+        variants: {
+          extend: {
+            opacity: ['disabled'],
+            cursor: ['disabled'],
+            backgroundColor: ['active', 'disabled'],
+            textColor: ['active', 'disabled'],
+          },
+        },
+      }
+    });
+  </script>
+
+  <!-- Utilities and Components -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/3.45.1/apexcharts.min.js"></script>
+
+  <!-- Optimized Font Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Dynamic Meta Tags -->
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="robots" content="">
+  <meta name="google-site-verification" content="">
+  <meta name="baidu-verification" content="">
+  <meta name="yandex-verification" content="">
+  <meta name="bing-verification" content="">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="U &amp; I Spaces Interior Design">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="">
+
+
+  <!-- Font Links -->
+
+  <link rel="icon" type="image/x-icon" href="">
+
+  <style>
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: DM Sans, Inter, system-ui, sans-serif;
+    }
+
+    body {
+      font-family: Lexend, Inter, system-ui, sans-serif;
+    }
+  </style>
+</head>
+
+<body class="antialiased text-gray-800 min-h-screen flex flex-col">
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black">
+    Skip to main content
+  </a>
+
+  <!-- Main content area -->
+  <main id="main-content" class="flex-1 relative h-full">
+    <div id="RolloutPageContent">
+      <element id="9d52c61a-0d3d-4eb1-b38f-f562d224a408" data-section-id="9d52c61a-0d3d-4eb1-b38f-f562d224a408">
+
+
+        <div id="root">
+          <header id="header" class="w-full fixed top-0 z-50 bg-white backdrop-blur-sm shadow-sm">
+            <!-- Top banner with contact info -->
+            <div class="bg-red-600 text-white py-1 sm:py-2 text-sm">
+              <div
+                class="container mx-auto px-4 flex flex-col sm:flex-row justify-center items-center space-y-1 sm:space-y-0 sm:space-x-6 text-center sm:text-left">
+
+                <!-- Hidden on mobile -->
+                <span class="hidden sm:flex items-center">
+                  <i class="fas fa-phone-alt mr-2"></i>
+                  <span>Call for a free consultation:</span>
+                </span>
+
+                <a href="tel:+919876543210" class="flex items-center justify-center hover:text-gray-200">
+                  <i class="fas fa-phone-alt mr-2 sm:hidden"></i> <!-- Show icon on mobile -->
+                  <span>9822622667 / 9822622668</span>
+                </a>
+
+                <a href="mailto:youandispaces@gmail.com" class="flex items-center justify-center hover:text-gray-200">
+                  <i class="fas fa-envelope mr-2"></i>
+                  <span>youandispaces@gmail.com</span>
+                </a>
+
+              </div>
+            </div>
+
+
+
+            <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+              <div class="flex items-center space-x-2">
+                <!-- Logo Icon -->
+                <img src="./images/logo.png" alt="Logo Icon" class="h-24 w-auto">
+
+                <!-- Logo Name -->
+                <!-- <img src="./images/logoname.png" alt="Logo Text" class="h-6 w-auto md:h-8"> -->
+              </div>
+
+
+              <!-- Desktop Navigation -->
+              <ul class="hidden md:flex space-x-6 items-center">
+                <li><a href="#hero" class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Home</a>
+                </li>
+                <li><a href="#about"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">About</a></li>
+                <li><a href="#services"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Services</a></li>
+                <li><a href="#portfolio"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Portfolio</a></li>
+                <li><a href="#process"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Process</a></li>
+                <li><a href="#testimonials"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Testimonials</a></li>
+                    <li><a href="#whyu&i"
+                      class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Why U&I
+                    </a></li>
+                <li><a href="#contact"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Contact</a></li>
+                <li><a href="#quote-form"
+                    class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition-colors duration-300">Get
+                    a Quote</a></li>
+              </ul>
+
+              <!-- Mobile Navigation Button -->
+              <button id="mobile-menu-button" class="md:hidden flex items-center" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="mobile-menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-neutral-800" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+              </button>
+
+              <!-- Mobile Navigation Menu -->
+              <div id="mobile-menu" class="fixed inset-0 bg-white z-50 flex flex-col pt-20 px-4 hidden">
+                <button id="close-menu-button" class="absolute top-4 right-4" aria-label="Close navigation menu">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-neutral-800" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+                <ul class="flex flex-col space-y-4 bg-white p-4 rounded-md shadow-md">
+                  <li><a href="#hero" class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Home</a>
+                  </li>
+                  <li><a href="#about" class="text-neutral-800 text-md block py-2 border-b border-neutral-100">About</a>
+                  </li>
+                  <li><a href="#services"
+                      class="text-neutral-800 xlxt-md block py-2 border-b border-neutral-100">Services</a></li>
+                  <li><a href="#portfolio"
+                      class="text-neuxlal-800 text-md block py-2 border-b border-neutral-100">Portfolio</a></li>
+                  <li><a href="#process"
+                      class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Process</a></li>
+                  <li><a href="#testimonials"
+                      class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Testimonials</a></li>
+                      <li><a href="#whyu&i"
+                        class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Why U&I
+                      </a></li>
+                  <li><a href="#contact"
+                      class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Contact</a></li>
+                  <li class="text-center"><a href="#quote-form"
+                      class="bg-red-600 text-white text-md block py-3 text-center rounded">Get a
+                      Quote</a></li>
+                </ul>
+              </div>
+            </nav>
+
+            <script>
+              document.addEventListener('DOMContentLoaded', () => {
+                const mobileMenuButton = document.getElementById('mobile-menu-button');
+                const closeMenuButton = document.getElementById('close-menu-button');
+                const mobileMenu = document.getElementById('mobile-menu');
+                const body = document.body;
+
+                function openMobileMenu() {
+                  mobileMenu.classList.remove('hidden');
+                  mobileMenuButton.setAttribute('aria-expanded', 'true');
+                  body.style.overflow = 'hidden';
+
+                  // Set focus trap
+                  mobileMenu.focus();
+                  document.addEventListener('keydown', handleEscKey);
+                }
+
+                function closeMobileMenu() {
+                  mobileMenu.classList.add('hidden');
+                  mobileMenuButton.setAttribute('aria-expanded', 'false');
+                  body.style.overflow = '';
+
+                  // Remove focus trap
+                  mobileMenuButton.focus();
+                  document.removeEventListener('keydown', handleEscKey);
+                }
+
+                function handleEscKey(e) {
+                  if (e.key === 'Escape') {
+                    closeMobileMenu();
+                  }
+                }
+
+                mobileMenuButton.addEventListener('click', openMobileMenu);
+                closeMenuButton.addEventListener('click', closeMobileMenu);
+
+                // Close mobile menu when clicking on a link
+                const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+                mobileMenuLinks.forEach(link => {
+                  link.addEventListener('click', closeMobileMenu);
+                });
+              });
+            </script>
+          </header>
+        </div>
+
+      </element>
+      <element id="4c3abca8-91dc-4f78-9ca6-741bc29e635e" data-section-id="4c3abca8-91dc-4f78-9ca6-741bc29e635e">
+
+
+        <div id="root">
+          <section id="hero" class="relative min-h-screen flex items-center overflow-hidden pt-32 pb-20">
+            <!-- Background image with overlay -->
+            <div class="absolute inset-0 z-0">
+              <img src="./images/bg.jpg" alt="person standing near the stairs"
+                onerror="this.onerror=null; this.src='https://placehold.co/1200x800'" width="5066" height="3377"
+                class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-r from-neutral-900/90 to-neutral-900/70"></div>
+            </div>
+
+            <!-- Hero content -->
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-20">
+              <div class="max-w-3xl mx-auto text-center">
+                <div class="overflow-hidden mb-4">
+                  <span
+                    class="inline-block text-red-500 font-semibold text-lg mb-3 transform translate-y-0 opacity-100 transition-all duration-1000 ease-out"
+                    id="hero-subtitle">INTERIOR DESIGN EXCELLENCE</span>
+                </div>
+
+                <div class="overflow-hidden mb-6">
+                  <h1
+                    class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 transform translate-y-0 opacity-100 transition-all duration-1000 delay-300 ease-out leading-tight"
+                    id="hero-title">Designing Spaces<br>Elevating <span class="text-red-500">Lives</span></h1>
+                </div>
+
+                <div class="overflow-hidden mb-8">
+                  <p class="text-lg md:text-xl text-neutral-200 mb-8 transform translate-y-0 opacity-100 transition-all duration-1000 delay-600 ease-out max-w-2xl mx-auto"
+                    id="hero-description">
+                    Discover custom-designed interiors that embody your unique style, personality, and needs. From
+                    initial concept to flawless execution, we transform your dream spaces into reality with expert
+                    craftsmanship and attention to detail.
+                  </p>
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center transform translate-y-0 opacity-100 transition-all duration-1000 delay-900 ease-out mb-16"
+                  id="hero-buttons">
+                  <a href="#portfolio"
+                    class="px-8 py-4 bg-red-600 text-white font-medium rounded-lg hover:bg-red-600 transition-all duration-300 text-center shadow-lg hover:shadow-xl hover:-translate-y-1">View
+                    Our Work</a>
+                  <a href="#contact"
+                    class="px-8 py-4 bg-transparent border-2 border-white text-white font-medium rounded-lg hover:bg-white/10 transition-all duration-300 text-center shadow-lg hover:shadow-xl hover:-translate-y-1">Get
+                    a Quote</a>
+                </div>
+
+                <!-- Stats/Features section -->
+                <div
+                  class="bg-white/10 backdrop-blur-md py-8 px-4 rounded-2xl transform translate-y-0 opacity-100 transition-all duration-1000 delay-1200 ease-out shadow-xl"
+                  id="hero-stats">
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="flex flex-col items-center text-center">
+                      <div class="text-red-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
+                          stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                      </div>
+                      <div>
+                        <h3 class="text-white text-md font-bold mb-2">Quick Turnaround</h3>
+                        <p class="text-neutral-200">Efficient project completion</p>
+                      </div>
+                    </div>
+                    <div class="flex flex-col items-center text-center">
+                      <div class="text-red-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
+                          stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                      </div>
+                      <div>
+                        <h3 class="text-white text-md font-bold mb-2">Quality Assurance</h3>
+                        <p class="text-neutral-200">Premium materials & craftsmanship</p>
+                      </div>
+                    </div>
+                    <div class="flex flex-col items-center text-center">
+                      <div class="text-red-500 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
+                          stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                      </div>
+                      <div>
+                        <h3 class="text-white text-md font-bold mb-2">Expert Team</h3>
+                        <p class="text-neutral-200">Skilled professionals</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <script>
+            document.addEventListener('DOMContentLoaded', function () {
+              // Animation for hero elements
+              const heroElements = [
+                document.getElementById('hero-subtitle'),
+                document.getElementById('hero-title'),
+                document.getElementById('hero-description'),
+                document.getElementById('hero-buttons'),
+                document.getElementById('hero-stats')
+              ];
+
+              // Reset initial state
+              heroElements.forEach(el => {
+                if (el) {
+                  el.style.transform = 'translateY(40px)';
+                  el.style.opacity = '0';
+                }
+              });
+
+              // Trigger animations with staggered delay
+              setTimeout(() => {
+                heroElements.forEach((el, index) => {
+                  if (el) {
+                    setTimeout(() => {
+                      el.style.transform = 'translateY(0)';
+                      el.style.opacity = '1';
+                    }, index * 200);
+                  }
+                });
+              }, 100);
+            });
+          </script>
+        </div>
+
+      </element>
+      <element id="4379c00f-f4c8-498d-8841-12b6495ed86c" data-section-id="4379c00f-f4c8-498d-8841-12b6495ed86c">
+
+
+        <div id="root">
+          <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+              <!-- Section heading -->
+              <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">About</h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto"></div>
+              </div>
+
+              <!-- Company story and image -->
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+                <div class="order-2 lg:order-1">
+                  <span class="text-red-600 font-semibold mb-3 block">OUR STORY</span>
+                  <h3 class="text-2xl md:text-3xl font-bold text-neutral-900 mb-6">Crafting Beautiful Spaces </h3>
+                  <p class="text-neutral-700 mb-6">U & I Spaces was founded with a vision to transform interior design
+                    in Pune. Our passion for creating functional yet aesthetically pleasing spaces has made us a trusted
+                    name in the industry.</p>
+                  <p class="text-neutral-700 mb-8">We believe that great design should reflect your personality while
+                    enhancing your lifestyle. Every project we undertake is a collaboration between our creative team
+                    and your unique vision.</p>
+
+                  <!-- Stats -->
+                  <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-8">
+                    <div>
+                      <p class="text-3xl font-bold text-red-600">14+</p>
+                      <p class="text-neutral-700">Years Experience</p>
+                    </div>
+                    <div>
+                      <p class="text-3xl font-bold text-red-600">100+</p>
+                      <p class="text-neutral-700">Projects Completed</p>
+                    </div>
+                    <div>
+                      <p class="text-3xl font-bold text-red-600">99%</p>
+                      <p class="text-neutral-700">Client Satisfaction</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="order-1 lg:order-2 relative h-[400px] md:h-[500px]">
+                  <img src="./images/2024-03-18.jpg" alt="woman holding white mug while standing"
+                    onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="5760" height="3840"
+                    class="w-full h-full object-cover rounded-lg shadow-lg">
+                  <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-red-600 rounded-lg -z-10"></div>
+
+                </div>
+              </div>
+
+              <!-- Core values -->
+              <div class="mb-8">
+                <div class="text-center mb-12">
+                  <span class="text-red-600 font-semibold mb-2 block">OUR VALUES</span>
+                  <h3 class="text-2xl md:text-3xl font-bold text-neutral-900">What Drives Us Forward</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                  <div
+                    class="bg-neutral-50 p-6 rounded-lg border border-neutral-100 transition-transform hover:translate-y-[-5px]">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-neutral-900 mb-3">Innovation</h4>
+                    <p class="text-neutral-700">We push boundaries and embrace new ideas to create spaces that inspire.
+                    </p>
+                  </div>
+
+                  <div
+                    class="bg-neutral-50 p-6 rounded-lg border border-neutral-100 transition-transform hover:translate-y-[-5px]">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z" />
+                      </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-neutral-900 mb-3">Collaboration</h4>
+                    <p class="text-neutral-700">We believe great designs emerge from meaningful partnerships with our
+                      clients.</p>
+                  </div>
+
+                  <div
+                    class="bg-neutral-50 p-6 rounded-lg border border-neutral-100 transition-transform hover:translate-y-[-5px]">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                      </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-neutral-900 mb-3">Quality</h4>
+                    <p class="text-neutral-700">We never compromise on quality, from concept design to the final
+                      installation.</p>
+                  </div>
+
+                  <div
+                    class="bg-neutral-50 p-6 rounded-lg border border-neutral-100 transition-transform hover:translate-y-[-5px]">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center mb-4">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-neutral-900 mb-3">Timeliness</h4>
+                    <p class="text-neutral-700">We respect your time and deliver projects on schedule without
+                      compromising quality.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Team section -->
+              <!-- <div> -->
+              <!-- <div class="text-center mb-12">
+          <span class="text-red-600 font-semibold mb-2 block">OUR TEAM</span>
+          <h3 class="text-2xl md:text-3xl font-bold text-neutral-900 mb-4">The Creative Minds</h3>
+          <p class="text-neutral-700 max-w-2xl mx-auto">Our team of experienced designers and project managers are dedicated to bringing your vision to life with creativity and precision.</p>
+        </div> -->
+
+              <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"> -->
+              <!-- Team member 1 -->
+              <!-- <div class="bg-neutral-50 rounded-lg overflow-hidden border border-neutral-100 group">
+            <div class="h-80 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8aW5mb3JtYXRpb24lMjBwcm9mZXNzaW9uYWwlMjBhdXRoZW50aWN8ZW58MHwwfHx8MTc0MzE1OTQ2OHww&ixlib=rb-4.0.3&q=80&w=1080?q=80"
+                alt="person standing near the stairs"
+                onerror="this.onerror=null; this.src='https://placehold.co/400x500'"
+                width="5066"
+                height="3377"
+                class="w-full h-full object-cover transition-transform group-hover:scale-105"
+              >
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold text-neutral-900 mb-1">Raj Sharma</h4>
+              <p class="text-red-600 mb-3">Founder & Lead Designer</p>
+              <p class="text-neutral-700 mb-4">With over 15 years of experience in interior design for luxury homes and commercial spaces.</p>
+              <div class="flex space-x-3">
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
+                  </svg>
+                </a>
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"></path>
+                  </svg>
+                </a>
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                  </svg>
+                </a>
+              </div>
+              <p class="text-xs text-neutral-500 mt-4">Photo by Hunters Race</p>
+            </div>
+          </div> -->
+
+              <!-- Team member 2 -->
+              <!-- <div class="bg-neutral-50 rounded-lg overflow-hidden border border-neutral-100 group">
+            <div class="h-80 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1484981138541-3d074aa97716?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8aW5mb3JtYXRpb24lMjBwcm9mZXNzaW9uYWwlMjBhdXRoZW50aWN8ZW58MHwwfHx8MTc0MzE1OTQ2OHww&ixlib=rb-4.0.3&q=80&w=1080?q=80"
+                alt="woman holding white mug while standing"
+                onerror="this.onerror=null; this.src='https://placehold.co/400x500'"
+                width="5760"
+                height="3840"
+                class="w-full h-full object-cover transition-transform group-hover:scale-105"
+              >
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold text-neutral-900 mb-1">Priya Mehta</h4>
+              <p class="text-red-600 mb-3">Creative Director</p>
+              <p class="text-neutral-700 mb-4">Specializes in color psychology and space optimization with a keen eye for detail and aesthetics.</p>
+              <div class="flex space-x-3">
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
+                  </svg>
+                </a>
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"></path>
+                  </svg>
+                </a>
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                  </svg>
+                </a>
+              </div>
+              <p class="text-xs text-neutral-500 mt-4">Photo by Brooke Lark</p>
+            </div>
+          </div> -->
+
+              <!-- Team member 3 -->
+              <!-- <div class="bg-neutral-50 rounded-lg overflow-hidden border border-neutral-100 group">
+            <div class="h-80 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1425421669292-0c3da3b8f529?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8aW5mb3JtYXRpb24lMjBwcm9mZXNzaW9uYWwlMjBhdXRoZW50aWN8ZW58MHwwfHx8MTc0MzE1OTQ2OHww&ixlib=rb-4.0.3&q=80&w=1080?q=80"
+                alt="A man in a black suit loosening his tie"
+                onerror="this.onerror=null; this.src='https://placehold.co/400x500'"
+                width="5048"
+                height="3370"
+                class="w-full h-full object-cover transition-transform group-hover:scale-105"
+              >
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-semibold text-neutral-900 mb-1">Vikram Patel</h4>
+              <p class="text-red-600 mb-3">Project Manager</p>
+              <p class="text-neutral-700 mb-4">Ensures timely project delivery with meticulous attention to detail and client satisfaction.</p>
+              <div class="flex space-x-3">
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
+                  </svg>
+                </a>
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"></path>
+                  </svg>
+                </a>
+                <a href="#" class="text-neutral-500 hover:text-red-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                  </svg>
+                </a>
+              </div>
+              <p class="text-xs text-neutral-500 mt-4">Photo by Ben Rosett</p>
+            </div>
+          </div> -->
+              <!-- </div> -->
+              <!-- </div> -->
+
+
+            </div>
+          </section>
+
+          <script>
+            // Animation on scroll
+            document.addEventListener('DOMContentLoaded', function () {
+              const animateElements = document.querySelectorAll('.transition-transform');
+
+              function checkScroll() {
+                animateElements.forEach(element => {
+                  const elementTop = element.getBoundingClientRect().top;
+                  const elementVisible = 150;
+
+                  if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('translate-y-0');
+                    element.classList.add('opacity-100');
+                  }
+                });
+              }
+
+              // Initial check
+              checkScroll();
+
+              // Check on scroll
+              window.addEventListener('scroll', checkScroll);
+            });
+          </script>
+        </div>
+
+      </element>
+      <element id="71982c46-a153-450b-8ffd-718a5c9af46b" data-section-id="71982c46-a153-450b-8ffd-718a5c9af46b">
+
+
+        <div id="root">
+          <section id="services" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+              <!-- Section Header -->
+              <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Services</h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                  Transforming spaces with creativity, precision, and attention to detail.
+                  We offer comprehensive design solutions tailored to your unique vision.
+                </p>
+              </div>
+
+              <!-- Services Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Residential Service -->
+                <div
+                  class="bg-neutral-50 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                  <div class="h-64 overflow-hidden">
+                    <img src="./images/residential.jpg" alt="Residential Interior Design"
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                      onerror="this.onerror=null; this.src='https://placehold.co/400x300'" width="400" height="300">
+                  </div>
+                  <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-3">Residential Design</h3>
+                    <p class="text-gray-600 mb-4">Transform your living spaces into beautiful, functional environments
+                      that reflect your personal style and enhance your quality of life.</p>
+                    <ul class="text-gray-600 mb-6">
+                      <li class="flex items-center mb-2">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Home Interior Design
+                      </li>
+                      <li class="flex items-center mb-2">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Space Planning
+                      </li>
+                      <li class="flex items-center">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Furniture Selection
+                      </li>
+                    </ul>
+                    <!-- <a href="#contact" class="inline-block bg-transparent border-2 border-red-600 text-red-600 px-6 py-2 rounded-full transition-all duration-300 hover:bg-red-600 hover:text-white">Learn More</a> -->
+                  </div>
+                </div>
+
+                <!-- Commercial Service -->
+                <div
+                  class="bg-neutral-50 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                  <div class="h-64 overflow-hidden">
+                    <img src="./images/commercial.jpg" alt="Commercial Interior Design"
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                      onerror="this.onerror=null; this.src='https://placehold.co/400x300'" width="400" height="300">
+                  </div>
+                  <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-3">Commercial Design</h3>
+                    <p class="text-gray-600 mb-4">Create inspiring workspaces that boost productivity, impress clients,
+                      and align with your brand identity and business goals.</p>
+                    <ul class="text-gray-600 mb-6">
+                      <li class="flex items-center mb-2">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Office Design
+                      </li>
+                      <li class="flex items-center mb-2">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Retail Spaces
+                      </li>
+                      <li class="flex items-center">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Hospitality Design
+                      </li>
+                    </ul>
+                    <!-- <a href="#contact" class="inline-block bg-transparent border-2 border-red-600 text-red-600 px-6 py-2 rounded-full transition-all duration-300 hover:bg-red-600 hover:text-white">Learn More</a> -->
+                  </div>
+                </div>
+
+                <!-- Turnkey Service -->
+                <div
+                  class="bg-neutral-50 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+                  <div class="h-64 overflow-hidden">
+                    <img src="./images/turnkey.jpg" alt="Turnkey Interior Solutions"
+                      class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                      onerror="this.onerror=null; this.src='https://placehold.co/400x300'" width="400" height="300">
+                  </div>
+                  <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-3">Turnkey Solutions</h3>
+                    <p class="text-gray-600 mb-4">Experience hassle-free design and execution with our end-to-end
+                      turnkey solutions, from concept to completion.</p>
+                    <ul class="text-gray-600 mb-6">
+                      <li class="flex items-center mb-2">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Project Management
+                      </li>
+                      <li class="flex items-center mb-2">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Complete Execution
+                      </li>
+                      <li class="flex items-center">
+                        <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"></path>
+                        </svg>
+                        Vendor Coordination
+                      </li>
+                    </ul>
+                    <!-- <a href="#contact" class="inline-block bg-transparent border-2 border-red-600 text-red-600 px-6 py-2 rounded-full transition-all duration-300 hover:bg-red-600 hover:text-white">Learn More</a> -->
+                  </div>
+                </div>
+
+                <!-- Custom Furniture -->
+                <!-- <div class="bg-neutral-50 rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+          <div class="h-64 overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8c2VydmljZXMlMjBvZmZlcmluZyUyMHByb2Zlc3Npb25hbCUyMHNlcnZpY2UlMjBmb2N1c2VkfGVufDB8MHx8fDE3NDMxNjA2MTF8MA&ixlib=rb-4.0.3&q=80&w=1080?q=80"
+              alt="Custom Furniture Design" 
+              class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x300'"
+              width="400"
+              height="300"
+            >
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">Custom Furniture</h3>
+            <p class="text-gray-600 mb-4">Elevate your space with bespoke furniture pieces designed specifically for your needs, preferences, and spatial requirements.</p>
+            <ul class="text-gray-600 mb-6">
+              <li class="flex items-center mb-2">
+                <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                Bespoke Designs
+              </li>
+              <li class="flex items-center mb-2">
+                <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                Quality Materials
+              </li>
+              <li class="flex items-center">
+                <svg class="w-5 h-5 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                Expert Craftsmanship
+              </li>
+            </ul>
+            <a href="#contact" class="inline-block bg-transparent border-2 border-red-600 text-red-600 px-6 py-2 rounded-full transition-all duration-300 hover:bg-red-600 hover:text-white">Learn More</a>
+          </div>
+        </div> -->
+              </div>
+
+
+          </section>
+        </div>
+
+      </element>
+      <element id="92cbc9eb-25c9-4bd9-88e8-ce66510c48de" data-section-id="92cbc9eb-25c9-4bd9-88e8-ce66510c48de">
+
+
+        <div id="root">
+          <section id="portfolio" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+              <!-- Section Header -->
+              <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Portfolio</h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                  Discover our stunning collection of completed projects that showcase our expertise in crafting
+                  beautiful spaces.
+                </p>
+              </div>
+
+              <!-- Portfolio Filters -->
+              <div class="flex flex-wrap justify-center mb-12 overflow-x-auto" id="portfolio-filters">
+                <button
+                  class="filter-btn active px-6 py-2 mx-2 mb-3 rounded-full border-2 border-red-600 bg-red-600 text-white hover:bg-transparent hover:text-red-600 transition-all duration-300"
+                  data-filter="all">All Projects</button>
+                <button
+                  class="filter-btn px-6 py-2 mx-2 mb-3 rounded-full border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300"
+                  data-filter="residential">Residential</button>
+                <button
+                  class="filter-btn px-6 py-2 mx-2 mb-3 rounded-full border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300"
+                  data-filter="commercial">Commercial</button>
+                <button
+                  class="filter-btn px-6 py-2 mx-2 mb-3 rounded-full border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white transition-all duration-300"
+                  data-filter="furniture">Custom Furniture</button>
+              </div>
+
+              <!-- Portfolio Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/bedroom.jpg" alt="Contemporary bedroom design with workspace"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Luxurious Bedroom Suite</h3>
+                      <p class="text-white/80">Residential Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item commercial cursor-pointer group" data-category="commercial">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/workspace.jpg" alt="Modern collaborative workspace design"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Collaborative Workspace</h3>
+                      <p class="text-white/80">Commercial Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/modern.jpg" alt="Elegant living room design with natural light"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Modern Living Space</h3>
+                      <p class="text-white/80">Residential Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item commercial cursor-pointer group" data-category="commercial">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/luxuary.jpg" alt="High-end retail space design"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Luxury Retail Experience</h3>
+                      <p class="text-white/80">Commercial Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item furniture cursor-pointer group" data-category="furniture">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/dining.jpg" alt="Custom designed dining table"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Bespoke Dining Collection</h3>
+                      <p class="text-white/80">Custom Furniture</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/kitchen.jpg" alt="Minimalist kitchen design with island"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Contemporary Kitchen</h3>
+                      <p class="text-white/80">Residential Design</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Load More Button -->
+              <!-- <div class="text-center mt-12">
+        <button id="load-more" class="px-8 py-3 bg-transparent border-2 border-red-600 text-red-600 text-lg font-semibold rounded-full transition-all duration-300 hover:bg-red-600 hover:text-white">
+          Load More Projects
+        </button>
+      </div> -->
+
+              <!-- Project Detail Modal (Hidden by default) -->
+              <div id="project-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden"
+                aria-modal="true" aria-hidden="true">
+                <div class="modal-overlay absolute inset-0 bg-black bg-opacity-75" tabindex="-1"></div>
+
+                <div
+                  class="modal-container relative bg-white w-full max-w-4xl mx-4 rounded-lg shadow-xl z-50 overflow-y-auto max-h-[90vh]"
+                  role="dialog" aria-labelledby="modal-title">
+                  <!-- Modal Close Button -->
+                  <button id="modal-close"
+                    class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 focus:outline-none z-10"
+                    aria-label="Close modal">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd"
+                        d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                        clip-rule="evenodd"></path>
+                    </svg>
+                  </button>
+
+                  <!-- Modal Content -->
+                  <div class="modal-content p-6">
+                    <div class="modal-image mb-6">
+                      <img id="modal-img" src="./images//bedroom.jpg" alt="Project detail"
+                        onerror="this.onerror=null; this.src='https://placehold.co/1200x800'"
+                        class="w-full h-auto rounded-lg shadow">
+                    </div>
+
+                    <h2 id="modal-title" class="text-3xl font-bold mb-2">Project Title</h2>
+                    <p id="modal-category" class="text-red-600 text-lg mb-4">Project Category</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-6">
+                      <div>
+                        <h3 class="text-xl font-semibold mb-3">Project Details</h3>
+                        <ul class="space-y-2">
+                          <li class="flex items-start">
+                            <span class="font-semibold w-32">Client:</span>
+                            <span id="modal-client">Client Name</span>
+                          </li>
+                          <li class="flex items-start">
+                            <span class="font-semibold w-32">Location:</span>
+                            <span id="modal-location">Project Location</span>
+                          </li>
+                          <li class="flex items-start">
+                            <span class="font-semibold w-32">Area:</span>
+                            <span id="modal-area">Project Area</span>
+                          </li>
+                          <li class="flex items-start">
+                            <span class="font-semibold w-32">Year:</span>
+                            <span id="modal-year">Project Year</span>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h3 class="text-xl font-semibold mb-3">Project Description</h3>
+                        <p id="modal-description" class="text-gray-600">Project description will appear here.</p>
+                      </div>
+                    </div>
+
+                    <!-- Gallery Thumbs -->
+                    <div class="mt-8">
+                      <h3 class="text-xl font-semibold mb-4">Project Gallery</h3>
+                      <div class="grid grid-cols-3 sm:grid-cols-4 gap-4" id="modal-gallery">
+                        <!-- Thumbnail images will be added here dynamically -->
+                      </div>
+                    </div>
+
+                    <!-- Next Project Button -->
+                    <div class="mt-8 text-center">
+                      <button id="next-project"
+                        class="px-6 py-2 bg-red-600 text-white rounded-full transition-all duration-300 hover:bg-red-700">
+                        Next Project
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Portfolio JavaScript -->
+          <script>
+            document.addEventListener('DOMContentLoaded', function () {
+              // Get DOM elements
+              const filterButtons = document.querySelectorAll('.filter-btn');
+              const portfolioItems = document.querySelectorAll('.portfolio-item');
+              const loadMoreButton = document.getElementById('load-more');
+              const modal = document.getElementById('project-modal');
+              const modalClose = document.getElementById('modal-close');
+              const modalOverlay = document.querySelector('.modal-overlay');
+              const nextProjectButton = document.getElementById('next-project');
+
+              // Initial items to show
+              const initialItemsToShow = 6;
+              let currentItemsShown = initialItemsToShow;
+              const itemsPerLoad = 3;
+
+              // Sample project data (would come from a database in a real application)
+              const projectData = [
+                {
+                  id: 1,
+                  title: "Luxurious Bedroom Suite",
+                  category: "Residential Design",
+                  client: "Private Residence",
+                  location: "Pune, India",
+                  area: "450 sq. ft.",
+                  year: "2023",
+                  description: "A beautifully designed bedroom suite that combines luxury and comfort. Custom-designed furniture pieces and thoughtful lighting create a serene atmosphere.",
+                  gallery: ["#", "#", "#", "#"]
+                },
+                {
+                  id: 2,
+                  title: "Collaborative Workspace",
+                  category: "Commercial Design",
+                  client: "Tech Innovation Hub",
+                  location: "Mumbai, India",
+                  area: "2800 sq. ft.",
+                  year: "2022",
+                  description: "A modern workspace designed to foster creativity and collaboration. The open layout with strategic private areas balances team interaction and focused work.",
+                  gallery: ["#", "#", "#", "#"]
+                },
+                // Additional project data would follow the same pattern
+              ];
+
+              // Filter functionality
+              filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                  // Remove active class from all buttons
+                  filterButtons.forEach(btn => btn.classList.remove('active', 'bg-red-600', 'text-white'));
+                  filterButtons.forEach(btn => btn.classList.add('text-red-600', 'bg-transparent'));
+
+                  // Add active class to clicked button
+                  button.classList.add('active', 'bg-red-600', 'text-white');
+                  button.classList.remove('text-red-600', 'bg-transparent');
+
+                  const filterValue = button.getAttribute('data-filter');
+
+                  // Show/hide items based on filter
+                  portfolioItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                      item.style.display = 'block';
+                    } else {
+                      item.style.display = 'none';
+                    }
+                  });
+                });
+              });
+
+              // Load More functionality
+              loadMoreButton.addEventListener('click', function () {
+                // Logic to show more items would go here
+                // For demonstration purposes, we'll just console log
+                console.log('Load more clicked');
+
+                // Hide load more button when no more items to load
+                // loadMoreButton.style.display = 'none';
+              });
+
+              // Modal functionality
+              function openModal(projectId) {
+                // Get project data by ID
+                const project = projectData.find(p => p.id === projectId) || projectData[0];
+
+                // Populate modal with project data
+                document.getElementById('modal-title').textContent = project.title;
+                document.getElementById('modal-category').textContent = project.category;
+                document.getElementById('modal-client').textContent = project.client;
+                document.getElementById('modal-location').textContent = project.location;
+                document.getElementById('modal-area').textContent = project.area;
+                document.getElementById('modal-year').textContent = project.year;
+                document.getElementById('modal-description').textContent = project.description;
+
+                // Show modal
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden'; // Prevent body scrolling
+
+                // Set focus on modal container for accessibility
+                modal.querySelector('.modal-container').focus();
+              }
+
+              function closeModal() {
+                modal.classList.add('hidden');
+                document.body.style.overflow = ''; // Restore body scrolling
+              }
+
+
+              portfolioItems.forEach((item, index) => {
+                item.addEventListener('click', () => {
+                  openModal(index + 1);
+                });
+              });
+
+
+              modalClose.addEventListener('click', closeModal);
+
+              // Close modal when clicking overlay
+              modalOverlay.addEventListener('click', closeModal);
+
+              // Close modal on ESC key press
+              document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+                  closeModal();
+                }
+              });
+
+              // Prevent click inside modal from closing it
+              modal.querySelector('.modal-container').addEventListener('click', function (event) {
+                event.stopPropagation();
+              });
+
+              // Next project button functionality
+              nextProjectButton.addEventListener('click', function () {
+                // Logic to show next project would go here
+                console.log('Next project clicked');
+              });
+            });
+          </script>
+        </div>
+
+      </element>
+      <element id="8f62415f-18fb-4577-acf1-08ff5beee088" data-section-id="8f62415f-18fb-4577-acf1-08ff5beee088">
+
+
+        <div id="root">
+          <section id="process" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+              <!-- Section Header -->
+              <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Process</h2>
+                <div class="w-24 h-1 bg-red-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                  We follow a systematic approach to bring your vision to life, ensuring a seamless and enjoyable
+                  experience from start to finish.
+                </p>
+              </div>
+
+              <!-- Process Steps -->
+              <div class="relative">
+                <!-- Progress Line -->
+                <div
+                  class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-red-600 transform -translate-x-1/2 z-0">
+                </div>
+
+                <!-- Step 1: Consultation -->
+                <div class="flex flex-col md:flex-row items-center mb-16 md:mb-24 relative">
+                  <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 md:text-right order-2 md:order-1">
+                    <div
+                      class="bg-white p-6 rounded-lg shadow-lg transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                      <h3 class="text-2xl font-bold mb-3 text-gray-800">1. Initial Consultation</h3>
+                      <p class="text-gray-600 mb-4">
+                        We start by understanding your vision, requirements, and budget. This in-depth discussion helps
+                        us align our expertise with your expectations.
+                      </p>
+                      <ul class="space-y-2 justify-start text-gray-700 font-medium">
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Detailed requirement analysis</span>
+                        </li>
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Budget planning</span>
+                        </li>
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Timeline discussion</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="md:w-12 relative z-10 order-1 md:order-2">
+                    <div
+                      class="h-12 w-12 rounded-full bg-red-600 flex items-center justify-center text-white font-bold text-xl shadow-lg mx-auto">
+                      1
+                    </div>
+                  </div>
+
+                  <div class="md:w-1/2 md:pl-12 order-3">
+                    <div class="md:mt-8 rounded-lg overflow-hidden shadow-lg">
+                      <img src="./images/consultation.jpg"
+                        alt="Professional designer discussing project requirements with client"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                        class="w-full h-64 object-cover transform transition-all duration-500 hover:scale-105">
+
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 2: Design Concept -->
+                <div class="flex flex-col md:flex-row items-center mb-16 md:mb-24 relative">
+                  <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 order-2">
+                    <div class="md:mt-8 rounded-lg overflow-hidden shadow-lg">
+                      <img src="./images/design.jpg" alt="Designer working on project concepts and ideas"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                        class="w-full h-64 object-cover transform transition-all duration-500 hover:scale-105">
+
+                    </div>
+                  </div>
+
+                  <div class="md:w-12 relative z-10 order-1">
+                    <div
+                      class="h-12 w-12 rounded-full bg-red-600 flex items-center justify-center text-white font-bold text-xl shadow-lg mx-auto">
+                      2
+                    </div>
+                  </div>
+
+                  <div class="md:w-1/2 md:pl-12 md:text-left order-3">
+                    <div
+                      class="bg-white p-6 rounded-lg shadow-lg transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                      <h3 class="text-2xl font-bold mb-3 text-gray-800">2. Design Concept</h3>
+                      <p class="text-gray-600 mb-4">
+                        Our designers create detailed concepts and mood boards that capture your vision and incorporate
+                        our expertise in spatial design and aesthetics.
+                      </p>
+                      <ul class="list-disc list-inside text-gray-600">
+                        <li class="flex justify-start items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Mood board creation</span>
+                        </li>
+                        <li class="flex justify-start items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Space planning</span>
+                        </li>
+                        <li class="flex justify-start items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Material selection options</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 3: Design Development -->
+                <div class="flex flex-col md:flex-row items-center mb-16 md:mb-24 relative">
+                  <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 md:text-right order-2 md:order-1">
+                    <div
+                      class="bg-white p-6 rounded-lg shadow-lg transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                      <h3 class="text-2xl font-bold mb-3 text-gray-800">3. Design Development</h3>
+                      <p class="text-gray-600 mb-4">
+                        We refine the approved concept into detailed designs, creating 3D visualizations and precise
+                        plans that bring your space to life before execution.
+                      </p>
+                      <ul class="list-disc list-inside text-gray-600 md:text-right">
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>3D rendering creation</span>
+                        </li>
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Detailed floor plans</span>
+                        </li>
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Material specifications</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="md:w-12 relative z-10 order-1 md:order-2">
+                    <div
+                      class="h-12 w-12 rounded-full bg-red-600 flex items-center justify-center text-white font-bold text-xl shadow-lg mx-auto">
+                      3
+                    </div>
+                  </div>
+
+                  <div class="md:w-1/2 md:pl-12 order-3">
+                    <div class="md:mt-8 rounded-lg overflow-hidden shadow-lg">
+                      <img src="./images/dev.jpg" alt="Design development and planning phase"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                        class="w-full h-64 object-cover transform transition-all duration-500 hover:scale-105">
+
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 4: Execution -->
+                <div class="flex flex-col md:flex-row items-center mb-16 md:mb-24 relative">
+                  <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 order-2">
+                    <div class="md:mt-8 rounded-lg overflow-hidden shadow-lg">
+                      <img src="./images/exercution.png" alt="Project execution and implementation phase"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                        class="w-full h-64 object-cover transform transition-all duration-500 hover:scale-105">
+
+                    </div>
+                  </div>
+
+                  <div class="md:w-12 relative z-10 order-1">
+                    <div
+                      class="h-12 w-12 rounded-full bg-red-600 flex items-center justify-center text-white font-bold text-xl shadow-lg mx-auto">
+                      4
+                    </div>
+                  </div>
+
+                  <div class="md:w-1/2 md:pl-12 md:text-left order-3">
+                    <div
+                      class="bg-white p-6 rounded-lg shadow-lg transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                      <h3 class="text-2xl font-bold mb-3 text-gray-800">4. Execution</h3>
+                      <p class="text-gray-600 mb-4">
+                        Our skilled team transforms designs into reality, carefully managing every aspect of
+                        construction, installation, and finishing work.
+                      </p>
+                      <ul class="list-disc list-inside text-gray-600">
+                        <li class="flex justify-start items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Contractor coordination</span>
+                        </li>
+                        <li class="flex justify-start items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Quality control</span>
+                        </li>
+                        <li class="flex justify-start items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Timeline management</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 5: Final Reveal -->
+                <div class="flex flex-col md:flex-row items-center relative">
+                  <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 md:text-right order-2 md:order-1">
+                    <div
+                      class="bg-white p-6 rounded-lg shadow-lg transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                      <h3 class="text-2xl font-bold mb-3 text-gray-800">5. Final Reveal</h3>
+                      <p class="text-gray-600 mb-4">
+                        We welcome you to experience your transformed space, ensuring every detail meets our high
+                        standards and your expectations.
+                      </p>
+                      <ul class="list-disc list-inside text-gray-600 md:text-right">
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Final walkthrough</span>
+                        </li>
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Client approval</span>
+                        </li>
+                        <li class="flex justify-end items-center">
+                          <span class="text-red-500 mr-2">✓</span>
+                          <span>Maintenance guidance</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="md:w-12 relative z-10 order-1 md:order-2">
+                    <div
+                      class="h-12 w-12 rounded-full bg-red-600 flex items-center justify-center text-white font-bold text-xl shadow-lg mx-auto">
+                      5
+                    </div>
+                  </div>
+
+                  <div class="md:w-1/2 md:pl-12 order-3">
+                    <div class="md:mt-8 rounded-lg overflow-hidden shadow-lg">
+                      <img src="./images/reveal.jpg" alt="Final reveal and client presentation"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                        class="w-full h-64 object-cover transform transition-all duration-500 hover:scale-105">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CTA Section -->
+              <div class="mt-20 text-center">
+                <h3 class="text-2xl md:text-3xl font-bold mb-6">Ready to start your design journey?</h3>
+                <a href="#get-a-quote"
+                  class="inline-block bg-red-600 text-white px-8 py-3 rounded-full text-lg font-bold transition-all duration-300 hover:bg-red-700 hover:shadow-lg transform hover:-translate-y-1">Get
+                  a Free Consultation</a>
+              </div>
+
+              <!-- Process FAQ Modal Trigger -->
+              <div class="mt-12 text-center">
+                <button id="process-faq-btn"
+                  class="inline-flex items-center text-red-600 font-semibold hover:text-red-700 transition-colors">
+                  <span>Frequently Asked Questions</span>
+                  <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Process FAQ Modal -->
+              <div id="process-faq-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden"
+                aria-modal="true" aria-hidden="true">
+                <div class="modal-overlay absolute inset-0 bg-black bg-opacity-50" tabindex="-1"></div>
+
+                <div
+                  class="modal-container relative bg-white w-full max-w-3xl mx-4 rounded-lg shadow-xl z-50 overflow-y-auto max-h-[90vh]"
+                  role="dialog" aria-labelledby="modal-title">
+                  <!-- Modal Close Button -->
+                  <button id="modal-close" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 z-10"
+                    aria-label="Close modal" onclick="closeModal()">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd"
+                        d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                        clip-rule="evenodd"></path>
+                    </svg>
+                  </button>
+
+                  <!-- Modal Content -->
+                  <div class="p-8">
+                    <h2 id="modal-title" class="text-3xl font-bold mb-6 text-center">Frequently Asked Questions</h2>
+
+                    <div class="space-y-6">
+                      <!-- FAQ Item 1 -->
+                      <div class="border-b border-gray-200 pb-4">
+                        <h3 class="text-xl font-semibold mb-2">How long does the typical interior design project take?
+                        </h3>
+                        <p class="text-gray-600">The timeline varies based on project scope and complexity. Residential
+                          projects typically take
+                          2-4 months from consultation to completion, while commercial projects may require 3-6 months
+                          or more.</p>
+                      </div>
+
+                      <!-- FAQ Item 2 -->
+                      <div class="border-b border-gray-200 pb-4">
+                        <h3 class="text-xl font-semibold mb-2">Do I need to be present during the entire process?</h3>
+                        <p class="text-gray-600">While your input is valuable, especially during key decision points,
+                          you don't need to be
+                          present throughout. We keep you updated regularly and schedule meetings at important
+                          milestones.</p>
+                      </div>
+
+                      <!-- FAQ Item 3 -->
+                      <div class="border-b border-gray-200 pb-4">
+                        <h3 class="text-xl font-semibold mb-2">Can you work with my existing furniture and decor?</h3>
+                        <p class="text-gray-600">Absolutely! We can incorporate your cherished pieces into the new
+                          design. During our
+                          consultation, we'll discuss which items you'd like to keep and how to integrate them
+                          seamlessly.</p>
+                      </div>
+
+                      <!-- FAQ Item 4 -->
+                      <div class="border-b border-gray-200 pb-4">
+                        <h3 class="text-xl font-semibold mb-2">How are project costs determined?</h3>
+                        <p class="text-gray-600">Project costs are based on scope, materials, labor, and design
+                          services. We provide
+                          transparent estimates after the initial consultation and keep you informed about any
+                          adjustments throughout the
+                          process.</p>
+                      </div>
+
+                      <!-- FAQ Item 5 -->
+                      <div>
+                        <h3 class="text-xl font-semibold mb-2">What happens if I don't like a design element?</h3>
+                        <p class="text-gray-600">Your satisfaction is our priority. We welcome feedback at every stage
+                          and will revise
+                          designs until you're completely happy with the result before proceeding to implementation.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <script>
+                function closeModal() {
+                  document.getElementById('process-faq-modal').classList.add('hidden');
+                }
+
+                function openModal() {
+                  document.getElementById('process-faq-modal').classList.remove('hidden');
+                }
+
+                // Example of how to open the modal (you'll need a button or link):
+                // <button onclick="openModal()">Open FAQ</button>
+
+                // Optional: Close the modal when clicking outside of it
+                document.querySelector('.modal-overlay').addEventListener('click', closeModal);
+              </script>
+            </div>
+          </section>
+
+          <!-- Process JavaScript -->
+          <script>
+            document.addEventListener('DOMContentLoaded', function () {
+              // Get DOM elements
+              const faqButton = document.getElementById('process-faq-btn');
+              const faqModal = document.getElementById('process-faq-modal');
+              const modalClose = document.getElementById('modal-close');
+              const modalOverlay = document.querySelector('.modal-overlay');
+
+              // Store the element that triggered the modal
+              let modalTrigger = null;
+
+              // Open modal function
+              function openModal() {
+                faqModal.classList.remove('hidden');
+                faqModal.classList.add('flex');
+                document.body.style.overflow = 'hidden'; // Prevent background scrolling
+
+                // Set focus on modal for accessibility
+                const modalContainer = faqModal.querySelector('.modal-container');
+                modalContainer.focus();
+
+                // Store the trigger for later focus return
+                modalTrigger = document.activeElement;
+              }
+
+              // Close modal function
+              function closeModal() {
+                faqModal.classList.add('hidden');
+                faqModal.classList.remove('flex');
+                document.body.style.overflow = ''; // Restore scrolling
+
+                // Return focus to trigger element
+                if (modalTrigger) {
+                  modalTrigger.focus();
+                }
+              }
+
+              // Event listeners
+              faqButton.addEventListener('click', openModal);
+              modalClose.addEventListener('click', closeModal);
+              modalOverlay.addEventListener('click', closeModal);
+
+              // Close on ESC key press
+              document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape' && !faqModal.classList.contains('hidden')) {
+                  closeModal();
+                }
+              });
+
+              // Trap focus inside modal when open
+              faqModal.addEventListener('keydown', function (e) {
+                // Check if modal is visible
+                if (faqModal.classList.contains('hidden')) return;
+
+                const focusableElements = faqModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                const firstElement = focusableElements[0];
+                const lastElement = focusableElements[focusableElements.length - 1];
+
+                // If shift + tab pressed and focus is on first element, move to last element
+                if (e.key === 'Tab' && e.shiftKey && document.activeElement === firstElement) {
+                  e.preventDefault();
+                  lastElement.focus();
+                }
+
+                // If tab pressed and focus is on last element, move to first element
+                else if (e.key === 'Tab' && !e.shiftKey && document.activeElement === lastElement) {
+                  e.preventDefault();
+                  firstElement.focus();
+                }
+              });
+
+              // Prevent clicks inside modal from closing it
+              faqModal.querySelector('.modal-container').addEventListener('click', function (e) {
+                e.stopPropagation();
+              });
+            });
+          </script>
+        </div>
+
+      </element>
+      <element id="b631e3d2-e032-4d16-ab15-057829f061f4" data-section-id="b631e3d2-e032-4d16-ab15-057829f061f4">
+
+
+        <div id="root">
+          <style>
+            /* Hide Elfsight Widget Owner Panel, Edit Link, and Branding */
+            .elfsight-google-reviews .elfsight-widget-owner-panel {
+              display: none !important;
+            }
+
+            .elfsight-google-reviews .elfsight-edit-widget-link {
+              display: none !important;
+            }
+
+            .elfsight-google-reviews .elfsight-free-widget-text {
+              display: none !important;
+            }
+          </style>
+          <section id="testimonials" class="py-20 px-4 bg-neutral-50">
+            <div class="max-w-7xl mx-auto">
+              <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">What Our Clients Say </h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our clients trust us to create spaces that reflect
+                  their vision and exceed their expectations.</p>
+              </div>
+
+              <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+              <!-- <div class="elfsight-google-reviews">
+              <script src="https://static.elfsight.com/platform/platform.js" async></script>
+              <div class="elfsight-app-cfe7c417-ce19-4982-81a4-2fdbd2e72683" data-elfsight-app-lazy></div>
+            </div> -->
+              <div class="google-review-badge">
+                <script src="https://static.elfsight.com/platform/platform.js" async></script>
+                <div class="elfsight-app-cfe7c417-ce19-4982-81a4-2fdbd2e72683" data-elfsight-app-lazy></div>
+              </div>
+
+
+            </div>
+          </section>
+        </div>
+
+        <!-- JavaScript for Testimonial Carousel -->
+        <script>
+          document.addEventListener('DOMContentLoaded', function () {
+            const track = document.getElementById('testimonialTrack');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const indicators = document.querySelectorAll('.indicator-btn');
+
+            let currentIndex = 0;
+            let slideWidth = 100;
+            const totalSlides = 3;
+
+            // Update slide width based on viewport
+            function updateSlideWidth() {
+              if (window.innerWidth >= 1024) {
+                slideWidth = 33.333;  // 3 slides visible on large screens
+              } else if (window.innerWidth >= 768) {
+                slideWidth = 50;  // 2 slides visible on medium screens
+              } else {
+                slideWidth = 100;  // 1 slide visible on small screens
+              }
+              goToSlide(currentIndex);
+            }
+
+            function goToSlide(index) {
+              if (index < 0) index = 0;
+              if (index > totalSlides - 1) index = totalSlides - 1;
+
+              currentIndex = index;
+              track.style.transform = `translateX(-${currentIndex * slideWidth}%)`;
+
+              // Update indicators
+              indicators.forEach((indicator, i) => {
+                if (i === currentIndex) {
+                  indicator.classList.remove('bg-gray-300');
+                  indicator.classList.add('bg-red-600');
+                } else {
+                  indicator.classList.remove('bg-red-600');
+                  indicator.classList.add('bg-gray-300');
+                }
+              });
+            }
+
+            prevBtn.addEventListener('click', () => {
+              goToSlide(currentIndex - 1);
+            });
+
+            nextBtn.addEventListener('click', () => {
+              goToSlide(currentIndex + 1);
+            });
+
+            indicators.forEach((indicator, index) => {
+              indicator.addEventListener('click', () => {
+                goToSlide(index);
+              });
+            });
+
+            // Handle window resize
+            window.addEventListener('resize', updateSlideWidth);
+
+            // Initialize
+            updateSlideWidth();
+
+            // Auto slide every 5 seconds
+            setInterval(() => {
+              let nextIndex = currentIndex + 1;
+              if (nextIndex >= totalSlides) nextIndex = 0;
+              goToSlide(nextIndex);
+            }, 5000);
+          });
+        </script>
+    </div>
+
+    </element>
+    <element id="0bbeda1e-90c7-43a2-a9c9-4a04e5b0ab99" data-section-id="0bbeda1e-90c7-43a2-a9c9-4a04e5b0ab99">
+
+
+
+
+    </element>
+    <element id="22ba8705-2e78-4ada-8c6d-d2e2711f1058" data-section-id="22ba8705-2e78-4ada-8c6d-d2e2711f1058">
+
+
+      <div id="root">
+        <section id="contact" class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+              <h2 class="text-4xl md:text-5xl font-bold mb-4">Contact Us</h2>
+              <p class="text-lg text-gray-600 max-w-3xl mx-auto">Have questions about your design project? Get in touch
+                with our team for a personalized consultation.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+              <!-- Contact Form -->
+              <div class="bg-neutral-50 rounded-xl shadow-lg p-8 md:p-10">
+                <h3 class="text-2xl font-bold mb-6">Send us a message</h3>
+                <form id="contact-form" class="space-y-6">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                      <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                      <input type="text" id="name" name="name"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500"
+                        required>
+                    </div>
+                    <div>
+                      <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                      <input type="email" id="email" name="email"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500"
+                        required>
+                    </div>
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500">
+                  </div>
+                  <div>
+                    <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                    <select id="subject" name="subject"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500">
+                      <option value="general">General Inquiry</option>
+                      <option value="residential">Residential Project</option>
+                      <option value="commercial">Commercial Project</option>
+                      <option value="custom">Custom Furniture</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                    <textarea id="message" name="message" rows="5"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500"
+                      required></textarea>
+                  </div>
+                  <div class="flex items-start">
+                    <input id="privacy-policy" name="privacy-policy" type="checkbox"
+                      class="mt-1 h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded" required>
+                    <label for="privacy-policy" class="ml-2 block text-sm text-gray-600">
+                      I agree to the <a href="#" class="text-red-600 hover:text-red-800">Privacy Policy</a> and consent
+                      to be contacted regarding my inquiry.
+                    </label>
+                  </div>
+                  <div>
+                    <button type="submit" id="submit-form"
+                      class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-bold hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
+                      Send Message
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Contact Information -->
+              <div class="flex flex-col h-full">
+                <!-- Google Map -->
+                <div class="rounded-xl overflow-hidden h-64 mb-8 shadow-lg">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.180207519269!2d73.9329944!3d18.520756899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c127e3aa4a33%3A0x361758f342848296!2sU%20%26%20I%20Spaces%20-%20Interior%20Designers%20in%20Pune!5e0!3m2!1sen!2sin!4v1745220474715!5m2!1sen!2sin"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    title="U & I Spaces location map" class="w-full h-full">
+                  </iframe>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="bg-neutral-50 rounded-xl shadow-lg p-8 md:p-10 flex-grow">
+                  <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
+
+                  <div class="space-y-6">
+                    <div class="flex items-start">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                      </div>
+                      <div class="ml-4">
+                        <h4 class="text-lg font-semibold">Visit Our Studio</h4>
+                        <p class="mt-1 text-gray-600">U & I Spaces - Interior Designers in Pune, Office No. 6080, Marvel
+                          Fuego, Magarpatta Rd, opp. WeWork, Amanora Park Town, Hadapsar, Pune, Maharashtra 411028</p>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                          <path
+                            d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                        </svg>
+                      </div>
+                      <div class="ml-4">
+                        <h4 class="text-lg font-semibold">Call Us</h4>
+                        <p class="mt-1 text-gray-600">9822622667 / 9822622668</p>
+
+                      </div>
+                    </div>
+
+                    <div class="flex items-start">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                          <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                          <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                        </svg>
+                      </div>
+                      <div class="ml-4">
+                        <h4 class="text-lg font-semibold">Email Us</h4>
+                        <p class="mt-1 text-gray-600">youandispaces@gmail.com</p>
+
+                      </div>
+                    </div>
+
+                    <div class="flex items-start">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"
+                            clip-rule="evenodd" />
+                        </svg>
+                      </div>
+                      <div class="ml-4">
+                        <h4 class="text-lg font-semibold">Working Hours</h4>
+                        <p class="mt-1 text-gray-600">Monday - Saturday: 10:00 AM - 7:00 PM</p>
+                      
+                        <p class="mt-1 text-gray-600">Sunday: Closed</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Social Media Links -->
+                  <div class="mt-8">
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                      <a href="https://www.facebook.com/UandIspaces"
+                        class="h-10 w-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-red-600 hover:text-white transition-colors">
+                        <span class="sr-only">Facebook</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path fill-rule="evenodd"
+                            d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                            clip-rule="evenodd" />
+                        </svg>
+                      </a>
+                      <a href="https://www.instagram.com/you.and.i.spaces/"
+                        class="h-10 w-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-red-600 hover:text-white transition-colors">
+                        <span class="sr-only">Instagram</span>
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                          <path fill-rule="evenodd"
+                            d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                      </a>
+                      <a href="https://www.youtube.com/@YouandISpaces" target="_blank" rel="noopener"
+                        class="h-10 w-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-red-600 hover:text-white transition-colors">
+                        <span class="sr-only">YouTube</span>
+                        <i class="fab fa-youtube fa-lg"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- WhatsApp Button -->
+                <!-- <div class="mt-8 bg-green-500 text-white rounded-xl shadow-lg p-6 flex items-center hover:bg-green-600 transition-colors cursor-pointer" id="whatsapp-button">
+            <div class="flex-shrink-0 mr-4">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" viewBox="0 0 24 24" fill="currentColor">
+                <path fill-rule="evenodd" d="M21.1 4.3c-1.7-1.8-4-2.8-6.5-2.8-5.1 0-9.2 4.1-9.2 9.2 0 1.6.4 3.2 1.2 4.6L4.5 20l4.8-1.3c1.4.7 2.9 1.1 4.4 1.1h.1c5.1 0 9.2-4.1 9.2-9.3-.1-2.4-1-4.7-2.7-6.5zm-6.5 14.2h-.1c-1.4 0-2.7-.4-3.9-1.1l-.3-.2-2.8.7.8-2.8-.2-.3c-.8-1.2-1.2-2.7-1.2-4.1 0-4.2 3.4-7.6 7.7-7.6 2 0 4 .8 5.4 2.2s2.3 3.3 2.3 5.4c-.1 4.2-3.5 7.6-7.7 7.6zm4.2-5.7c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.5.1-.1.2-.5.7-.7.9-.1.1-.3.2-.4 0-.2-.1-.9-.3-1.7-1.1-.6-.6-1-1.2-1.1-1.5-.1-.2 0-.3.1-.5.1-.1.2-.2.3-.4.1-.1.2-.2.2-.4.1-.2 0-.3 0-.4-.1-.1-.5-1.1-.7-1.5-.2-.4-.4-.3-.5-.3h-.4c-.1 0-.3.1-.5.2-.2.1-.7.7-.7 1.6s.7 1.9.8 2c.1.1 1.5 2.3 3.6 3.2.5.2.9.3 1.2.4.5.2 1 .2 1.3.1.4-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1-.1-.1-.2-.1-.4-.2z" clip-rule="evenodd" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-semibold text-lg">Chat with us on WhatsApp</p>
+              <p class="text-white text-opacity-80 text-sm">Get quick responses to your design questions</p>
+            </div>
+          </div> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Confirmation Modal -->
+          <div id="confirmation-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden"
+            aria-modal="true" aria-hidden="true">
+            <!-- Background Overlay -->
+            <div class="fixed inset-0 bg-black bg-opacity-75 transition-opacity" id="modal-backdrop"></div>
+
+            <!-- Modal Content -->
+            <div class="relative bg-white rounded-lg w-full max-w-md mx-4 p-8 shadow-xl transform transition-all"
+              id="modal-content">
+              <!-- Close Button -->
+              <button id="close-modal"
+                class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 focus:outline-none focus:ring-2 focus:ring-red-500 p-1 rounded-full bg-white shadow-sm z-10">
+                <span class="sr-only">Close</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+
+              <!-- Success Content -->
+              <div class="text-center">
+                <div class="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-green-100 mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Message Sent!</h3>
+                <p class="text-gray-600 mb-6">Thank you for reaching out. We'll get back to you shortly.</p>
+                <button id="confirm-button"
+                  class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-bold hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+
+         
+          
+        </section>
+
+        <!-- JavaScript for Contact Section -->
+        <script>
+          document.addEventListener('DOMContentLoaded', function () {
+            // Form submission
+            const contactForm = document.getElementById('contact-form');
+            const confirmationModal = document.getElementById('confirmation-modal');
+            const modalBackdrop = document.getElementById('modal-backdrop');
+            const closeModalBtn = document.getElementById('close-modal');
+            const confirmButton = document.getElementById('confirm-button');
+            const submitFormBtn = document.getElementById('submit-form');
+
+            // WhatsApp elements
+            const whatsappButton = document.getElementById('whatsapp-button');
+            const whatsappDrawer = document.getElementById('whatsapp-drawer');
+            const closeDrawerBtn = document.getElementById('close-drawer');
+            const quickQuestionBtns = document.querySelectorAll('.quick-question-btn');
+            const whatsappMessageInput = document.getElementById('whatsapp-message');
+            const sendWhatsappBtn = document.getElementById('send-whatsapp');
+
+            // Reference to the element that triggered the modal
+            let lastFocusedElement = null;
+
+            // Function to open confirmation modal
+            function openModal() {
+              lastFocusedElement = document.activeElement;
+              confirmationModal.classList.remove('hidden');
+              document.body.style.overflow = 'hidden';
+              confirmationModal.setAttribute('aria-hidden', 'false');
+
+              // Focus first focusable element
+              setTimeout(() => {
+                const focusableElements = confirmationModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                if (focusableElements.length) {
+                  focusableElements[0].focus();
+                }
+              }, 100);
+            }
+
+            // Function to close confirmation modal
+            function closeModal() {
+              confirmationModal.classList.add('hidden');
+              document.body.style.overflow = '';
+              confirmationModal.setAttribute('aria-hidden', 'true');
+
+              // Return focus to the element that opened the modal
+              if (lastFocusedElement) {
+                lastFocusedElement.focus();
+              }
+            }
+
+            // Function to open WhatsApp drawer
+            function openDrawer() {
+              lastFocusedElement = document.activeElement;
+              whatsappDrawer.classList.remove('translate-x-full');
+              document.body.style.overflow = 'hidden';
+              whatsappDrawer.setAttribute('aria-hidden', 'false');
+
+              // Focus first focusable element
+              setTimeout(() => {
+                const focusableElements = whatsappDrawer.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                if (focusableElements.length) {
+                  focusableElements[0].focus();
+                }
+              }, 300); // Match transition duration
+            }
+
+            // Function to close WhatsApp drawer
+            function closeDrawer() {
+              whatsappDrawer.classList.add('translate-x-full');
+              document.body.style.overflow = '';
+              whatsappDrawer.setAttribute('aria-hidden', 'true');
+
+              // Return focus to the element that opened the drawer
+              if (lastFocusedElement) {
+                lastFocusedElement.focus();
+              }
+            }
+
+            // Handle form submission
+            if (contactForm) {
+              contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Simple validation (in a real application, you'd do more thorough validation)
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                if (name && email && message) {
+                  // In a real application, you would send data to server here
+                  // For demo purposes, just show success modal
+                  openModal();
+                  contactForm.reset();
+                }
+              });
+            }
+
+            // Modal event listeners
+            if (closeModalBtn) {
+              closeModalBtn.addEventListener('click', closeModal);
+            }
+
+            if (confirmButton) {
+              confirmButton.addEventListener('click', closeModal);
+            }
+
+            if (modalBackdrop) {
+              modalBackdrop.addEventListener('click', closeModal);
+            }
+
+            // WhatsApp button event listener
+            if (whatsappButton) {
+              whatsappButton.addEventListener('click', openDrawer);
+            }
+
+            // Close drawer button event listener
+            if (closeDrawerBtn) {
+              closeDrawerBtn.addEventListener('click', closeDrawer);
+            }
+
+            // Quick question buttons
+            if (quickQuestionBtns.length && whatsappMessageInput) {
+              quickQuestionBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                  whatsappMessageInput.value = this.textContent.trim();
+                });
+              });
+            }
+
+            // Send WhatsApp message
+            if (sendWhatsappBtn) {
+              sendWhatsappBtn.addEventListener('click', function () {
+                const message = whatsappMessageInput.value.trim();
+                if (message) {
+                  // In a real application, you'd use the WhatsApp API or create a proper URL
+                  const whatsappURL = `https://wa.me/919876543210?text=${encodeURIComponent(message)}`;
+                  window.open(whatsappURL, '_blank');
+                  closeDrawer();
+                }
+              });
+            }
+
+            // Close modals and drawers with ESC key
+            document.addEventListener('keydown', function (e) {
+              if (e.key === 'Escape') {
+                if (!confirmationModal.classList.contains('hidden')) {
+                  closeModal();
+                }
+                if (!whatsappDrawer.classList.contains('translate-x-full')) {
+                  closeDrawer();
+                }
+              }
+            });
+
+            // Handle tab key navigation for focus trap in modal
+            confirmationModal.addEventListener('keydown', function (e) {
+              if (e.key === 'Tab') {
+                const focusableElements = confirmationModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                const firstElement = focusableElements[0];
+                const lastElement = focusableElements[focusableElements.length - 1];
+
+                // If shift + tab and focus is on first element, move to last element
+                if (e.shiftKey && document.activeElement === firstElement) {
+                  e.preventDefault();
+                  lastElement.focus();
+                }
+                // If tab and focus is on last element, move to first element
+                else if (!e.shiftKey && document.activeElement === lastElement) {
+                  e.preventDefault();
+                  firstElement.focus();
+                }
+              }
+            });
+
+            // Handle tab key navigation for focus trap in drawer
+            whatsappDrawer.addEventListener('keydown', function (e) {
+              if (e.key === 'Tab') {
+                const focusableElements = whatsappDrawer.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                const firstElement = focusableElements[0];
+                const lastElement = focusableElements[focusableElements.length - 1];
+
+                // If shift + tab and focus is on first element, move to last element
+                if (e.shiftKey && document.activeElement === firstElement) {
+                  e.preventDefault();
+                  lastElement.focus();
+                }
+                // If tab and focus is on last element, move to first element
+                else if (!e.shiftKey && document.activeElement === lastElement) {
+                  e.preventDefault();
+                  firstElement.focus();
+                }
+              }
+            });
+
+            // Handle swipe to close drawer on mobile
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            whatsappDrawer.addEventListener('touchstart', e => {
+              touchStartX = e.changedTouches[0].screenX;
+            }, false);
+
+            whatsappDrawer.addEventListener('touchend', e => {
+              touchEndX = e.changedTouches[0].screenX;
+              handleSwipe();
+            }, false);
+
+            function handleSwipe() {
+              if (touchEndX > touchStartX + 100) {
+                // Swiped right
+                closeDrawer();
+              }
+            }
+          });
+        </script>
+      </div>
+
+    </element>
+    <element id="00b7ae80-541e-41fc-9309-238e7f146a41" data-section-id="00b7ae80-541e-41fc-9309-238e7f146a41">
+
+
+      <div id="root">
+        <section id="whyu&i" class="py-20 bg-neutral-50">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+
+
+            <div class="grid grid-cols-1 lg:grid-row-2 gap-12 items-start">
+
+
+              <!-- Right Side Content -->
+              <div class="order-1 lg:order-2 flex flex-col h-full">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-8">
+                  <img
+                    src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8cXVvdGUlMjBwcm9mZXNzaW9uYWx8ZW58MHwwfHx8MTc0NDEzMTI1Mnww&ixlib=rb-4.0.3&q=80&w=1080?q=80"
+                    alt="silver iMac with keyboard and trackpad inside room"
+                    onerror="this.onerror=null; this.src='https://placehold.co/800x500'"
+                    class="w-full h-64 object-cover" loading="lazy">
+                  <div class="p-8">
+                    <h3 class="text-2xl font-bold mb-4">Why Choose U & I Spaces?</h3>
+                    <ul class="space-y-3">
+                      <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600 mt-1 mr-2 flex-shrink-0"
+                          viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                        <span>Personalized design solutions tailored to your lifestyle</span>
+                      </li>
+                      <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600 mt-1 mr-2 flex-shrink-0"
+                          viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                        <span>Expert team with 15+ years of industry experience</span>
+                      </li>
+                      <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600 mt-1 mr-2 flex-shrink-0"
+                          viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                        <span>Transparent pricing with no hidden costs</span>
+                      </li>
+                      <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600 mt-1 mr-2 flex-shrink-0"
+                          viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                        <span>End-to-end project management and execution</span>
+                      </li>
+                      <li class="flex items-start">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600 mt-1 mr-2 flex-shrink-0"
+                          viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd" />
+                        </svg>
+                        <span>Quality craftsmanship with attention to detail</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Process Overview -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                  <h3 class="text-2xl font-bold mb-6">Our Process</h3>
+                  <div class="space-y-6">
+                    <div class="flex">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600 mr-4">
+                        <span class="font-bold">1</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold text-lg">Initial Consultation</h4>
+                        <p class="text-gray-600">We'll discuss your vision, requirements, and budget.</p>
+                      </div>
+                    </div>
+                    <div class="flex">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600 mr-4">
+                        <span class="font-bold">2</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold text-lg">Concept & Design</h4>
+                        <p class="text-gray-600">Our team creates detailed design proposals for your space.</p>
+                      </div>
+                    </div>
+                    <div class="flex">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600 mr-4">
+                        <span class="font-bold">3</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold text-lg">Implementation</h4>
+                        <p class="text-gray-600">We execute the design with skilled craftsmen and quality materials.</p>
+                      </div>
+                    </div>
+                    <div class="flex">
+                      <div
+                        class="flex-shrink-0 h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-600 mr-4">
+                        <span class="font-bold">4</span>
+                      </div>
+                      <div>
+                        <h4 class="font-semibold text-lg">Final Reveal</h4>
+                        <p class="text-gray-600">Experience your beautifully transformed space.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quote Submission Success Modal -->
+          <div id="quote-success-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden"
+            aria-modal="true" aria-hidden="true">
+            <!-- Background Overlay -->
+            <div class="fixed inset-0 bg-black bg-opacity-75 transition-opacity" id="modal-backdrop"></div>
+
+            <!-- Modal Content -->
+            <div class="relative bg-white rounded-lg w-full max-w-md mx-4 p-8 shadow-xl transform transition-all"
+              id="modal-content">
+              <!-- Close Button -->
+              <button id="close-modal"
+                class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 focus:outline-none focus:ring-2 focus:ring-red-500 p-1 rounded-full bg-white shadow-sm z-10">
+                <span class="sr-only">Close</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+
+              <!-- Success Content -->
+              <div class="text-center">
+                <div class="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-green-100 mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Quote Request Received!</h3>
+                <p class="text-gray-600 mb-6">Thank you for your interest. Our design team will review your project
+                  details and contact you within 24-48 hours.</p>
+                <button id="confirm-button"
+                  class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-bold hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- JavaScript for Quote Section -->
+        <script>
+          document.addEventListener('DOMContentLoaded', function () {
+            // Form submission
+            const quoteForm = document.getElementById('quote-form');
+            const successModal = document.getElementById('quote-success-modal');
+            const modalBackdrop = document.getElementById('modal-backdrop');
+            const closeModalBtn = document.getElementById('close-modal');
+            const confirmButton = document.getElementById('confirm-button');
+            const submitBtn = document.getElementById('quote-submit');
+
+            // Reference to the element that triggered the modal
+            let lastFocusedElement = null;
+
+            // Function to open success modal
+            function openModal() {
+              lastFocusedElement = document.activeElement;
+              successModal.classList.remove('hidden');
+              document.body.style.overflow = 'hidden';
+              successModal.setAttribute('aria-hidden', 'false');
+
+              // Focus first focusable element
+              setTimeout(() => {
+                const focusableElements = successModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                if (focusableElements.length) {
+                  focusableElements[0].focus();
+                }
+              }, 100);
+            }
+
+            // Function to close success modal
+            function closeModal() {
+              successModal.classList.add('hidden');
+              document.body.style.overflow = '';
+              successModal.setAttribute('aria-hidden', 'true');
+
+              // Return focus to the element that opened the modal
+              if (lastFocusedElement) {
+                lastFocusedElement.focus();
+              }
+            }
+
+            // Handle form submission
+            if (quoteForm) {
+              quoteForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Simple validation (in a real application, you'd do more thorough validation)
+                const firstName = document.getElementById('first-name').value;
+                const lastName = document.getElementById('last-name').value;
+                const email = document.getElementById('email').value;
+                const phone = document.getElementById('phone').value;
+
+                if (firstName && lastName && email && phone) {
+                  // In a real application, you would send data to server here
+                  // For demo purposes, just show success modal
+                  openModal();
+                  quoteForm.reset();
+                }
+              });
+            }
+
+            // Modal event listeners
+            if (closeModalBtn) {
+              closeModalBtn.addEventListener('click', closeModal);
+            }
+
+            if (confirmButton) {
+              confirmButton.addEventListener('click', closeModal);
+            }
+
+            if (modalBackdrop) {
+              modalBackdrop.addEventListener('click', closeModal);
+            }
+
+            // Close modal when pressing ESC key
+            document.addEventListener('keydown', function (e) {
+              if (e.key === 'Escape' && !successModal.classList.contains('hidden')) {
+                closeModal();
+              }
+            });
+
+            // Handle tab key navigation for focus trap in modal
+            successModal.addEventListener('keydown', function (e) {
+              if (e.key === 'Tab') {
+                const focusableElements = successModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+                const firstElement = focusableElements[0];
+                const lastElement = focusableElements[focusableElements.length - 1];
+
+                // If shift + tab and focus is on first element, move to last element
+                if (e.shiftKey && document.activeElement === firstElement) {
+                  e.preventDefault();
+                  lastElement.focus();
+                }
+                // If tab and focus is on last element, move to first element
+                else if (!e.shiftKey && document.activeElement === lastElement) {
+                  e.preventDefault();
+                  firstElement.focus();
+                }
+              }
+            });
+          });
+        </script>
+      </div>
+
+    </element>
+    <element id="3050cddd-430a-4d0a-9370-910a4a457430" data-section-id="3050cddd-430a-4d0a-9370-910a4a457430">
+
+
+      <div id="root">
+        <footer id="footer" class="bg-neutral-900 text-white pt-16 pb-8">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Footer Top Section with Logo and Newsletter -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 pb-12 border-b border-neutral-700">
+              <!-- Logo and Description -->
+              <div>
+                <div class="flex items-center mb-6">
+                  <div class="h-45 w-auto rounded-md flex items-center justify-center mr-3">
+                    <img src="./images/logo.png" alt="Logo Icon" class="h-28 w-auto">
+                  </div>
+                  <!-- <h3 class="text-2xl font-bold text-white">U & I Spaces</h3> -->
+                </div>
+                <p class="text-neutral-300 mb-6 max-w-md">
+                  Transform your spaces with our creative, luxurious, and functional interior design solutions. Based in
+                  Pune, serving clients across India with a passion for exceptional design.
+                </p>
+                <div class="flex space-x-4">
+                  <a href="https://www.facebook.com/UandIspaces"
+                    class="h-10 w-10 rounded-full bg-neutral-800 flex items-center justify-center text-neutral-400 hover:bg-red-600 hover:text-white transition-colors">
+                    <span class="sr-only">Facebook</span>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill-rule="evenodd"
+                        d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                        clip-rule="evenodd" />
+                    </svg>
+                  </a>
+                  <a href="https://www.instagram.com/you.and.i.spaces/"
+                    class="h-10 w-10 rounded-full bg-neutral-800 flex items-center justify-center text-neutral-400 hover:bg-red-600 hover:text-white transition-colors">
+                    <span class="sr-only">Instagram</span>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill-rule="evenodd"
+                        d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                        clip-rule="evenodd" />
+                    </svg>
+                  </a>
+                  <a href="https://www.youtube.com/@YouandISpaces" target="_blank" rel="noopener"
+                  class="h-10 w-10 rounded-full bg-neutral-800 flex items-center justify-center text-neutral-400 hover:bg-red-600 hover:text-white transition-colors">
+                  <span class="sr-only">YouTube</span>
+                  <i class="fab fa-youtube fa-lg"></i>
+                </a>
+
+                </div>
+              </div>
+
+              <!-- Newsletter -->
+              <!-- <div>
+          <h4 class="text-xl font-bold mb-6">Subscribe to Our Newsletter</h4>
+          <p class="text-neutral-300 mb-6">Get the latest design inspiration, trends, and exclusive offers delivered to your inbox.</p>
+          <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3">
+            <input 
+              type="email" 
+              placeholder="Your email address" 
+              class="flex-grow px-4 py-3 rounded-lg bg-neutral-800 border border-neutral-700 text-white focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+              required
+            >
+            <button 
+              type="submit" 
+              class="px-6 py-3 bg-red-600 text-white font-bold rounded-lg hover:bg-red-700 transition-colors whitespace-nowrap"
+            >
+              Subscribe
+            </button>
+          </form>
+          <p class="text-neutral-400 text-sm mt-3">We respect your privacy. Unsubscribe at any time.</p>
+        </div> -->
+            </div>
+
+            <!-- Footer Middle Section - Links -->
+            <div class="py-12 grid grid-cols-2 md:grid-cols-3 gap-8 border-b border-neutral-700">
+              <!-- Quick Links -->
+              <div>
+                <h5 class="text-lg font-semibold mb-6">Quick Links</h5>
+                <ul class="space-y-3">
+                  <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Home</a></li>
+                  <li><a href="#about-us" class="text-neutral-300 hover:text-white transition-colors">About Us</a></li>
+                  <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Services</a></li>
+                  <li><a href="#portfolio" class="text-neutral-300 hover:text-white transition-colors">Portfolio</a>
+                  </li>
+
+                  <li><a href="#contact" class="text-neutral-300 hover:text-white transition-colors">Contact</a></li>
+                </ul>
+              </div>
+
+              <!-- Services -->
+              <div>
+                <h5 class="text-lg font-semibold mb-6">Services</h5>
+                <ul class="space-y-3">
+                  <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Residential
+                      Design</a></li>
+                  <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Commercial
+                      Design</a></li>
+                  <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Space Planning</a>
+                  </li>
+                  <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Turnkey
+                      Solutions</a></li>
+                  <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Custom
+                      Furniture</a></li>
+                </ul>
+              </div>
+
+              <!-- Useful Pages -->
+              <!-- <div>
+          <h5 class="text-lg font-semibold mb-6">Useful Pages</h5>
+          <ul class="space-y-3">
+            <li><a href="#careers" class="text-neutral-300 hover:text-white transition-colors">Careers</a></li>
+            <li><a href="#quote" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
+            <li><a href="#testimonials" class="text-neutral-300 hover:text-white transition-colors">Testimonials</a></li>
+            <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">FAQs</a></li>
+            <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Terms of Service</a></li>
+          </ul>
+        </div> -->
+
+              <!-- Contact Information -->
+              <div>
+                <h5 class="text-lg font-semibold mb-6">Contact Us</h5>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 mt-0.5 mr-3 flex-shrink-0"
+                      viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd"
+                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                        clip-rule="evenodd" />
+                    </svg>
+                    <span class="text-neutral-300">Office No. 6080, Marvel Fuego, Magarpatta Rd, opp. WeWork, Amanora
+                      Park Town, Hadapsar, Pune, Maharashtra 411028</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 mt-0.5 mr-3 flex-shrink-0"
+                      viewBox="0 0 20 20" fill="currentColor">
+                      <path
+                        d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                    </svg>
+                    <span class="text-neutral-300">9822622667 / 9822622668</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 mt-0.5 mr-3 flex-shrink-0"
+                      viewBox="0 0 20 20" fill="currentColor">
+                      <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                      <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                    </svg>
+                    <span class="text-neutral-300">youandispaces@gmail.com</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 mt-0.5 mr-3 flex-shrink-0"
+                      viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd"
+                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"
+                        clip-rule="evenodd" />
+                    </svg>
+                    <span class="text-neutral-300">
+                      Mon-Sat: 10:00 AM - 7:00 PM<br>
+                      
+                      Sun: Closed
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="pt-8 flex flex-col md:flex-row justify-between items-center">
+              <p class="text-neutral-400 text-sm mb-4 md:mb-0">© 2023 U & I Spaces. All rights reserved.</p>
+
+
+            </div>
+
+            <!-- Scroll to Top Button -->
+            <div class="flex justify-center mt-8">
+              <button id="scroll-to-top"
+                class="bg-neutral-800 hover:bg-red-600 rounded-full p-3 text-white transition-colors focus:outline-none focus:ring-2 focus:ring-red-500">
+                <span class="sr-only">Scroll to top</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Cookie Consent Banner -->
+          <div id="cookie-banner"
+            class="fixed bottom-0 left-0 right-0 bg-neutral-800 p-4 flex flex-col sm:flex-row items-center justify-between z-50 transform translate-y-full transition-transform duration-300 shadow-lg"
+            aria-hidden="true">
+            <div class="flex-1 mb-4 sm:mb-0 sm:mr-8">
+              <p class="text-sm text-neutral-300">
+                We use cookies to enhance your experience. By continuing to visit this site you agree to our use of
+                cookies.
+                <a href="#" class="text-red-400 hover:text-red-300">Learn more</a>
+              </p>
+            </div>
+            <div class="flex flex-shrink-0 gap-3">
+              <button id="reject-cookies"
+                class="px-4 py-2 bg-neutral-700 text-white rounded-lg hover:bg-neutral-600 transition-colors text-sm">
+                Reject All
+              </button>
+              <button id="accept-cookies"
+                class="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors text-sm">
+                Accept All
+              </button>
+            </div>
+          </div>
+        </footer>
+
+        <!-- JavaScript for Footer Functionality -->
+        <script>
+          document.addEventListener('DOMContentLoaded', function () {
+            // Newsletter Form
+            const newsletterForm = document.getElementById('newsletter-form');
+
+            // Scroll to Top functionality
+            const scrollToTopBtn = document.getElementById('scroll-to-top');
+
+            // Cookie Banner
+            const cookieBanner = document.getElementById('cookie-banner');
+            const acceptCookiesBtn = document.getElementById('accept-cookies');
+            const rejectCookiesBtn = document.getElementById('reject-cookies');
+
+            // Newsletter Form Submission
+            if (newsletterForm) {
+              newsletterForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                const emailInput = newsletterForm.querySelector('input[type="email"]');
+                const submitBtn = newsletterForm.querySelector('button[type="submit"]');
+
+                if (emailInput.value && isValidEmail(emailInput.value)) {
+                  // In a real application, you would send this to your server
+                  const originalBtnText = submitBtn.textContent;
+                  submitBtn.textContent = 'Subscribed!';
+                  submitBtn.disabled = true;
+
+                  // Reset form after 2 seconds
+                  setTimeout(() => {
+                    submitBtn.textContent = originalBtnText;
+                    submitBtn.disabled = false;
+                    emailInput.value = '';
+                  }, 2000);
+                }
+              });
+            }
+
+            // Scroll to Top Button
+            if (scrollToTopBtn) {
+              // Show/hide button based on scroll position
+              window.addEventListener('scroll', function () {
+                if (window.pageYOffset > 300) {
+                  scrollToTopBtn.classList.add('opacity-100');
+                  scrollToTopBtn.classList.remove('opacity-0');
+                } else {
+                  scrollToTopBtn.classList.add('opacity-0');
+                  scrollToTopBtn.classList.remove('opacity-100');
+                }
+              });
+
+              // Scroll to top when clicked
+              scrollToTopBtn.addEventListener('click', function () {
+                window.scrollTo({
+                  top: 0,
+                  behavior: 'smooth'
+                });
+              });
+            }
+
+            // Cookie Banner Functionality
+            if (cookieBanner) {
+              // Check if user has already made a choice
+              const cookieConsent = localStorage.getItem('cookieConsent');
+
+              if (!cookieConsent) {
+                // Show cookie banner after 2 seconds
+                setTimeout(() => {
+                  cookieBanner.classList.remove('translate-y-full');
+                  cookieBanner.setAttribute('aria-hidden', 'false');
+                }, 2000);
+              }
+
+              // Accept Cookies
+              if (acceptCookiesBtn) {
+                acceptCookiesBtn.addEventListener('click', function () {
+                  localStorage.setItem('cookieConsent', 'accepted');
+                  hideCookieBanner();
+                });
+              }
+
+              // Reject Cookies
+              if (rejectCookiesBtn) {
+                rejectCookiesBtn.addEventListener('click', function () {
+                  localStorage.setItem('cookieConsent', 'rejected');
+                  hideCookieBanner();
+                });
+              }
+
+              // Function to hide cookie banner
+              function hideCookieBanner() {
+                cookieBanner.classList.add('translate-y-full');
+
+                // After transition finishes, set aria-hidden
+                setTimeout(() => {
+                  cookieBanner.setAttribute('aria-hidden', 'true');
+                }, 300);
+              }
+            }
+
+            // Helper function to validate email
+            function isValidEmail(email) {
+              const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+              return emailRegex.test(email);
+            }
+          });
+        </script>
+      </div>
+
+    </element>
+    </div>
+  </main>
+
+  <!-- {bodyScripts} -->
+</body>
+
+</html>
