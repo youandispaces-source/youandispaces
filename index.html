@@ -283,6 +283,8 @@
                     class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Process</a></li>
                 <li><a href="#testimonials"
                     class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Testimonials</a></li>
+                <li><a href="#reviews"
+                    class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Reviews</a></li>
                     <li><a href="#whyu&i"
                       class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Why U&I
                     </a></li>
@@ -323,6 +325,8 @@
                       class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Process</a></li>
                   <li><a href="#testimonials"
                       class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Testimonials</a></li>
+                  <li><a href="#reviews"
+                      class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Reviews</a></li>
                       <li><a href="#whyu&i"
                         class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Why U&I
                       </a></li>
@@ -1004,8 +1008,91 @@
                   data-filter="furniture">Custom Furniture</button>
               </div>
 
-              <!-- Portfolio Grid (items are injected from portfolio-data.js) -->
+              <!-- Portfolio Grid -->
               <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/bedroom.jpg" alt="Contemporary bedroom design with workspace"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Luxurious Bedroom Suite</h3>
+                      <p class="text-white/80">Residential Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item commercial cursor-pointer group" data-category="commercial">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/workspace.jpg" alt="Modern collaborative workspace design"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Collaborative Workspace</h3>
+                      <p class="text-white/80">Commercial Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/modern.jpg" alt="Elegant living room design with natural light"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Modern Living Space</h3>
+                      <p class="text-white/80">Residential Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item commercial cursor-pointer group" data-category="commercial">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/luxuary.jpg" alt="High-end retail space design"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Luxury Retail Experience</h3>
+                      <p class="text-white/80">Commercial Design</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item furniture cursor-pointer group" data-category="furniture">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/dining.jpg" alt="Custom designed dining table"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Bespoke Dining Collection</h3>
+                      <p class="text-white/80">Custom Furniture</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item residential cursor-pointer group" data-category="residential">
+                  <div class="relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="./images/kitchen.jpg" alt="Minimalist kitchen design with island"
+                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
+                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                    <div
+                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                      <h3 class="text-white text-xl font-bold">Contemporary Kitchen</h3>
+                      <p class="text-white/80">Residential Design</p>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <!-- Load More Button -->
@@ -1095,18 +1182,24 @@
             </div>
           </section>
 
-          <!-- Portfolio JavaScript (uses portfolio-data.js config) -->
-          <script src="./portfolio-data.js"></script>
+          <!-- Portfolio JavaScript -->
           <script>
             document.addEventListener('DOMContentLoaded', function () {
+              // Get DOM elements
               const filterButtons = document.querySelectorAll('.filter-btn');
-              const portfolioGrid = document.getElementById('portfolio-grid');
+              const portfolioItems = document.querySelectorAll('.portfolio-item');
+              const loadMoreButton = document.getElementById('load-more');
               const modal = document.getElementById('project-modal');
               const modalClose = document.getElementById('modal-close');
               const modalOverlay = document.querySelector('.modal-overlay');
               const nextProjectButton = document.getElementById('next-project');
 
-              // Basic project info used inside modal
+              // Initial items to show
+              const initialItemsToShow = 6;
+              let currentItemsShown = initialItemsToShow;
+              const itemsPerLoad = 3;
+
+              // Sample project data (would come from a database in a real application)
               const projectData = [
                 {
                   id: 1,
@@ -1116,7 +1209,8 @@
                   location: "Pune, India",
                   area: "450 sq. ft.",
                   year: "2023",
-                  description: "A beautifully designed bedroom suite that combines luxury and comfort. Custom-designed furniture pieces and thoughtful lighting create a serene atmosphere."
+                  description: "A beautifully designed bedroom suite that combines luxury and comfort. Custom-designed furniture pieces and thoughtful lighting create a serene atmosphere.",
+                  gallery: ["#", "#", "#", "#"]
                 },
                 {
                   id: 2,
@@ -1126,137 +1220,103 @@
                   location: "Mumbai, India",
                   area: "2800 sq. ft.",
                   year: "2022",
-                  description: "A modern workspace designed to foster creativity and collaboration. The open layout with strategic private areas balances team interaction and focused work."
-                }
+                  description: "A modern workspace designed to foster creativity and collaboration. The open layout with strategic private areas balances team interaction and focused work.",
+                  gallery: ["#", "#", "#", "#"]
+                },
+                // Additional project data would follow the same pattern
               ];
 
-              // Build flat list from window.PORTFOLIO_IMAGES
-              let allPortfolioItems = [];
-              if (window.PORTFOLIO_IMAGES) {
-                Object.keys(window.PORTFOLIO_IMAGES).forEach((category) => {
-                  const items = window.PORTFOLIO_IMAGES[category] || [];
-                  items.forEach((item) => {
-                    allPortfolioItems.push({
-                      src: item.src,
-                      title: item.title,
-                      subtitle: item.subtitle,
-                      category
-                    });
-                  });
-                });
-              }
-
-              function createPortfolioItemElement(item, index) {
-                const wrapper = document.createElement('div');
-                wrapper.className = `portfolio-item ${item.category} cursor-pointer group`;
-                wrapper.setAttribute('data-category', item.category);
-
-                wrapper.innerHTML = `
-                  <div class="relative overflow-hidden rounded-lg shadow-lg">
-                    <img src="${item.src}" alt="${item.title}"
-                      onerror="this.onerror=null; this.src='https://placehold.co/600x400'" width="600" height="400"
-                      class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
-                    <div
-                      class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                      <h3 class="text-white text-xl font-bold">${item.title}</h3>
-                      <p class="text-white/80">${item.subtitle}</p>
-                    </div>
-                  </div>
-                `;
-
-                wrapper.addEventListener('click', () => {
-                  const projectId = (index % projectData.length) + 1;
-                  openModal(projectId);
-                });
-
-                return wrapper;
-              }
-
-              function renderPortfolioItems(filterValue) {
-                portfolioGrid.innerHTML = '';
-
-                const itemsToShow =
-                  !filterValue || filterValue === 'all'
-                    ? allPortfolioItems
-                    : allPortfolioItems.filter(
-                        (item) => item.category === filterValue
-                      );
-
-                itemsToShow.forEach((item, index) => {
-                  const el = createPortfolioItemElement(item, index);
-                  portfolioGrid.appendChild(el);
-                });
-              }
-
-              // Filter buttons
-              filterButtons.forEach((button) => {
+              // Filter functionality
+              filterButtons.forEach(button => {
                 button.addEventListener('click', () => {
-                  filterButtons.forEach((btn) =>
-                    btn.classList.remove('active', 'bg-red-600', 'text-white')
-                  );
-                  filterButtons.forEach((btn) =>
-                    btn.classList.add('text-red-600', 'bg-transparent')
-                  );
+                  // Remove active class from all buttons
+                  filterButtons.forEach(btn => btn.classList.remove('active', 'bg-red-600', 'text-white'));
+                  filterButtons.forEach(btn => btn.classList.add('text-red-600', 'bg-transparent'));
 
+                  // Add active class to clicked button
                   button.classList.add('active', 'bg-red-600', 'text-white');
                   button.classList.remove('text-red-600', 'bg-transparent');
 
                   const filterValue = button.getAttribute('data-filter');
-                  renderPortfolioItems(filterValue);
+
+                  // Show/hide items based on filter
+                  portfolioItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                      item.style.display = 'block';
+                    } else {
+                      item.style.display = 'none';
+                    }
+                  });
                 });
+              });
+
+              // Load More functionality
+              loadMoreButton.addEventListener('click', function () {
+                // Logic to show more items would go here
+                // For demonstration purposes, we'll just console log
+                console.log('Load more clicked');
+
+                // Hide load more button when no more items to load
+                // loadMoreButton.style.display = 'none';
               });
 
               // Modal functionality
               function openModal(projectId) {
-                const project =
-                  projectData.find((p) => p.id === projectId) || projectData[0];
+                // Get project data by ID
+                const project = projectData.find(p => p.id === projectId) || projectData[0];
 
-                document.getElementById('modal-title').textContent =
-                  project.title;
-                document.getElementById('modal-category').textContent =
-                  project.category;
-                document.getElementById('modal-client').textContent =
-                  project.client;
-                document.getElementById('modal-location').textContent =
-                  project.location;
-                document.getElementById('modal-area').textContent =
-                  project.area;
-                document.getElementById('modal-year').textContent =
-                  project.year;
-                document.getElementById('modal-description').textContent =
-                  project.description;
+                // Populate modal with project data
+                document.getElementById('modal-title').textContent = project.title;
+                document.getElementById('modal-category').textContent = project.category;
+                document.getElementById('modal-client').textContent = project.client;
+                document.getElementById('modal-location').textContent = project.location;
+                document.getElementById('modal-area').textContent = project.area;
+                document.getElementById('modal-year').textContent = project.year;
+                document.getElementById('modal-description').textContent = project.description;
 
+                // Show modal
                 modal.classList.remove('hidden');
-                document.body.style.overflow = 'hidden';
+                document.body.style.overflow = 'hidden'; // Prevent body scrolling
+
+                // Set focus on modal container for accessibility
                 modal.querySelector('.modal-container').focus();
               }
 
               function closeModal() {
                 modal.classList.add('hidden');
-                document.body.style.overflow = '';
+                document.body.style.overflow = ''; // Restore body scrolling
               }
 
+
+              portfolioItems.forEach((item, index) => {
+                item.addEventListener('click', () => {
+                  openModal(index + 1);
+                });
+              });
+
+
               modalClose.addEventListener('click', closeModal);
+
+              // Close modal when clicking overlay
               modalOverlay.addEventListener('click', closeModal);
 
+              // Close modal on ESC key press
               document.addEventListener('keydown', function (event) {
                 if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
                   closeModal();
                 }
               });
 
-              modal
-                .querySelector('.modal-container')
-                .addEventListener('click', function (event) {
-                  event.stopPropagation();
-                });
-
-              nextProjectButton.addEventListener('click', function () {
-                console.log('Next project clicked');
+              // Prevent click inside modal from closing it
+              modal.querySelector('.modal-container').addEventListener('click', function (event) {
+                event.stopPropagation();
               });
 
-              // Initial render (all items)
-              renderPortfolioItems('all');
+              // Next project button functionality
+              nextProjectButton.addEventListener('click', function () {
+                // Logic to show next project would go here
+                console.log('Next project clicked');
+              });
             });
           </script>
         </div>
@@ -1716,13 +1776,409 @@
             .elfsight-google-reviews .elfsight-free-widget-text {
               display: none !important;
             }
+
+            /* Reel caption: one line + inline Read more; stack when expanded */
+            #testimonials-reels-track .review-caption-block.is-expanded .review-caption-row {
+              flex-direction: column;
+              align-items: stretch;
+              gap: 0.5rem;
+            }
+
+            #testimonials-reels-track .review-caption-block.is-expanded .review-reel-caption {
+              width: 100%;
+              flex: none;
+              min-height: 0;
+            }
           </style>
-          <section id="testimonials" class="py-20 px-4 bg-neutral-50">
+          <section class="py-20 px-3 sm:px-4 md:px-5 bg-white" aria-labelledby="testimonials">
+            <div class="max-w-[min(100%,96rem)] mx-auto">
+              <div class="text-center mb-12">
+                <h2 id="testimonials"
+                  class="text-4xl md:text-5xl font-bold mb-4 scroll-mt-40 md:scroll-mt-44 lg:scroll-mt-48">Testimonials</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Hear from clients on video — short reels and stories
+                  from projects we&apos;ve delivered.</p>
+              </div>
+
+              <!-- Reel URLs and titles: edit review-links.js -->
+              <div class="mb-4">
+                <h3 class="text-xl font-semibold text-neutral-900 text-center mb-3">Video &amp; social</h3>
+                <p class="text-center text-gray-600 text-sm md:text-base max-w-2xl mx-auto mb-8 md:mb-10 leading-relaxed">
+                  Short clips and stories from Instagram — swipe the carousel, tap a card to open the reel, or use the arrows to browse.
+                </p>
+                <div class="testimonials-carousel relative px-0 sm:px-1 md:px-2" id="testimonials-carousel-wrap">
+                  <button type="button" id="testimonials-reels-prev"
+                    class="absolute left-0 top-1/2 z-10 -translate-y-1/2 rounded-full border border-neutral-200 bg-white p-2.5 text-neutral-700 shadow-md transition hover:border-neutral-300 hover:bg-neutral-100 hover:text-neutral-900 disabled:pointer-events-none disabled:opacity-30 md:p-3"
+                    aria-label="Previous testimonials">
+                    <svg class="h-5 w-5 md:h-6 md:w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                  </button>
+                  <button type="button" id="testimonials-reels-next"
+                    class="absolute right-0 top-1/2 z-10 -translate-y-1/2 rounded-full border border-neutral-200 bg-white p-2.5 text-neutral-700 shadow-md transition hover:border-neutral-300 hover:bg-neutral-100 hover:text-neutral-900 disabled:pointer-events-none disabled:opacity-30 md:p-3"
+                    aria-label="Next testimonials">
+                    <svg class="h-5 w-5 md:h-6 md:w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                  </button>
+                  <div id="testimonials-reels-viewport"
+                    class="relative overflow-hidden mx-5 sm:mx-6 md:mx-8 lg:mx-9 py-2 rounded-lg shadow-[inset_14px_0_18px_-10px_rgba(0,0,0,0.08),inset_-14px_0_18px_-10px_rgba(0,0,0,0.08)]">
+                    <div id="testimonials-reels-track"
+                      class="flex items-stretch gap-3 md:gap-4 lg:gap-5 transition-transform duration-500 ease-out will-change-transform"></div>
+                  </div>
+                </div>
+              </div>
+              <script src="review-links.js"></script>
+              <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                  var track = document.getElementById('testimonials-reels-track');
+                  var viewport = document.getElementById('testimonials-reels-viewport');
+                  var btnPrev = document.getElementById('testimonials-reels-prev');
+                  var btnNext = document.getElementById('testimonials-reels-next');
+                  var links = window.REVIEW_REEL_LINKS;
+                  if (!track || !viewport || !links || !links.length) return;
+
+                  var currentIndex = 0;
+                  var cardClass = 'testimonial-reel-slide group flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200/90 bg-white shadow-sm transition-[box-shadow,border-color,background-color] duration-300 ease-out hover:border-neutral-300 hover:bg-neutral-50/90 hover:shadow-[0_8px_30px_-8px_rgba(0,0,0,0.08)] flex-shrink-0';
+                  var playSvg = '<svg class="h-5 w-5 text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)] ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+                  var arrowSvg = '<svg class="ml-1 h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>';
+
+                  function hidePlaceholder(img, ph) {
+                    img.classList.remove('opacity-0');
+                    img.classList.add('opacity-100');
+                    ph.classList.add('opacity-0', 'pointer-events-none');
+                  }
+
+                  /** Strip likes / comments / view counts from Instagram link-preview blobs — keep caption only. */
+                  function sanitizeInstagramCaption(s) {
+                    if (!s || typeof s !== 'string') return '';
+                    var t = s.replace(/\r\n/g, '\n').trim();
+                    t = t.replace(/^[-–—]\s*/, '');
+                    t = t.replace(/^[\w.@]+\s+on\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}\s*:\s*/i, '');
+                    t = t.replace(/^[\w.@]+\s+on\s+\d{1,2}\s+[A-Za-z]+\s+\d{4}\s*:\s*/i, '');
+                    t = t.replace(/^[\w.@]+\s+on\s+instagram\s*:\s*/i, '');
+                    var qm = t.match(/[\u201c"]([^\u201d"]+)[\u201d"]/) || t.match(/"([^"]+)"/);
+                    if (qm && qm[1] && qm[1].trim().length >= 2) {
+                      t = qm[1].trim();
+                    } else {
+                      t = t.replace(/^[\s\u201c"'«]+|[\s\u201d"'»]+$/g, '').trim();
+                    }
+                    t = t.replace(/^on\s+instagram\s*[:\-]?\s*/i, '');
+                    t = t.replace(/^instagram\s*[:\-]\s*/i, '');
+                    t = t.replace(/\bview all\s+\d+[\s\w]*comment(s)?\.?\b/gi, '');
+                    t = t.replace(/\b\d+\s+others?\s+commented\b/gi, '');
+                    var prev;
+                    do {
+                      prev = t;
+                      t = t.replace(/(\s*[·•|,]\s*|\s+)([\d.,]+[KkMm]?|[\d.,]+)\s*(likes?|comment(s)?)\s*$/i, '');
+                      t = t.replace(/^\s*([\d.,]+[KkMm]?|[\d.,]+)\s*(likes?|comment(s)?)\s*$/i, '');
+                    } while (t !== prev);
+                    t = t.replace(/\s*[·•|,]\s*([\d.,]+[KkMm]?|[\d.,]+)\s*(likes?|comment(s)?)/gi, '');
+                    t = t.replace(/\b([\d.,]+[KkMm]?|[\d.,]+)\s+(likes?|comment(s)?)\b/gi, '');
+                    var lines = t.split(/\n/).map(function (l) { return l.trim(); }).filter(function (L) {
+                      if (!L) return false;
+                      if (/^([\d.,]+[KkMm]?|[\d.,]+)\s*(likes?|comment(s)?)\s*$/i.test(L)) return false;
+                      if (/^view all\b/i.test(L)) return false;
+                      return true;
+                    });
+                    t = lines.join('\n').trim();
+                    t = t.replace(/\s*[·•|,;]\s*$/g, '').replace(/^\s*[·•|,;]\s*/g, '').trim();
+                    t = t.replace(/\n{3,}/g, '\n\n');
+                    t = t.replace(/#[^\s#]+/g, '');
+                    t = t.replace(/@[a-zA-Z0-9._]+/g, '');
+                    t = t.replace(/[ \t\u00A0]{2,}/g, ' ');
+                    t = t.replace(/ *\n */g, '\n');
+                    return t.trim();
+                  }
+
+                  /** Reel caption from link-preview metadata (og:description / title). Instagram may omit this for some reels. */
+                  function captionFromMicrolinkData(d) {
+                    if (!d) return '';
+                    var rawDesc = d.description;
+                    var desc = (typeof rawDesc === 'string' ? rawDesc : (rawDesc && rawDesc.value) || '').trim();
+                    var tit = (d.title && String(d.title).trim()) || '';
+                    var pub = (d.publisher && String(d.publisher).trim()) || '';
+                    var junk = /^(instagram|login\s*•?\s*instagram|instagram\s*\|\s*instagram)$/i;
+                    if (junk.test(tit)) tit = '';
+                    if (junk.test(desc)) desc = '';
+                    var igBlob = /[\u201c"]|on\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}\s*:/i;
+                    var out = '';
+                    if (igBlob.test(desc)) out = desc;
+                    else if (igBlob.test(tit)) out = tit;
+                    else if (desc) out = desc;
+                    else if (tit) out = tit;
+                    else if (pub) out = pub;
+                    return sanitizeInstagramCaption(out);
+                  }
+
+                  function escAttr(s) {
+                    return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+                  }
+
+                  function sliceCaptionPreview(s, n) {
+                    if (!s || s.length <= n) return s;
+                    var cut = s.slice(0, n).trim();
+                    var sp = cut.lastIndexOf(' ');
+                    if (sp > n * 0.55) cut = cut.slice(0, sp);
+                    return cut + '…';
+                  }
+
+                  function refreshTestimonialCaptionClamps() {
+                    if (!track) return;
+                    track.querySelectorAll('.review-caption-block').forEach(function (block) {
+                      var captionEl = block.querySelector('.review-reel-caption');
+                      var btn = block.querySelector('.review-reel-read-more');
+                      if (!captionEl || !btn) return;
+                      if (btn.dataset.expanded === '1') return;
+                      var t = captionEl.dataset.fullText || '';
+                      if (!t) {
+                        captionEl.textContent = '';
+                        btn.classList.add('hidden');
+                        return;
+                      }
+                      captionEl.textContent = t;
+                      captionEl.classList.add('line-clamp-1');
+                      captionEl.classList.remove('max-h-40', 'overflow-y-auto');
+                      var needs = captionEl.scrollHeight > captionEl.clientHeight + 1;
+                      if (needs) {
+                        btn.classList.remove('hidden');
+                        btn.textContent = 'Read more';
+                        btn.setAttribute('aria-expanded', 'false');
+                        btn.dataset.expanded = '0';
+                      } else {
+                        btn.classList.add('hidden');
+                        captionEl.classList.remove('line-clamp-1');
+                      }
+                    });
+                  }
+
+                  function setupCaptionReadMore(captionEl, btn, fullText) {
+                    if (!captionEl || !btn) return;
+                    var t = (fullText && String(fullText).trim()) || '';
+                    captionEl.dataset.fullText = t;
+                    btn.dataset.expanded = '0';
+                    btn.setAttribute('aria-expanded', 'false');
+                    if (!t) {
+                      captionEl.textContent = '';
+                      btn.classList.add('hidden');
+                      captionEl.classList.remove('line-clamp-1', 'max-h-40', 'overflow-y-auto');
+                      return;
+                    }
+                    captionEl.textContent = t;
+                    captionEl.classList.add('line-clamp-1');
+                    captionEl.classList.remove('max-h-40', 'overflow-y-auto');
+                    btn.classList.add('hidden');
+                    btn.textContent = 'Read more';
+                    btn.onclick = function (e) {
+                      e.preventDefault();
+                      e.stopPropagation();
+                      var block = captionEl.closest('.review-caption-block');
+                      var full = captionEl.dataset.fullText || '';
+                      if (btn.dataset.expanded === '1') {
+                        captionEl.textContent = full;
+                        captionEl.classList.add('line-clamp-1');
+                        captionEl.classList.remove('max-h-40', 'overflow-y-auto');
+                        btn.dataset.expanded = '0';
+                        btn.setAttribute('aria-expanded', 'false');
+                        btn.textContent = 'Read more';
+                        if (block) block.classList.remove('is-expanded');
+                        requestAnimationFrame(function () {
+                          requestAnimationFrame(refreshTestimonialCaptionClamps);
+                        });
+                      } else {
+                        captionEl.textContent = full;
+                        captionEl.classList.remove('line-clamp-1');
+                        captionEl.classList.add('max-h-40', 'overflow-y-auto');
+                        btn.dataset.expanded = '1';
+                        btn.setAttribute('aria-expanded', 'true');
+                        btn.textContent = 'Read less';
+                        if (block) block.classList.add('is-expanded');
+                      }
+                    };
+                  }
+
+                  function applyReelText(card, imgEl, captionEl, readMoreBtn, text) {
+                    var t = (text && String(text).trim()) || '';
+                    var tip = t.length > 140 ? sliceCaptionPreview(t, 137) : t;
+                    card.setAttribute('title', tip ? tip + ' — open on Instagram' : '');
+                    imgEl.setAttribute('alt', t ? t.slice(0, 300) : 'Instagram reel');
+                    setupCaptionReadMore(captionEl, readMoreBtn, t);
+                    requestAnimationFrame(function () {
+                      requestAnimationFrame(refreshTestimonialCaptionClamps);
+                    });
+                  }
+
+                  function loadReelCard(item, i) {
+                    var fallback = item.title || ('Reel ' + (i + 1));
+                    var href = escAttr(item.url);
+                    var card = document.createElement('div');
+                    card.className = cardClass;
+                    card.innerHTML =
+                      '<a href="' + href + '" target="_blank" rel="noopener noreferrer" class="review-reel-media group relative block shrink-0 aspect-[4/5] w-full overflow-hidden bg-neutral-200">' +
+                      '<img class="review-reel-thumb h-full w-full object-cover opacity-0 transition-[opacity,transform] duration-500 ease-out group-hover:scale-[1.04]" alt="" loading="lazy" />' +
+                      '<div class="review-reel-thumb-ph absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-red-800 via-red-600 to-neutral-800 transition-opacity duration-300">' +
+                      '<span class="rounded-full bg-white/20 p-2 backdrop-blur-sm">' +
+                      '<svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>' +
+                      '</span>' +
+                      '</div>' +
+                      '<div class="pointer-events-none absolute inset-0 flex items-center justify-center bg-gradient-to-t from-black/25 via-black/0 to-black/0 opacity-80 transition-opacity duration-500 group-hover:opacity-100 group-hover:from-black/40 group-hover:via-black/15">' +
+                      '<span class="testimonial-play-btn flex h-9 w-9 items-center justify-center rounded-full bg-red-600/90 backdrop-blur-md shadow-[0_4px_18px_rgba(220,38,38,0.4)] ring-2 ring-white/50 ring-offset-1 ring-offset-black/10 transition-all duration-500 ease-out group-hover:scale-[1.06] group-hover:bg-red-700 group-hover:ring-white/90 group-hover:shadow-[0_8px_26px_rgba(220,38,38,0.5)] group-hover:ring-offset-red-600/25">' + playSvg + '</span>' +
+                      '</div>' +
+                      '</a>' +
+                      '<div class="flex min-h-0 flex-1 flex-col p-3 md:p-4">' +
+                      '<div class="review-caption-block flex min-h-0 min-w-0 flex-col pb-2">' +
+                      '<div class="review-caption-row flex min-h-0 min-w-0 flex-row items-center gap-x-1.5">' +
+                      '<p class="review-reel-caption min-w-0 flex-1 break-words text-sm md:text-[15px] font-medium leading-snug text-neutral-900"></p>' +
+                      '<button type="button" class="review-reel-read-more hidden shrink-0 text-xs md:text-sm font-medium text-neutral-500 hover:text-neutral-700 hover:underline rounded outline-none focus-visible:ring-1 focus-visible:ring-neutral-300/70 focus-visible:ring-offset-0">Read more</button>' +
+                      '</div>' +
+                      '</div>' +
+                      '<span class="mt-2 text-xs md:text-sm text-neutral-500">Tap to watch on Instagram.</span>' +
+                      '<a href="' + href + '" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center text-xs md:text-sm font-medium text-red-600 hover:text-red-700">View reel' + arrowSvg + '</a>' +
+                      '</div>';
+
+                    var imgEl = card.querySelector('.review-reel-thumb');
+                    var phEl = card.querySelector('.review-reel-thumb-ph');
+                    var capEl = card.querySelector('.review-reel-caption');
+                    var readMoreBtn = card.querySelector('.review-reel-read-more');
+
+                    track.appendChild(card);
+                    applyReelText(card, imgEl, capEl, readMoreBtn, fallback);
+
+                    function onImgFail() {
+                      imgEl.removeAttribute('src');
+                    }
+
+                    function useMicrolinkData(d) {
+                      if (!d) return;
+                      if (!item.useLocalTitle) {
+                        var cap = captionFromMicrolinkData(d);
+                        if (cap) applyReelText(card, imgEl, capEl, readMoreBtn, cap);
+                      }
+                      if (item.thumbnail) return;
+                      var u = (d.image && d.image.url) || (d.screenshot && d.screenshot.url);
+                      if (!u) return;
+                      imgEl.onload = function () { hidePlaceholder(imgEl, phEl); };
+                      imgEl.onerror = onImgFail;
+                      imgEl.src = u;
+                    }
+
+                    if (item.thumbnail) {
+                      imgEl.onload = function () { hidePlaceholder(imgEl, phEl); };
+                      imgEl.onerror = onImgFail;
+                      imgEl.src = item.thumbnail;
+                      fetch('https://api.microlink.io/?url=' + encodeURIComponent(item.url))
+                        .then(function (r) { return r.json(); })
+                        .then(function (body) { useMicrolinkData(body && body.data); })
+                        .catch(function () { /* keep fallback text */ });
+                      return;
+                    }
+
+                    fetch('https://api.microlink.io/?url=' + encodeURIComponent(item.url))
+                      .then(function (r) { return r.json(); })
+                      .then(function (body) { useMicrolinkData(body && body.data); })
+                      .catch(function () { /* fallback label already shown */ });
+                  }
+
+                  var maxIndex = 0;
+
+                  function getGapPx() {
+                    var w = window.innerWidth;
+                    if (w >= 1024) return 20;
+                    if (w >= 768) return 16;
+                    return 12;
+                  }
+
+                  function getSlidesPerView() {
+                    var w = window.innerWidth;
+                    if (w < 640) return 1;
+                    if (w < 1024) return 2;
+                    return 4;
+                  }
+
+                  function layoutTestimonialsCarousel() {
+                    var slides = track.querySelectorAll('.testimonial-reel-slide');
+                    if (!slides.length) return;
+                    var spv = getSlidesPerView();
+                    var vw = viewport.clientWidth;
+                    var g = getGapPx();
+                    var slideW = (vw - (spv - 1) * g) / spv;
+                    slides.forEach(function (el) {
+                      el.style.width = slideW + 'px';
+                      el.style.minWidth = slideW + 'px';
+                      el.style.maxWidth = slideW + 'px';
+                    });
+                    maxIndex = Math.max(0, slides.length - spv);
+                    currentIndex = Math.min(currentIndex, maxIndex);
+                    updateTestimonialsTransform();
+                    updateTestimonialsButtons();
+                    requestAnimationFrame(function () {
+                      requestAnimationFrame(refreshTestimonialCaptionClamps);
+                    });
+                  }
+
+                  function updateTestimonialsTransform() {
+                    var slides = track.querySelectorAll('.testimonial-reel-slide');
+                    if (!slides[0]) return;
+                    var cs = window.getComputedStyle(track);
+                    var g = parseFloat(cs.columnGap || cs.gap) || getGapPx();
+                    var slideW = slides[0].offsetWidth;
+                    var offset = currentIndex * (slideW + g);
+                    track.style.transform = 'translateX(' + (-offset) + 'px)';
+                  }
+
+                  function updateTestimonialsButtons() {
+                    var slides = track.querySelectorAll('.testimonial-reel-slide');
+                    var spv = getSlidesPerView();
+                    var hideNav = slides.length <= spv;
+                    if (viewport) {
+                      if (hideNav) {
+                        viewport.className = 'overflow-hidden py-2 mx-0';
+                      } else {
+                        viewport.className = 'overflow-hidden mx-8 sm:mx-10 md:mx-12 lg:mx-14 py-2';
+                      }
+                    }
+                    if (btnPrev) {
+                      btnPrev.disabled = currentIndex <= 0;
+                      btnPrev.classList.toggle('hidden', hideNav);
+                    }
+                    if (btnNext) {
+                      btnNext.disabled = currentIndex >= maxIndex;
+                      btnNext.classList.toggle('hidden', hideNav);
+                    }
+                  }
+
+                  function stepTestimonialsCarousel(delta) {
+                    currentIndex = Math.max(0, Math.min(currentIndex + delta, maxIndex));
+                    updateTestimonialsTransform();
+                    updateTestimonialsButtons();
+                  }
+
+                  links.forEach(function (item, i) {
+                    loadReelCard(item, i);
+                  });
+
+                  requestAnimationFrame(function () {
+                    requestAnimationFrame(layoutTestimonialsCarousel);
+                  });
+                  var resizeT;
+                  window.addEventListener('resize', function () {
+                    clearTimeout(resizeT);
+                    resizeT = setTimeout(layoutTestimonialsCarousel, 120);
+                  });
+
+                  if (btnPrev) btnPrev.addEventListener('click', function () { stepTestimonialsCarousel(-1); });
+                  if (btnNext) btnNext.addEventListener('click', function () { stepTestimonialsCarousel(1); });
+                });
+              </script>
+            </div>
+          </section>
+
+          <section id="reviews" class="py-20 px-4 bg-neutral-50">
             <div class="max-w-7xl mx-auto">
-              <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">What Our Clients Say </h2>
+              <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Reviews</h2>
                 <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our clients trust us to create spaces that reflect
-                  their vision and exceed their expectations.</p>
+                  their vision and exceed their expectations — see what people say on Google.</p>
+              </div>
+
+              <div class="mb-4 text-center">
+                <h3 class="text-xl font-semibold text-neutral-900">Google reviews</h3>
+                <p class="mt-2 text-sm text-neutral-600">Ratings and feedback from Google.</p>
               </div>
 
               <!-- Elfsight Google Reviews | Untitled Google Reviews -->
@@ -1740,13 +2196,14 @@
           </section>
         </div>
 
-        <!-- JavaScript for Testimonial Carousel -->
+        <!-- Optional carousel script (only runs if #testimonialTrack, #prevBtn, #nextBtn exist) -->
         <script>
           document.addEventListener('DOMContentLoaded', function () {
             const track = document.getElementById('testimonialTrack');
             const prevBtn = document.getElementById('prevBtn');
             const nextBtn = document.getElementById('nextBtn');
             const indicators = document.querySelectorAll('.indicator-btn');
+            if (!track || !prevBtn || !nextBtn) return;
 
             let currentIndex = 0;
             let slideWidth = 100;
@@ -1834,8 +2291,8 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-              <!-- Contact Form -->
-              <div class="bg-neutral-50 rounded-xl shadow-lg p-8 md:p-10">
+              <!-- Contact Form (anchor for #quote-form in nav / footer) -->
+              <div id="quote-form" class="bg-neutral-50 rounded-xl shadow-lg p-8 md:p-10 scroll-mt-32">
                 <h3 class="text-2xl font-bold mb-6">Send us a message</h3>
                 <form id="contact-form" class="space-y-6">
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -2442,7 +2899,7 @@
         <script>
           document.addEventListener('DOMContentLoaded', function () {
             // Form submission
-            const quoteForm = document.getElementById('quote-form');
+            const quoteForm = document.querySelector('#quote-form form');
             const successModal = document.getElementById('quote-success-modal');
             const modalBackdrop = document.getElementById('modal-backdrop');
             const closeModalBtn = document.getElementById('close-modal');
@@ -2620,13 +3077,16 @@
               <div>
                 <h5 class="text-lg font-semibold mb-6">Quick Links</h5>
                 <ul class="space-y-3">
-                  <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Home</a></li>
-                  <li><a href="#about-us" class="text-neutral-300 hover:text-white transition-colors">About Us</a></li>
+                  <li><a href="#hero" class="text-neutral-300 hover:text-white transition-colors">Home</a></li>
+                  <li><a href="#about" class="text-neutral-300 hover:text-white transition-colors">About</a></li>
                   <li><a href="#services" class="text-neutral-300 hover:text-white transition-colors">Services</a></li>
-                  <li><a href="#portfolio" class="text-neutral-300 hover:text-white transition-colors">Portfolio</a>
-                  </li>
-
+                  <li><a href="#portfolio" class="text-neutral-300 hover:text-white transition-colors">Portfolio</a></li>
+                  <li><a href="#process" class="text-neutral-300 hover:text-white transition-colors">Process</a></li>
+                  <li><a href="#testimonials" class="text-neutral-300 hover:text-white transition-colors">Testimonials</a></li>
+                  <li><a href="#reviews" class="text-neutral-300 hover:text-white transition-colors">Reviews</a></li>
+                  <li><a href="#whyu&i" class="text-neutral-300 hover:text-white transition-colors">Why U&amp;I</a></li>
                   <li><a href="#contact" class="text-neutral-300 hover:text-white transition-colors">Contact</a></li>
+                  <li><a href="#quote-form" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
                 </ul>
               </div>
 
@@ -2653,7 +3113,7 @@
           <ul class="space-y-3">
             <li><a href="#careers" class="text-neutral-300 hover:text-white transition-colors">Careers</a></li>
             <li><a href="#quote" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
-            <li><a href="#testimonials" class="text-neutral-300 hover:text-white transition-colors">Testimonials</a></li>
+            <li><a href="#reviews" class="text-neutral-300 hover:text-white transition-colors">Reviews</a></li>
             <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">FAQs</a></li>
             <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Privacy Policy</a></li>
             <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Terms of Service</a></li>
@@ -2728,9 +3188,30 @@
           </div>
 
           <!-- Cookie Consent Banner -->
+          <div id="cookie-banner"
+            class="fixed bottom-0 left-0 right-0 bg-neutral-800 p-4 flex flex-col sm:flex-row items-center justify-between z-50 transform translate-y-full transition-transform duration-300 shadow-lg"
+            aria-hidden="true">
+            <div class="flex-1 mb-4 sm:mb-0 sm:mr-8">
+              <p class="text-sm text-neutral-300">
+                We use cookies to enhance your experience. By continuing to visit this site you agree to our use of
+                cookies.
+                <a href="#" class="text-red-400 hover:text-red-300">Learn more</a>
+              </p>
+            </div>
+            <div class="flex flex-shrink-0 gap-3">
+              <button id="reject-cookies"
+                class="px-4 py-2 bg-neutral-700 text-white rounded-lg hover:bg-neutral-600 transition-colors text-sm">
+                Reject All
+              </button>
+              <button id="accept-cookies"
+                class="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors text-sm">
+                Accept All
+              </button>
+            </div>
+          </div>
         </footer>
 
-        <!-- JavaScript for Footer Functionality (newsletter + scroll-to-top only) -->
+        <!-- JavaScript for Footer Functionality -->
         <script>
           document.addEventListener('DOMContentLoaded', function () {
             // Newsletter Form
@@ -2738,6 +3219,11 @@
 
             // Scroll to Top functionality
             const scrollToTopBtn = document.getElementById('scroll-to-top');
+
+            // Cookie Banner
+            const cookieBanner = document.getElementById('cookie-banner');
+            const acceptCookiesBtn = document.getElementById('accept-cookies');
+            const rejectCookiesBtn = document.getElementById('reject-cookies');
 
             // Newsletter Form Submission
             if (newsletterForm) {
@@ -2748,10 +3234,12 @@
                 const submitBtn = newsletterForm.querySelector('button[type="submit"]');
 
                 if (emailInput.value && isValidEmail(emailInput.value)) {
+                  // In a real application, you would send this to your server
                   const originalBtnText = submitBtn.textContent;
                   submitBtn.textContent = 'Subscribed!';
                   submitBtn.disabled = true;
 
+                  // Reset form after 2 seconds
                   setTimeout(() => {
                     submitBtn.textContent = originalBtnText;
                     submitBtn.disabled = false;
@@ -2763,6 +3251,7 @@
 
             // Scroll to Top Button
             if (scrollToTopBtn) {
+              // Show/hide button based on scroll position
               window.addEventListener('scroll', function () {
                 if (window.pageYOffset > 300) {
                   scrollToTopBtn.classList.add('opacity-100');
@@ -2773,12 +3262,53 @@
                 }
               });
 
+              // Scroll to top when clicked
               scrollToTopBtn.addEventListener('click', function () {
                 window.scrollTo({
                   top: 0,
                   behavior: 'smooth'
                 });
               });
+            }
+
+            // Cookie Banner Functionality
+            if (cookieBanner) {
+              // Check if user has already made a choice
+              const cookieConsent = localStorage.getItem('cookieConsent');
+
+              if (!cookieConsent) {
+                // Show cookie banner after 2 seconds
+                setTimeout(() => {
+                  cookieBanner.classList.remove('translate-y-full');
+                  cookieBanner.setAttribute('aria-hidden', 'false');
+                }, 2000);
+              }
+
+              // Accept Cookies
+              if (acceptCookiesBtn) {
+                acceptCookiesBtn.addEventListener('click', function () {
+                  localStorage.setItem('cookieConsent', 'accepted');
+                  hideCookieBanner();
+                });
+              }
+
+              // Reject Cookies
+              if (rejectCookiesBtn) {
+                rejectCookiesBtn.addEventListener('click', function () {
+                  localStorage.setItem('cookieConsent', 'rejected');
+                  hideCookieBanner();
+                });
+              }
+
+              // Function to hide cookie banner
+              function hideCookieBanner() {
+                cookieBanner.classList.add('translate-y-full');
+
+                // After transition finishes, set aria-hidden
+                setTimeout(() => {
+                  cookieBanner.setAttribute('aria-hidden', 'true');
+                }, 300);
+              }
             }
 
             // Helper function to validate email
