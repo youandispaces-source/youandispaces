@@ -28,6 +28,11 @@ window.PORTFOLIO_IMAGES = {
       subtitle: 'Commercial Design'
     },
     {
+      src: './images/workspace.jpg',
+      title: 'Collaborative Workspace',
+      subtitle: 'Commercial Design'
+    },
+    {
       src: './images/luxuary.jpg',
       title: 'Luxury Retail Experience',
       subtitle: 'Commercial Design'
