@@ -34,8 +34,8 @@ window.PORTFOLIO_IMAGES = {
     },
     {
       src: 'ChatGPT Image Mar 28, 2026, 07_46_22 PM.png',
-      title: 'Luxury Retail Experience',
-      subtitle: 'Commercial Design'
+      title: 'Luxury Bathroom Renovations',
+      subtitle: 'Residential Design'
     }
   ],
   furniture: [
