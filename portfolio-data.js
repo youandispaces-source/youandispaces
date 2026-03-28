@@ -19,6 +19,11 @@ window.PORTFOLIO_IMAGES = {
       src: './images/kitchen.jpg',
       title: 'Contemporary Kitchen',
       subtitle: 'Residential Designs'
+    },
+    {
+      src: './images/imresizer-bathroom.jpg',
+      title: 'Luxury Bathroom Renovations',
+      subtitle: 'Residential Design'
     }
   ],
   commercial: [
@@ -32,11 +37,6 @@ window.PORTFOLIO_IMAGES = {
       title: 'Collaborative Workspace',
       subtitle: 'Commercial Design'
     },
-    {
-      src: 'ChatGPT Image Mar 28, 2026, 07_46_22 PM.png',
-      title: 'Luxury Bathroom Renovations',
-      subtitle: 'Residential Design'
-    }
   ],
   furniture: [
     {
