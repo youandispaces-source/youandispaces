@@ -33,7 +33,7 @@ window.PORTFOLIO_IMAGES = {
       subtitle: 'Commercial Design'
     },
     {
-      src: './images/luxuary.jpg',
+      src: 'ChatGPT Image Mar 28, 2026, 07_46_22 PM.png',
       title: 'Luxury Retail Experience',
       subtitle: 'Commercial Design'
     }
