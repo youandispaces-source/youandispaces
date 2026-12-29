@@ -3247,6 +3247,17 @@
 
         <style>
           #quote-panel.boq-locked [data-amt], #quote-panel.boq-locked [data-sec], #quote-panel.boq-locked .boq-atamt { display: none; }
+          @keyframes boq-reveal { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+          @keyframes boq-total-pop { 0% { opacity: 0; transform: scale(0.9); } 60% { opacity: 1; transform: scale(1.06); } 100% { transform: scale(1); } }
+          #quote-panel:not(.boq-locked) [data-amt], #quote-panel:not(.boq-locked) [data-sec], #quote-panel:not(.boq-locked) .boq-atamt {
+            animation: boq-reveal 0.5s ease-out both;
+          }
+          #boq-estimate:not(.hidden) { animation: boq-reveal 0.5s ease-out both; }
+          #boq-estimate:not(.hidden) #boq-total { display: inline-block; animation: boq-total-pop 0.7s ease-out 0.2s both; }
+          @media (prefers-reduced-motion: reduce) {
+            #quote-panel:not(.boq-locked) [data-amt], #quote-panel:not(.boq-locked) [data-sec], #quote-panel:not(.boq-locked) .boq-atamt,
+            #boq-estimate:not(.hidden), #boq-estimate:not(.hidden) #boq-total { animation: none; }
+          }
         </style>
         <div id="boq-sections" class="mt-4"></div>
 
