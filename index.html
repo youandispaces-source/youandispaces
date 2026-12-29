@@ -16,7 +16,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <meta name="description"
-    content="Premium residential and commercial interior design services in Pune. U & I Spaces combines creativity, luxury, and functionality for sophisticated living and working spaces.">
+    content="Interior design and turnkey execution by U&amp;I Spaces in Hadapsar and Baner, Pune. 15 years of experience and 100+ completed projects. Book a complimentary initial consultation.">
+  <link rel="canonical" href="https://www.youandispaces.com/">
   <meta name="theme-color" content="#ffffff">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="robots" content="index, follow">
@@ -75,10 +76,7 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <title>U & I Spaces </title>
-  <!-- SEO Description -->
-  <meta name="description"
-    content="Premium residential and commercial interior design services in Pune. U &amp; I Spaces combines creativity, luxury, and functionality for sophisticated living and working spaces.">
+  <title>Interior Designers in Hadapsar &amp; Baner, Pune | U &amp; I Spaces</title>
 
   <!-- Performance optimization: Preload critical resources -->
   <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
@@ -197,16 +195,17 @@
   <meta name="baidu-verification" content="">
   <meta name="yandex-verification" content="">
   <meta name="bing-verification" content="">
-  <meta property="og:title" content="">
-  <meta property="og:description" content="">
-  <meta property="og:image" content="">
+  <meta property="og:title" content="U &amp; I Spaces | Interior Designers in Pune">
+  <meta property="og:description" content="Interior design and turnkey execution in Hadapsar and Baner, Pune. 15 years of experience and 100+ completed projects.">
+  <meta property="og:image" content="https://www.youandispaces.com/images/logo.png">
+  <meta property="og:url" content="https://www.youandispaces.com/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="U &amp; I Spaces Interior Design">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="">
-  <meta name="twitter:description" content="">
-  <meta name="twitter:image" content="">
+  <meta name="twitter:title" content="U &amp; I Spaces | Interior Designers in Pune">
+  <meta name="twitter:description" content="Interior design and turnkey execution in Hadapsar and Baner, Pune. 15 years of experience and 100+ completed projects.">
+  <meta name="twitter:image" content="https://www.youandispaces.com/images/logo.png">
 
 
   <!-- Font Links -->
@@ -301,9 +300,6 @@
                     </a></li>
                 <li><a href="#contact"
                     class="text-neutral-800 hover:text-red-600 transition-colors duration-300">Contact</a></li>
-                <li><a href="#quote-form"
-                    class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition-colors duration-300">Get
-                    a Quote</a></li>
               </ul>
 
               <!-- Mobile Navigation Button -->
@@ -343,9 +339,6 @@
                       </a></li>
                   <li><a href="#contact"
                       class="text-neutral-800 text-md block py-2 border-b border-neutral-100">Contact</a></li>
-                  <li class="text-center"><a href="#quote-form"
-                      class="bg-red-600 text-white text-md block py-3 text-center rounded">Get a
-                      Quote</a></li>
                 </ul>
               </div>
             </nav>
@@ -440,7 +433,7 @@
                   <a href="#portfolio"
                     class="px-8 py-4 bg-red-600 text-white font-medium rounded-lg hover:bg-red-600 transition-all duration-300 text-center shadow-lg hover:shadow-xl hover:-translate-y-1">View
                     Our Work</a>
-                  <a href="#contact"
+                  <a href="#get-a-quote"
                     class="px-8 py-4 bg-transparent border-2 border-white text-white font-medium rounded-lg hover:bg-white/10 transition-all duration-300 text-center shadow-lg hover:shadow-xl hover:-translate-y-1">Get
                     a Quote</a>
                 </div>
@@ -557,16 +550,12 @@
                   <!-- Stats -->
                   <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-8">
                     <div>
-                      <p class="text-3xl font-bold text-red-600">14+</p>
+                      <p class="text-3xl font-bold text-red-600">15</p>
                       <p class="text-neutral-700">Years Experience</p>
                     </div>
                     <div>
                       <p class="text-3xl font-bold text-red-600">100+</p>
                       <p class="text-neutral-700">Projects Completed</p>
-                    </div>
-                    <div>
-                      <p class="text-3xl font-bold text-red-600">99%</p>
-                      <p class="text-neutral-700">Client Satisfaction</p>
                     </div>
                   </div>
                 </div>
@@ -2306,6 +2295,7 @@
               <div id="quote-form" class="bg-neutral-50 rounded-xl shadow-lg p-8 md:p-10 scroll-mt-32">
                 <h3 class="text-2xl font-bold mb-6">Send us a message</h3>
                 <form id="contact-form" class="space-y-6">
+                  <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div>
                       <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
@@ -2610,21 +2600,43 @@
               }
             }
 
-            // Handle form submission
+            // Handle form submission: sends the enquiry by email via Web3Forms
             if (contactForm) {
-              contactForm.addEventListener('submit', function (e) {
+              var contactStatus = document.createElement('p');
+              contactStatus.className = 'text-sm mt-3';
+              contactStatus.setAttribute('role', 'status');
+              submitFormBtn.insertAdjacentElement('afterend', contactStatus);
+
+              contactForm.addEventListener('submit', async function (e) {
                 e.preventDefault();
+                if (contactForm.querySelector('input[name="botcheck"]').checked) return;
 
-                // Simple validation (in a real application, you'd do more thorough validation)
-                const name = document.getElementById('name').value;
-                const email = document.getElementById('email').value;
-                const message = document.getElementById('message').value;
+                var subjectSelect = document.getElementById('subject');
+                var subjectText = subjectSelect.options[subjectSelect.selectedIndex].text;
+                var originalText = submitFormBtn.textContent;
+                submitFormBtn.disabled = true;
+                submitFormBtn.textContent = 'Sending...';
+                contactStatus.className = 'text-sm mt-3';
+                contactStatus.textContent = '';
 
-                if (name && email && message) {
-                  // In a real application, you would send data to server here
-                  // For demo purposes, just show success modal
+                try {
+                  await sendEnquiry({
+                    subject: 'Website enquiry (' + subjectText + ') from ' + document.getElementById('name').value,
+                    from_name: 'U&I Spaces website',
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    enquiry_type: subjectText,
+                    message: document.getElementById('message').value
+                  });
                   openModal();
                   contactForm.reset();
+                } catch (err) {
+                  contactStatus.className = 'text-sm mt-3 text-red-600';
+                  contactStatus.textContent = 'Sorry, we could not send your message. Please call 9822622667 or email youandispaces@gmail.com.';
+                } finally {
+                  submitFormBtn.disabled = false;
+                  submitFormBtn.textContent = originalText;
                 }
               });
             }
@@ -2871,148 +2883,7 @@
             </div>
           </div>
 
-          <!-- Quote Submission Success Modal -->
-          <div id="quote-success-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden"
-            aria-modal="true" aria-hidden="true">
-            <!-- Background Overlay -->
-            <div class="fixed inset-0 bg-black bg-opacity-75 transition-opacity" id="modal-backdrop"></div>
 
-            <!-- Modal Content -->
-            <div class="relative bg-white rounded-lg w-full max-w-md mx-4 p-8 shadow-xl transform transition-all"
-              id="modal-content">
-              <!-- Close Button -->
-              <button id="close-modal"
-                class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 focus:outline-none focus:ring-2 focus:ring-red-500 p-1 rounded-full bg-white shadow-sm z-10">
-                <span class="sr-only">Close</span>
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
-                  stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-              </button>
-
-              <!-- Success Content -->
-              <div class="text-center">
-                <div class="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-green-100 mb-6">
-                  <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
-                  </svg>
-                </div>
-                <h3 class="text-2xl font-bold text-gray-900 mb-2">Quote Request Received!</h3>
-                <p class="text-gray-600 mb-6">Thank you for your interest. Our design team will review your project
-                  details and contact you within 24-48 hours.</p>
-                <button id="confirm-button"
-                  class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-bold hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
-                  Close
-                </button>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- JavaScript for Quote Section -->
-        <script>
-          document.addEventListener('DOMContentLoaded', function () {
-            // Form submission
-            const quoteForm = document.querySelector('#quote-form form');
-            const successModal = document.getElementById('quote-success-modal');
-            const modalBackdrop = document.getElementById('modal-backdrop');
-            const closeModalBtn = document.getElementById('close-modal');
-            const confirmButton = document.getElementById('confirm-button');
-            const submitBtn = document.getElementById('quote-submit');
-
-            // Reference to the element that triggered the modal
-            let lastFocusedElement = null;
-
-            // Function to open success modal
-            function openModal() {
-              lastFocusedElement = document.activeElement;
-              successModal.classList.remove('hidden');
-              document.body.style.overflow = 'hidden';
-              successModal.setAttribute('aria-hidden', 'false');
-
-              // Focus first focusable element
-              setTimeout(() => {
-                const focusableElements = successModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
-                if (focusableElements.length) {
-                  focusableElements[0].focus();
-                }
-              }, 100);
-            }
-
-            // Function to close success modal
-            function closeModal() {
-              successModal.classList.add('hidden');
-              document.body.style.overflow = '';
-              successModal.setAttribute('aria-hidden', 'true');
-
-              // Return focus to the element that opened the modal
-              if (lastFocusedElement) {
-                lastFocusedElement.focus();
-              }
-            }
-
-            // Handle form submission
-            if (quoteForm) {
-              quoteForm.addEventListener('submit', function (e) {
-                e.preventDefault();
-
-                // Simple validation (in a real application, you'd do more thorough validation)
-                const firstName = document.getElementById('first-name').value;
-                const lastName = document.getElementById('last-name').value;
-                const email = document.getElementById('email').value;
-                const phone = document.getElementById('phone').value;
-
-                if (firstName && lastName && email && phone) {
-                  // In a real application, you would send data to server here
-                  // For demo purposes, just show success modal
-                  openModal();
-                  quoteForm.reset();
-                }
-              });
-            }
-
-            // Modal event listeners
-            if (closeModalBtn) {
-              closeModalBtn.addEventListener('click', closeModal);
-            }
-
-            if (confirmButton) {
-              confirmButton.addEventListener('click', closeModal);
-            }
-
-            if (modalBackdrop) {
-              modalBackdrop.addEventListener('click', closeModal);
-            }
-
-            // Close modal when pressing ESC key
-            document.addEventListener('keydown', function (e) {
-              if (e.key === 'Escape' && !successModal.classList.contains('hidden')) {
-                closeModal();
-              }
-            });
-
-            // Handle tab key navigation for focus trap in modal
-            successModal.addEventListener('keydown', function (e) {
-              if (e.key === 'Tab') {
-                const focusableElements = successModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
-                const firstElement = focusableElements[0];
-                const lastElement = focusableElements[focusableElements.length - 1];
-
-                // If shift + tab and focus is on first element, move to last element
-                if (e.shiftKey && document.activeElement === firstElement) {
-                  e.preventDefault();
-                  lastElement.focus();
-                }
-                // If tab and focus is on last element, move to first element
-                else if (!e.shiftKey && document.activeElement === lastElement) {
-                  e.preventDefault();
-                  firstElement.focus();
-                }
-              }
-            });
-          });
-        </script>
       </div>
 
     </element>
@@ -3101,7 +2972,7 @@
                   <li><a href="#reviews" class="text-neutral-300 hover:text-white transition-colors">Reviews</a></li>
                   <li><a href="#whyu&i" class="text-neutral-300 hover:text-white transition-colors">Why U&amp;I</a></li>
                   <li><a href="#contact" class="text-neutral-300 hover:text-white transition-colors">Contact</a></li>
-                  <li><a href="#quote-form" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
+                  <li><a href="#get-a-quote" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
                 </ul>
               </div>
 
@@ -3126,8 +2997,7 @@
               <!-- <div>
           <h5 class="text-lg font-semibold mb-6">Useful Pages</h5>
           <ul class="space-y-3">
-            <li><a href="#careers" class="text-neutral-300 hover:text-white transition-colors">Careers</a></li>
-            <li><a href="#quote" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
+                        <li><a href="#get-a-quote" class="text-neutral-300 hover:text-white transition-colors">Get a Quote</a></li>
             <li><a href="#reviews" class="text-neutral-300 hover:text-white transition-colors">Reviews</a></li>
             <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">FAQs</a></li>
             <li><a href="#" class="text-neutral-300 hover:text-white transition-colors">Privacy Policy</a></li>
@@ -3184,7 +3054,7 @@
 
             <!-- Footer Bottom -->
             <div class="pt-8 flex flex-col md:flex-row justify-between items-center">
-              <p class="text-neutral-400 text-sm mb-4 md:mb-0">© 2023 U & I Spaces. All rights reserved.</p>
+              <p class="text-neutral-400 text-sm mb-4 md:mb-0">© 2026 U & I Spaces. All rights reserved.</p>
 
 
             </div>
@@ -3340,6 +3210,388 @@
   </main>
 
   <!-- {bodyScripts} -->
+
+  <!-- Get a Quote: customisable BOQ pop-up (opened by every link to #get-a-quote) -->
+  <div id="quote-panel-wrap" class="fixed inset-0 z-[60] hidden" aria-hidden="true">
+    <div id="quote-backdrop" class="absolute inset-0 bg-black bg-opacity-60"></div>
+    <aside id="quote-panel" role="dialog" aria-modal="true" aria-labelledby="quote-title"
+      class="absolute right-0 top-0 h-full w-full md:max-w-3xl bg-white shadow-2xl overflow-y-auto translate-x-full transition-transform duration-300 ease-out">
+      <div class="p-5 md:p-8">
+        <div class="flex justify-between items-start">
+          <div>
+            <h2 id="quote-title" class="text-2xl font-bold text-gray-900">Get an approximate quote</h2>
+            <p class="text-sm text-gray-600 mt-1">Choose your home size, then tick or untick any item and change quantities. Your total updates as you go.</p>
+          </div>
+          <button type="button" id="quote-close" class="text-gray-500 hover:text-gray-700 p-1 ml-4" aria-label="Close quote form">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="sticky top-0 bg-white pt-4 pb-3 mt-4 border-b border-gray-200 z-10">
+          <fieldset class="flex flex-wrap gap-2">
+            <legend class="sr-only">Home size</legend>
+            <label><input type="radio" name="boq-bhk" value="2BHK" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-full border border-gray-300 text-sm font-medium cursor-pointer peer-checked:bg-red-600 peer-checked:border-red-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-red-500">2 BHK</span></label>
+            <label><input type="radio" name="boq-bhk" value="3BHK" class="peer sr-only" checked><span class="inline-block px-4 py-2 rounded-full border border-gray-300 text-sm font-medium cursor-pointer peer-checked:bg-red-600 peer-checked:border-red-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-red-500">3 BHK</span></label>
+            <label><input type="radio" name="boq-bhk" value="4BHK" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-full border border-gray-300 text-sm font-medium cursor-pointer peer-checked:bg-red-600 peer-checked:border-red-600 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-red-500">4 BHK</span></label>
+          </fieldset>
+          <div id="boq-estimate" class="hidden flex justify-between items-end mt-3 gap-4">
+            <div>
+              <p class="text-xs text-gray-600">Approximate total, before GST</p>
+              <p class="text-2xl font-bold text-red-600">&#8377;<span id="boq-total">0</span></p>
+            </div>
+            <button type="button" id="boq-reset" class="text-sm text-gray-700 underline hover:text-red-600">Reset to standard package</button>
+          </div>
+        </div>
+
+        <style>
+          @keyframes boq-reveal { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+          @keyframes boq-total-pop { 0% { opacity: 0; transform: scale(0.9); } 60% { opacity: 1; transform: scale(1.06); } 100% { transform: scale(1); } }
+          #boq-estimate:not(.hidden) { animation: boq-reveal 0.5s ease-out both; }
+          #boq-estimate:not(.hidden) #boq-total { display: inline-block; animation: boq-total-pop 0.7s ease-out 0.2s both; }
+          @media (prefers-reduced-motion: reduce) {
+            #boq-estimate:not(.hidden), #boq-estimate:not(.hidden) #boq-total { animation: none; }
+          }
+        </style>
+        <div id="boq-sections" class="mt-4"></div>
+
+        <div class="mt-6">
+          <h3 class="font-semibold text-gray-900">At-actual items (not in the total)</h3>
+          <p class="text-xs text-gray-600">These are charged at actual cost. Amounts shown are indicative.</p>
+          <ul id="boq-atactual" class="mt-2 text-sm space-y-1"></ul>
+        </div>
+
+        <div class="mt-6">
+          <details>
+            <summary class="font-semibold text-gray-900 cursor-pointer">Terms and conditions</summary>
+            <ul id="boq-terms" class="mt-2 text-xs text-gray-600 list-disc pl-5 space-y-1"></ul>
+          </details>
+        </div>
+
+        <form id="quote-form-slide" class="mt-8 space-y-4 border-t border-gray-200 pt-6">
+          <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <h3 class="font-semibold text-gray-900">Your details</h3>
+          <div>
+            <label for="quote-location" class="block text-sm font-medium text-gray-700 mb-1">Location</label>
+            <select id="quote-location" name="location" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500">
+              <option value="">Select location</option>
+              <option value="Hadapsar">Hadapsar, Pune</option>
+              <option value="Baner">Baner, Pune</option>
+              <option value="Other Pune">Other area in Pune</option>
+              <option value="Outside Pune">Outside Pune</option>
+            </select>
+          </div>
+          <div id="quote-location-other-wrap" class="hidden">
+            <label for="quote-location-detail" class="block text-sm font-medium text-gray-700 mb-1">Please mention your area or city</label>
+            <input type="text" id="quote-location-detail" name="location_detail" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500" placeholder="e.g. Kothrud, Pune or Mumbai">
+          </div>
+          <div>
+            <label for="quote-name" class="block text-sm font-medium text-gray-700 mb-1">Full name</label>
+            <input type="text" id="quote-name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500">
+          </div>
+          <div>
+            <label for="quote-email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+            <input type="email" id="quote-email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500">
+          </div>
+          <div>
+            <label for="quote-phone" class="block text-sm font-medium text-gray-700 mb-1">Phone number</label>
+            <input type="tel" id="quote-phone" name="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500">
+          </div>
+          <div>
+            <label for="quote-message" class="block text-sm font-medium text-gray-700 mb-1">Anything else we should know? <span class="text-gray-400">(optional)</span></label>
+            <textarea id="quote-message" name="message" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500"></textarea>
+          </div>
+          <div class="flex items-start">
+            <input id="quote-consent" name="consent" type="checkbox" required class="mt-1 h-4 w-4 text-red-600 focus:ring-red-500 border-gray-300 rounded">
+            <label for="quote-consent" class="ml-2 block text-sm text-gray-600">I agree to be contacted by U &amp; I Spaces about my enquiry.</label>
+          </div>
+          <button type="submit" id="quote-submit" class="w-full bg-red-600 text-white py-3 px-6 rounded-lg font-bold hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 disabled:opacity-60">
+            Send my quote enquiry
+          </button>
+          <div id="quote-status" role="status" class="text-sm"></div>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    // Standard BOQ (July 2026) with client rates, from the Standard 2BHK / 3BHK / 4BHK sheets.
+    // Amounts are before GST. 4BHK = 3BHK items plus an approximate extra-space line.
+    var BOQ = {"2BHK": {"sections": [{"name": "Foyer", "lines": [{"id": "sta6", "sr": "1", "item": "Safety Door", "desc": "Made in Blockboard & laminate with standard hardware, lock and jaali (1X4)", "basis": "sq ft", "qty": 21, "rate": 1217.94871795, "amount": 25576.923077, "sheet_total": 25576.92, "row": 6, "uses_area": true, "J": 1, "I": 21}, {"id": "sta7", "sr": "", "item": "Safety Door", "desc": "Door frame", "basis": "sq ft", "qty": 21, "rate": 576.92307692, "amount": 12115.384615, "sheet_total": 12115.38, "row": 7, "uses_area": true, "J": 1, "I": 21}, {"id": "sta8", "sr": "2", "item": "Shoe rack", "desc": "Made in ply & laminate", "basis": "sq ft", "qty": 7.5, "rate": 1602.56410256, "amount": 12019.230769, "sheet_total": 12019.23, "row": 8, "uses_area": true, "J": 1, "I": 7.5}]}, {"name": "Living & Dining", "lines": [{"id": "sta10", "sr": "1", "item": "TV Unit", "desc": "Floating Drawers", "basis": "sq ft", "qty": 7.5, "rate": 1923.07692308, "amount": 14423.076923, "sheet_total": 14423.08, "row": 10, "uses_area": true, "J": 1, "I": 7.5}, {"id": "sta11", "sr": "", "item": "TV Unit", "desc": "Paneling for TV unit (Laminate finish)", "basis": "sq ft", "qty": 36, "rate": 769.23076923, "amount": 27692.307692, "sheet_total": 27692.31, "row": 11, "uses_area": true, "J": 1, "I": 36}, {"id": "sta12", "sr": "2", "item": "Mandir", "desc": "Made in ply & laminate", "basis": "sq ft", "qty": 12, "rate": 1602.56410256, "amount": 19230.769231, "sheet_total": 19230.77, "row": 12, "uses_area": true, "J": 1, "I": 12}, {"id": "sta13", "sr": "", "item": "Mandir", "desc": "CNC Cut Acrylic Jali on back side", "basis": "sq ft", "qty": 6, "rate": 961.53846154, "amount": 5769.230769, "sheet_total": 5769.23, "row": 13, "uses_area": true, "J": 1, "I": 6}]}, {"name": "Kitchen", "lines": [{"id": "sta15", "sr": "1", "item": "Tandem Trolleys", "desc": "Tandem Drawers without Accessories; Tandem Drawer 1; Tandem Drawer 2; Tandem Drawer 3; Tandem Drawer 4; Tandem Drawer 5", "basis": "nos", "qty": 5, "rate": 8333.33333333, "amount": 41666.666667, "sheet_total": 35750, "row": 15, "uses_area": false, "J": 5, "I": null}, {"id": "sta21", "sr": "2", "item": "Undercounter storage", "desc": "Undercounter storage - Boxing", "basis": "sq ft", "qty": 35, "rate": 1602.56410256, "amount": 56089.74359, "sheet_total": 56089.74, "row": 21, "uses_area": true, "J": 1, "I": 35}, {"id": "sta22", "sr": "3", "item": "Overhead above platform", "desc": "Overhead unit -storage", "basis": "sq ft", "qty": 22, "rate": 1602.56410256, "amount": 35256.410256, "sheet_total": 35256.41, "row": 22, "uses_area": true, "J": 1, "I": 22}, {"id": "sta23", "sr": "", "item": "Overhead above platform", "desc": "Loft above overhead (Frame and shutter)", "basis": "sq ft", "qty": 28, "rate": 1217.94871795, "amount": 34102.564103, "sheet_total": 34102.56, "row": 23, "uses_area": true, "J": 1, "I": 28}]}, {"name": "Dry Balcony", "lines": [{"id": "sta25", "sr": "1", "item": "Overhead Storage", "desc": "Overhead Storage above Washing machine - Boxing", "basis": "sq ft", "qty": 4, "rate": 1602.56410256, "amount": 6410.25641, "sheet_total": 6410.26, "row": 25, "uses_area": true, "J": 1, "I": 4}]}, {"name": "Kid's Bedroom", "lines": [{"id": "sta27", "sr": "1", "item": "Queen Size bed", "desc": "Queen Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 30, "rate": 1410.25641026, "amount": 42307.692308, "sheet_total": 42307.69, "row": 27, "uses_area": true, "J": 1, "I": 30}, {"id": "sta28", "sr": "", "item": "Queen Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 10, "rate": 961.53846154, "amount": 9615.384615, "sheet_total": 9615.38, "row": 28, "uses_area": true, "J": 1, "I": 10}, {"id": "sta29", "sr": "2", "item": "Wardrobe", "desc": "Openable wardrobe-Standard Module", "basis": "sq ft", "qty": 35, "rate": 1602.56410256, "amount": 56089.74359, "sheet_total": 56089.74, "row": 29, "uses_area": true, "J": 1, "I": 35}, {"id": "sta30", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 10, "rate": 1217.94871795, "amount": 12179.487179, "sheet_total": 12179.49, "row": 30, "uses_area": true, "J": 1, "I": 10}, {"id": "sta31", "sr": "3", "item": "Study table", "desc": "Floating Drawers", "basis": "sq ft", "qty": 6, "rate": 1923.07692308, "amount": 11538.461538, "sheet_total": 11538.46, "row": 31, "uses_area": true, "J": 1, "I": 6}, {"id": "sta32", "sr": "", "item": "Study table", "desc": "Overhead unit", "basis": "sq ft", "qty": 6, "rate": 1602.56410256, "amount": 9615.384615, "sheet_total": 9615.38, "row": 32, "uses_area": true, "J": 1, "I": 6}]}, {"name": "Master Bedroom", "lines": [{"id": "sta34", "sr": "1", "item": "King Size bed", "desc": "King Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 39, "rate": 1410.25641026, "amount": 55000.0, "sheet_total": 55000, "row": 34, "uses_area": true, "J": 1, "I": 39}, {"id": "sta35", "sr": "", "item": "King Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 15, "rate": 961.53846154, "amount": 14423.076923, "sheet_total": 14423.08, "row": 35, "uses_area": true, "J": 1, "I": 15}, {"id": "sta36", "sr": "2", "item": "Side table", "desc": "Side Table", "basis": "nos", "qty": 2, "rate": 7692.30769231, "amount": 15384.615385, "sheet_total": 15384.62, "row": 36, "uses_area": false, "J": 2, "I": 3}, {"id": "sta37", "sr": "3", "item": "Wardrobe", "desc": "Openable wardrobe -Standard Module", "basis": "sq ft", "qty": 42, "rate": 1602.56410256, "amount": 67307.692308, "sheet_total": 67307.69, "row": 37, "uses_area": true, "J": 1, "I": 42}, {"id": "sta38", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 12, "rate": 1217.94871795, "amount": 14615.384615, "sheet_total": 14615.38, "row": 38, "uses_area": true, "J": 1, "I": 12}, {"id": "sta39", "sr": "4", "item": "Mirror", "desc": "Mirror on Wall", "basis": "sq ft", "qty": 8, "rate": 576.92307692, "amount": 4615.384615, "sheet_total": 4615.38, "row": 39, "uses_area": true, "J": 1, "I": 8}]}, {"name": "Bathroom", "lines": [{"id": "sta41", "sr": "1", "item": "Vanity storage", "desc": "Frame & shutters Storage Below Basin Counter", "basis": "sq ft", "qty": 8, "rate": 1602.56410256, "amount": 12820.512821, "sheet_total": 12820.51, "row": 41, "uses_area": true, "J": 2, "I": 4}]}, {"name": "Others", "lines": [{"id": "sta43", "sr": "1", "item": "False Ceiling (excluding exterior and bathrooms)", "desc": "Plain Minimal False Ceiling Design.This is budgetary and will change as per final designs.", "basis": "sq ft", "qty": 500, "rate": 83.33333333, "amount": 41666.666667, "sheet_total": 41666.67, "row": 43, "uses_area": true, "J": 1, "I": 500}, {"id": "sta44", "sr": "2", "item": "Electrical Labour", "desc": "Electrical Labour [Considered basic points ONLY ] This is budgetary and will change as per final designs and number of points", "basis": "lump sum", "qty": 1, "rate": 70512.82051282, "amount": 70512.820513, "sheet_total": 70512.82, "row": 44, "uses_area": false, "J": null, "I": null}, {"id": "sta46", "sr": "4", "item": "Painting (excluding exterior and bathrooms)", "desc": "Ceiling (Tractor Emulsion). This is budgetary and will change as per actual area", "basis": "sq ft", "qty": 650, "rate": 23.07692308, "amount": 15000.0, "sheet_total": 15000, "row": 46, "uses_area": true, "J": 1, "I": 650}, {"id": "sta47", "sr": "", "item": "Painting (excluding exterior and bathrooms)", "desc": "Walls (Luster Paint- oil based). This is budgetary and will change as per actual area", "basis": "sq ft", "qty": 1625, "rate": 32.05128205, "amount": 52083.333333, "sheet_total": 52083.33, "row": 47, "uses_area": true, "J": 1, "I": 1625}, {"id": "sta48", "sr": "5", "item": "Miscellanous", "desc": "Waste management (upto 4 trips),Transportation, Material Handling.", "basis": "lump sum", "qty": 1, "rate": 25641.02564103, "amount": 25641.025641, "sheet_total": 20000, "row": 48, "uses_area": false, "J": 1, "I": null}]}], "atActual": [{"name": "Electrical Fittings", "desc": "Electrical Fittings", "amount": null, "row": 45, "note": "At actual"}, {"name": "Curtain", "desc": "Curtains", "amount": 60000, "row": 52, "note": "At actual (indicative, not in total)"}, {"name": "Sofa", "desc": "Sofa", "amount": 60000, "row": 53, "note": "At actual (indicative, not in total)"}, {"name": "Dinning table", "desc": "Dinning table", "amount": 40000, "row": 54, "note": "At actual (indicative, not in total)"}, {"name": "Lights fixtures", "desc": "Lights fixtures", "amount": 35000, "row": 55, "note": "At actual (indicative, not in total)"}], "total": 820769.23}, "3BHK": {"sections": [{"name": "Foyer", "lines": [{"id": "sta6", "sr": "1", "item": "Safety Door", "desc": "Made in Blockboard & laminate with standard hardware, lock and jaali (1X4)", "basis": "sq ft", "qty": 21, "rate": 1217.94871795, "amount": 25576.923077, "sheet_total": 25576.92, "row": 6, "uses_area": true, "J": 1, "I": 21}, {"id": "sta7", "sr": "", "item": "Safety Door", "desc": "Door frame", "basis": "sq ft", "qty": 21, "rate": 576.92307692, "amount": 12115.384615, "sheet_total": 12115.38, "row": 7, "uses_area": true, "J": 1, "I": 21}, {"id": "sta8", "sr": "2", "item": "Panelling", "desc": "Paneling made in ply & laminate", "basis": "sq ft", "qty": 24, "rate": 769.23076923, "amount": 18461.538462, "sheet_total": 18461.54, "row": 8, "uses_area": true, "J": 1, "I": 24}, {"id": "sta9", "sr": "3", "item": "Shoe rack", "desc": "Made in ply & laminate", "basis": "sq ft", "qty": 7.5, "rate": 1602.56410256, "amount": 12019.230769, "sheet_total": 12019.23, "row": 9, "uses_area": true, "J": 1, "I": 7.5}]}, {"name": "Living & Dining", "lines": [{"id": "sta11", "sr": "1", "item": "TV Unit", "desc": "Floating Drawers", "basis": "sq ft", "qty": 7.5, "rate": 1923.07692308, "amount": 14423.076923, "sheet_total": 14423.08, "row": 11, "uses_area": true, "J": 1, "I": 7.5}, {"id": "sta12", "sr": "", "item": "TV Unit", "desc": "Paneling for TV unit (Laminate finish)", "basis": "sq ft", "qty": 36, "rate": 769.23076923, "amount": 27692.307692, "sheet_total": 27692.31, "row": 12, "uses_area": true, "J": 1, "I": 36}, {"id": "sta13", "sr": "2", "item": "Mandir", "desc": "Made in ply & laminate", "basis": "sq ft", "qty": 12, "rate": 1602.56410256, "amount": 19230.769231, "sheet_total": 19230.77, "row": 13, "uses_area": true, "J": 1, "I": 12}, {"id": "sta14", "sr": "", "item": "Mandir", "desc": "CNC Cut Acrylic Jali on back side", "basis": "sq ft", "qty": 6, "rate": 961.53846154, "amount": 5769.230769, "sheet_total": 5769.23, "row": 14, "uses_area": true, "J": 1, "I": 6}]}, {"name": "Kitchen", "lines": [{"id": "sta16", "sr": "1", "item": "Tandem Trolleys", "desc": "Tandem Drawers without Accessories; Tandem Drawer 1; Tandem Drawer 2; Tandem Drawer 3; Tandem Drawer 4; Tandem Drawer 5", "basis": "nos", "qty": 5, "rate": 8333.33333333, "amount": 41666.666667, "sheet_total": 35750, "row": 16, "uses_area": false, "J": 5, "I": null}, {"id": "sta22", "sr": "2", "item": "Undercounter storage", "desc": "Undercounter storage - Boxing", "basis": "sq ft", "qty": 35, "rate": 1602.56410256, "amount": 56089.74359, "sheet_total": 56089.74, "row": 22, "uses_area": true, "J": 1, "I": 35}, {"id": "sta23", "sr": "3", "item": "Overhead above platform", "desc": "Overhead unit -storage", "basis": "sq ft", "qty": 22, "rate": 1602.56410256, "amount": 35256.410256, "sheet_total": 35256.41, "row": 23, "uses_area": true, "J": 1, "I": 22}, {"id": "sta24", "sr": "", "item": "Overhead above platform", "desc": "Loft above overhead (Frame and shutter)", "basis": "sq ft", "qty": 28, "rate": 1217.94871795, "amount": 34102.564103, "sheet_total": 34102.56, "row": 24, "uses_area": true, "J": 1, "I": 28}]}, {"name": "Dry Balcony", "lines": [{"id": "sta26", "sr": "1", "item": "Overhead Storage", "desc": "Overhead Storage above Washing machine - Boxing", "basis": "sq ft", "qty": 4, "rate": 1602.56410256, "amount": 6410.25641, "sheet_total": 6410.26, "row": 26, "uses_area": true, "J": 1, "I": 4}]}, {"name": "Parents Bedroom", "lines": [{"id": "sta28", "sr": "1", "item": "Queen Size bed", "desc": "Queen Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 32.5, "rate": 1410.25641026, "amount": 45833.333333, "sheet_total": 45833.33, "row": 28, "uses_area": true, "J": 1, "I": 32.5}, {"id": "sta29", "sr": "", "item": "Queen Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 12.5, "rate": 961.53846154, "amount": 12019.230769, "sheet_total": 12019.23, "row": 29, "uses_area": true, "J": 1, "I": 12.5}, {"id": "sta30", "sr": "2", "item": "Side Table", "desc": "", "basis": "nos", "qty": 1, "rate": 7692.30769231, "amount": 7692.307692, "sheet_total": 7692.31, "row": 30, "uses_area": false, "J": 1, "I": 3}, {"id": "sta31", "sr": "3", "item": "Wardrobe", "desc": "Openable-Standard Module", "basis": "sq ft", "qty": 42, "rate": 1602.56410256, "amount": 67307.692308, "sheet_total": 67307.69, "row": 31, "uses_area": true, "J": 1, "I": 42}, {"id": "sta32", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 12, "rate": 1217.94871795, "amount": 14615.384615, "sheet_total": 14615.38, "row": 32, "uses_area": true, "J": 1, "I": 12}, {"id": "sta33", "sr": "4", "item": "Mirror", "desc": "Mirror on Wall", "basis": "sq ft", "qty": 8, "rate": 576.92307692, "amount": 4615.384615, "sheet_total": 4615.38, "row": 33, "uses_area": true, "J": 1, "I": 8}]}, {"name": "Kid's Bedroom", "lines": [{"id": "sta35", "sr": "1", "item": "Queen Size bed", "desc": "Queen Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 30, "rate": 1410.25641026, "amount": 42307.692308, "sheet_total": 42307.69, "row": 35, "uses_area": true, "J": 1, "I": 30}, {"id": "sta36", "sr": "", "item": "Queen Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 10, "rate": 961.53846154, "amount": 9615.384615, "sheet_total": 9615.38, "row": 36, "uses_area": true, "J": 1, "I": 10}, {"id": "sta37", "sr": "2", "item": "Wardrobe", "desc": "Openable wardrobe-Standard Module", "basis": "sq ft", "qty": 35, "rate": 1602.56410256, "amount": 56089.74359, "sheet_total": 56089.74, "row": 37, "uses_area": true, "J": 1, "I": 35}, {"id": "sta38", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 10, "rate": 1217.94871795, "amount": 12179.487179, "sheet_total": 12179.49, "row": 38, "uses_area": true, "J": 1, "I": 10}, {"id": "sta39", "sr": "3", "item": "Study table", "desc": "Floating Drawers", "basis": "sq ft", "qty": 6, "rate": 1923.07692308, "amount": 11538.461538, "sheet_total": 11538.46, "row": 39, "uses_area": true, "J": 1, "I": 6}, {"id": "sta40", "sr": "", "item": "Study table", "desc": "Overhead unit", "basis": "sq ft", "qty": 6, "rate": 1602.56410256, "amount": 9615.384615, "sheet_total": 9615.38, "row": 40, "uses_area": true, "J": 1, "I": 6}]}, {"name": "Master Bedroom", "lines": [{"id": "sta42", "sr": "1", "item": "King Size bed", "desc": "King Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 39, "rate": 1410.25641026, "amount": 55000.0, "sheet_total": 55000, "row": 42, "uses_area": true, "J": 1, "I": 39}, {"id": "sta43", "sr": "", "item": "King Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 15, "rate": 961.53846154, "amount": 14423.076923, "sheet_total": 14423.08, "row": 43, "uses_area": true, "J": 1, "I": 15}, {"id": "sta44", "sr": "2", "item": "Side table", "desc": "Side Table", "basis": "nos", "qty": 2, "rate": 7692.30769231, "amount": 15384.615385, "sheet_total": 15384.62, "row": 44, "uses_area": false, "J": 2, "I": 3}, {"id": "sta45", "sr": "3", "item": "Wardrobe", "desc": "Openable wardrobe -Standard Module", "basis": "sq ft", "qty": 42, "rate": 1602.56410256, "amount": 67307.692308, "sheet_total": 67307.69, "row": 45, "uses_area": true, "J": 1, "I": 42}, {"id": "sta46", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 12, "rate": 1217.94871795, "amount": 14615.384615, "sheet_total": 14615.38, "row": 46, "uses_area": true, "J": 1, "I": 12}, {"id": "sta47", "sr": "4", "item": "Mirror", "desc": "Mirror on Wall", "basis": "sq ft", "qty": 8, "rate": 576.92307692, "amount": 4615.384615, "sheet_total": 4615.38, "row": 47, "uses_area": true, "J": 1, "I": 8}]}, {"name": "Bathroom", "lines": [{"id": "sta49", "sr": "1", "item": "Vanity storage", "desc": "Frame & shutters Storage Below Basin Counter", "basis": "sq ft", "qty": 12, "rate": 1602.56410256, "amount": 19230.769231, "sheet_total": 19230.77, "row": 49, "uses_area": true, "J": 3, "I": 4}]}, {"name": "Others", "lines": [{"id": "sta51", "sr": "1", "item": "False Ceiling (excluding exterior and bathrooms)", "desc": "Plain Minimal False Ceiling.This is budgetary and will change as per final designs.", "basis": "sq ft", "qty": 800, "rate": 83.33333333, "amount": 66666.666667, "sheet_total": 66666.67, "row": 51, "uses_area": true, "J": 1, "I": 800}, {"id": "sta52", "sr": "2", "item": "Electrical Labour", "desc": "Electrical Labour [Considered basic points ONLY] This is budgetary and will change as per final designs and number of points", "basis": "lump sum", "qty": 1, "rate": 83333.33333333, "amount": 83333.333333, "sheet_total": 83333.33, "row": 52, "uses_area": false, "J": null, "I": null}, {"id": "sta54", "sr": "4", "item": "Painting (excluding exterior and bathrooms)", "desc": "Ceiling (Tractor Emulsion). This is budgetary and will change as per actual area", "basis": "sq ft", "qty": 1000, "rate": 23.07692308, "amount": 23076.923077, "sheet_total": 23076.92, "row": 54, "uses_area": true, "J": 1, "I": 1000}, {"id": "sta55", "sr": "", "item": "Painting (excluding exterior and bathrooms)", "desc": "Walls (Luster Paint- oil based). This is budgetary and will change as per actual area", "basis": "sq ft", "qty": 2500, "rate": 32.05128205, "amount": 80128.205128, "sheet_total": 80128.21, "row": 55, "uses_area": true, "J": 1, "I": 2500}, {"id": "sta56", "sr": "5", "item": "Miscellanous", "desc": "Waste management (upto 4 trips),Transportation, Material Handling.", "basis": "nos", "qty": 1, "rate": 25641.02564103, "amount": 25641.025641, "sheet_total": 20000, "row": 56, "uses_area": false, "J": 1, "I": null}]}], "atActual": [{"name": "Electrical Fittings", "desc": "Electrical Fittings", "amount": null, "row": 53, "note": "At actual"}, {"name": "Curtain", "desc": "Curtains", "amount": 60000, "row": 60, "note": "At actual (indicative, not in total)"}, {"name": "Sofa", "desc": "Sofa", "amount": 60000, "row": 61, "note": "At actual (indicative, not in total)"}, {"name": "Dinning table", "desc": "Dinning table", "amount": 40000, "row": 62, "note": "At actual (indicative, not in total)"}, {"name": "Lights fixtures", "desc": "Lights fixtures", "amount": 35000, "row": 63, "note": "At actual (indicative, not in total)"}], "total": 1071666.67}, "4BHK": {"sections": [{"name": "Foyer", "lines": [{"id": "4sta6", "sr": "1", "item": "Safety Door", "desc": "Made in Blockboard & laminate with standard hardware, lock and jaali (1X4)", "basis": "sq ft", "qty": 21, "rate": 1217.94871795, "amount": 25576.923077, "sheet_total": 25576.92, "row": 6, "uses_area": true, "J": 1, "I": 21}, {"id": "4sta7", "sr": "", "item": "Safety Door", "desc": "Door frame", "basis": "sq ft", "qty": 21, "rate": 576.92307692, "amount": 12115.384615, "sheet_total": 12115.38, "row": 7, "uses_area": true, "J": 1, "I": 21}, {"id": "4sta8", "sr": "2", "item": "Panelling", "desc": "Paneling made in ply & laminate", "basis": "sq ft", "qty": 24, "rate": 769.23076923, "amount": 18461.538462, "sheet_total": 18461.54, "row": 8, "uses_area": true, "J": 1, "I": 24}, {"id": "4sta9", "sr": "3", "item": "Shoe rack", "desc": "Made in ply & laminate", "basis": "sq ft", "qty": 7.5, "rate": 1602.56410256, "amount": 12019.230769, "sheet_total": 12019.23, "row": 9, "uses_area": true, "J": 1, "I": 7.5}]}, {"name": "Living & Dining", "lines": [{"id": "4sta11", "sr": "1", "item": "TV Unit", "desc": "Floating Drawers", "basis": "sq ft", "qty": 7.5, "rate": 1923.07692308, "amount": 14423.076923, "sheet_total": 14423.08, "row": 11, "uses_area": true, "J": 1, "I": 7.5}, {"id": "4sta12", "sr": "", "item": "TV Unit", "desc": "Paneling for TV unit (Laminate finish)", "basis": "sq ft", "qty": 36, "rate": 769.23076923, "amount": 27692.307692, "sheet_total": 27692.31, "row": 12, "uses_area": true, "J": 1, "I": 36}, {"id": "4sta13", "sr": "2", "item": "Mandir", "desc": "Made in ply & laminate", "basis": "sq ft", "qty": 12, "rate": 1602.56410256, "amount": 19230.769231, "sheet_total": 19230.77, "row": 13, "uses_area": true, "J": 1, "I": 12}, {"id": "4sta14", "sr": "", "item": "Mandir", "desc": "CNC Cut Acrylic Jali on back side", "basis": "sq ft", "qty": 6, "rate": 961.53846154, "amount": 5769.230769, "sheet_total": 5769.23, "row": 14, "uses_area": true, "J": 1, "I": 6}]}, {"name": "Kitchen", "lines": [{"id": "4sta16", "sr": "1", "item": "Tandem Trolleys", "desc": "Tandem Drawers without Accessories; Tandem Drawer 1; Tandem Drawer 2; Tandem Drawer 3; Tandem Drawer 4; Tandem Drawer 5", "basis": "nos", "qty": 5, "rate": 8333.33333333, "amount": 41666.666667, "sheet_total": 35750, "row": 16, "uses_area": false, "J": 5, "I": null}, {"id": "4sta22", "sr": "2", "item": "Undercounter storage", "desc": "Undercounter storage - Boxing", "basis": "sq ft", "qty": 35, "rate": 1602.56410256, "amount": 56089.74359, "sheet_total": 56089.74, "row": 22, "uses_area": true, "J": 1, "I": 35}, {"id": "4sta23", "sr": "3", "item": "Overhead above platform", "desc": "Overhead unit -storage", "basis": "sq ft", "qty": 22, "rate": 1602.56410256, "amount": 35256.410256, "sheet_total": 35256.41, "row": 23, "uses_area": true, "J": 1, "I": 22}, {"id": "4sta24", "sr": "", "item": "Overhead above platform", "desc": "Loft above overhead (Frame and shutter)", "basis": "sq ft", "qty": 28, "rate": 1217.94871795, "amount": 34102.564103, "sheet_total": 34102.56, "row": 24, "uses_area": true, "J": 1, "I": 28}]}, {"name": "Dry Balcony", "lines": [{"id": "4sta26", "sr": "1", "item": "Overhead Storage", "desc": "Overhead Storage above Washing machine - Boxing", "basis": "sq ft", "qty": 4, "rate": 1602.56410256, "amount": 6410.25641, "sheet_total": 6410.26, "row": 26, "uses_area": true, "J": 1, "I": 4}]}, {"name": "Parents Bedroom", "lines": [{"id": "4sta28", "sr": "1", "item": "Queen Size bed", "desc": "Queen Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 32.5, "rate": 1410.25641026, "amount": 45833.333333, "sheet_total": 45833.33, "row": 28, "uses_area": true, "J": 1, "I": 32.5}, {"id": "4sta29", "sr": "", "item": "Queen Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 12.5, "rate": 961.53846154, "amount": 12019.230769, "sheet_total": 12019.23, "row": 29, "uses_area": true, "J": 1, "I": 12.5}, {"id": "4sta30", "sr": "2", "item": "Side Table", "desc": "", "basis": "nos", "qty": 1, "rate": 7692.30769231, "amount": 7692.307692, "sheet_total": 7692.31, "row": 30, "uses_area": false, "J": 1, "I": 3}, {"id": "4sta31", "sr": "3", "item": "Wardrobe", "desc": "Openable-Standard Module", "basis": "sq ft", "qty": 42, "rate": 1602.56410256, "amount": 67307.692308, "sheet_total": 67307.69, "row": 31, "uses_area": true, "J": 1, "I": 42}, {"id": "4sta32", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 12, "rate": 1217.94871795, "amount": 14615.384615, "sheet_total": 14615.38, "row": 32, "uses_area": true, "J": 1, "I": 12}, {"id": "4sta33", "sr": "4", "item": "Mirror", "desc": "Mirror on Wall", "basis": "sq ft", "qty": 8, "rate": 576.92307692, "amount": 4615.384615, "sheet_total": 4615.38, "row": 33, "uses_area": true, "J": 1, "I": 8}]}, {"name": "Kid's Bedroom", "lines": [{"id": "4sta35", "sr": "1", "item": "Queen Size bed", "desc": "Queen Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 30, "rate": 1410.25641026, "amount": 42307.692308, "sheet_total": 42307.69, "row": 35, "uses_area": true, "J": 1, "I": 30}, {"id": "4sta36", "sr": "", "item": "Queen Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 10, "rate": 961.53846154, "amount": 9615.384615, "sheet_total": 9615.38, "row": 36, "uses_area": true, "J": 1, "I": 10}, {"id": "4sta37", "sr": "2", "item": "Wardrobe", "desc": "Openable wardrobe-Standard Module", "basis": "sq ft", "qty": 35, "rate": 1602.56410256, "amount": 56089.74359, "sheet_total": 56089.74, "row": 37, "uses_area": true, "J": 1, "I": 35}, {"id": "4sta38", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 10, "rate": 1217.94871795, "amount": 12179.487179, "sheet_total": 12179.49, "row": 38, "uses_area": true, "J": 1, "I": 10}, {"id": "4sta39", "sr": "3", "item": "Study table", "desc": "Floating Drawers", "basis": "sq ft", "qty": 6, "rate": 1923.07692308, "amount": 11538.461538, "sheet_total": 11538.46, "row": 39, "uses_area": true, "J": 1, "I": 6}, {"id": "4sta40", "sr": "", "item": "Study table", "desc": "Overhead unit", "basis": "sq ft", "qty": 6, "rate": 1602.56410256, "amount": 9615.384615, "sheet_total": 9615.38, "row": 40, "uses_area": true, "J": 1, "I": 6}]}, {"name": "Master Bedroom", "lines": [{"id": "4sta42", "sr": "1", "item": "King Size bed", "desc": "King Size bed with Hydraulic fitting.", "basis": "sq ft", "qty": 39, "rate": 1410.25641026, "amount": 55000.0, "sheet_total": 55000, "row": 42, "uses_area": true, "J": 1, "I": 39}, {"id": "4sta43", "sr": "", "item": "King Size bed", "desc": "Cushioned Bed Back", "basis": "sq ft", "qty": 15, "rate": 961.53846154, "amount": 14423.076923, "sheet_total": 14423.08, "row": 43, "uses_area": true, "J": 1, "I": 15}, {"id": "4sta44", "sr": "2", "item": "Side table", "desc": "Side Table", "basis": "nos", "qty": 2, "rate": 7692.30769231, "amount": 15384.615385, "sheet_total": 15384.62, "row": 44, "uses_area": false, "J": 2, "I": 3}, {"id": "4sta45", "sr": "3", "item": "Wardrobe", "desc": "Openable wardrobe -Standard Module", "basis": "sq ft", "qty": 42, "rate": 1602.56410256, "amount": 67307.692308, "sheet_total": 67307.69, "row": 45, "uses_area": true, "J": 1, "I": 42}, {"id": "4sta46", "sr": "", "item": "Wardrobe", "desc": "Loft frame and shutter", "basis": "sq ft", "qty": 12, "rate": 1217.94871795, "amount": 14615.384615, "sheet_total": 14615.38, "row": 46, "uses_area": true, "J": 1, "I": 12}, {"id": "4sta47", "sr": "4", "item": "Mirror", "desc": "Mirror on Wall", "basis": "sq ft", "qty": 8, "rate": 576.92307692, "amount": 4615.384615, "sheet_total": 4615.38, "row": 47, "uses_area": true, "J": 1, "I": 8}]}, {"name": "Bathroom", "lines": [{"id": "4sta49", "sr": "1", "item": "Vanity storage", "desc": "Frame & shutters Storage Below Basin Counter", "basis": "sq ft", "qty": 12, "rate": 1602.56410256, "amount": 19230.769231, "sheet_total": 19230.77, "row": 49, "uses_area": true, "J": 3, "I": 4}]}, {"name": "Others", "lines": [{"id": "4sta51", "sr": "1", "item": "False Ceiling (excluding exterior and bathrooms)", "desc": "Plain Minimal False Ceiling.This is budgetary and will change as per final designs.", "basis": "sq ft", "qty": 800, "rate": 83.33333333, "amount": 66666.666667, "sheet_total": 66666.67, "row": 51, "uses_area": true, "J": 1, "I": 800}, {"id": "4sta52", "sr": "2", "item": "Electrical Labour", "desc": "Electrical Labour [Considered basic points ONLY] This is budgetary and will change as per final designs and number of points", "basis": "lump sum", "qty": 1, "rate": 83333.33333333, "amount": 83333.333333, "sheet_total": 83333.33, "row": 52, "uses_area": false, "J": null, "I": null}, {"id": "4sta54", "sr": "4", "item": "Painting (excluding exterior and bathrooms)", "desc": "Ceiling (Tractor Emulsion). This is budgetary and will change as per actual area", "basis": "sq ft", "qty": 1000, "rate": 23.07692308, "amount": 23076.923077, "sheet_total": 23076.92, "row": 54, "uses_area": true, "J": 1, "I": 1000}, {"id": "4sta55", "sr": "", "item": "Painting (excluding exterior and bathrooms)", "desc": "Walls (Luster Paint- oil based). This is budgetary and will change as per actual area", "basis": "sq ft", "qty": 2500, "rate": 32.05128205, "amount": 80128.205128, "sheet_total": 80128.21, "row": 55, "uses_area": true, "J": 1, "I": 2500}, {"id": "4sta56", "sr": "5", "item": "Miscellanous", "desc": "Waste management (upto 4 trips),Transportation, Material Handling.", "basis": "nos", "qty": 1, "rate": 25641.02564103, "amount": 25641.025641, "sheet_total": 20000, "row": 56, "uses_area": false, "J": 1, "I": null}]}, {"name": "Additional space (approximate)", "lines": [{"id": "extra4", "sr": "", "item": "Additional bedroom and living space", "desc": "Approximate allowance for a 4 BHK home, based on the difference between our 2 BHK and 3 BHK standard packages.", "basis": "lump sum", "qty": 1, "rate": 250897.44, "amount": 250897.44, "row": 0}]}], "atActual": [{"name": "Electrical Fittings", "desc": "Electrical Fittings", "amount": null, "row": 53, "note": "At actual"}, {"name": "Curtain", "desc": "Curtains", "amount": 60000, "row": 60, "note": "At actual (indicative, not in total)"}, {"name": "Sofa", "desc": "Sofa", "amount": 60000, "row": 61, "note": "At actual (indicative, not in total)"}, {"name": "Dinning table", "desc": "Dinning table", "amount": 40000, "row": 62, "note": "At actual (indicative, not in total)"}, {"name": "Lights fixtures", "desc": "Lights fixtures", "amount": 35000, "row": 63, "note": "At actual (indicative, not in total)"}], "total": 1322564.11}, "terms": ["GST shall be applicable and is exclusive of the base price above.", "This is preliminary budget based on agreed concepts in pre-sales stage, Final cost & time may change in design stage based on changes in concepts, design & selections", "All Wardrobe internal modules are standard. Extra Drawers or Pullouts will be at the rate of 4500 each", "A 10% coordination fee is applicable on all At actuals or any newly procured items.", "Any Item not mentioned in the above quotation shall be considered out of scope", "Electrical fittings will be at actual depends upon choice", "Designer Handles will be at actual", "Deep Clean is at actual", "After installation of any glass & mirror on site, after checking & approval from client, we will not take any further responsibility of any kind damage", "Painting - Bathrooms Ceiling & Exterior ( Balcony , Terrace , etc ) is not included in the quotation.", "This quotation is valid only for 30 days", "Material Used:", "Plywood - ISI 303/710 marked MR/BWR/BWP Grade.", "Laminate : Laminate upto 1700 per sheet", "Internal Laminates: 1mm sheet upto 450 per sheet", "Hardware's: Kitchen Tandems - Hettich brand . Chanels and Hinges - Onyx or similar brand in soft close", "Paint: Asian Paints with Birla Lambi/Putti, 1 coat of Primer and paint coat.", "Wires and Switches: Polycab/Finolax and Legrand Switches", "WallPaper and Texture Paint: At Actual", "Wardrobe internal: Current Price of Wardrobe internal is based on standard configuration. Pullouts are to be costed on actual numbers"]};
+    // Web3Forms access key: safe to publish; emails go to the address the key is registered to.
+    var WEB3FORMS_ACCESS_KEY = '29e00c1c-ff90-4888-9c0b-312dda7decc6';
+
+    function formatINR(n) { return Math.round(n).toLocaleString('en-IN'); }
+    function escHtml(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+
+    // Sends one enquiry by email. Throws if it fails.
+    async function sendEnquiry(fields) {
+      var payload = Object.assign({ access_key: WEB3FORMS_ACCESS_KEY }, fields);
+      var res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      var data = await res.json().catch(function () { return {}; });
+      if (!res.ok || !data.success) { throw new Error(data.message || 'Enquiry could not be sent'); }
+      return data;
+    }
+
+    (function () {
+      var wrap = document.getElementById('quote-panel-wrap');
+      var panel = document.getElementById('quote-panel');
+      var backdrop = document.getElementById('quote-backdrop');
+      var closeBtn = document.getElementById('quote-close');
+      var resetBtn = document.getElementById('boq-reset');
+      var sectionsEl = document.getElementById('boq-sections');
+      var totalEl = document.getElementById('boq-total');
+      var atEl = document.getElementById('boq-atactual');
+      var termsEl = document.getElementById('boq-terms');
+      var form = document.getElementById('quote-form-slide');
+      var submitBtn = document.getElementById('quote-submit');
+      var status = document.getElementById('quote-status');
+      var lastFocus = null;
+
+      // Customer choices per home size: state[bhk][lineId] = { on, qty }
+      var state = { '2BHK': {}, '3BHK': {}, '4BHK': {} };
+      var current = '3BHK';
+
+      function getState(bhk, line) {
+        var s = state[bhk][line.id];
+        if (!s) { s = state[bhk][line.id] = { on: true, qty: line.qty }; }
+        return s;
+      }
+      function lineAmount(bhk, line) {
+        var s = getState(bhk, line);
+        return s.on ? s.qty * line.rate : 0;
+      }
+      function sectionTotal(bhk, sec) {
+        return sec.lines.reduce(function (t, l) { return t + lineAmount(bhk, l); }, 0);
+      }
+      function bhkTotal(bhk) {
+        return BOQ[bhk].sections.reduce(function (t, s) { return t + sectionTotal(bhk, s); }, 0);
+      }
+      function findLine(bhk, id) {
+        var found = null;
+        BOQ[bhk].sections.forEach(function (sec) {
+          sec.lines.forEach(function (l) { if (l.id === id) found = l; });
+        });
+        return found;
+      }
+
+      function renderSections() {
+        var bhk = current;
+        var html = '';
+        BOQ[bhk].sections.forEach(function (sec, si) {
+          html += '<details open class="border border-gray-200 rounded-lg mb-3 overflow-hidden">';
+          html += '<summary class="flex justify-between items-center p-3 bg-neutral-50 cursor-pointer font-semibold text-gray-900">';
+          html += '<span>' + escHtml(sec.name) + '</span></summary>';
+          html += '<div class="divide-y divide-gray-100">';
+          sec.lines.forEach(function (l) {
+            var s = getState(bhk, l);
+            var isLump = l.basis === 'lump sum';
+            html += '<div class="flex gap-3 p-3 items-start' + (s.on ? '' : ' opacity-50') + '" data-row="' + l.id + '">';
+            html += '<input type="checkbox" class="mt-1 h-4 w-4 accent-red-600" data-on="' + l.id + '"' + (s.on ? ' checked' : '') + ' aria-label="Include ' + escHtml(l.item) + '">';
+            html += '<div class="flex-1 min-w-0"><p class="font-medium text-gray-900">' + escHtml(l.item) + '</p>';
+            if (l.desc) { html += '<p class="text-xs text-gray-600">' + escHtml(l.desc) + '</p>'; }
+            html += '</div>';
+            html += '<div class="w-28 text-right shrink-0">';
+            if (isLump) {
+              html += '<p class="text-xs text-gray-600">Lump sum</p>';
+            } else {
+              html += '<input type="number" min="0" step="any" class="w-20 px-2 py-1 border border-gray-300 rounded text-right" value="' + s.qty + '" data-qty="' + l.id + '" aria-label="Quantity for ' + escHtml(l.item) + '">';
+              html += '<p class="text-xs text-gray-500">' + escHtml(l.basis) + '</p>';
+            }
+            html += '</div>';
+            html += '</div>';
+          });
+          html += '</div></details>';
+        });
+        sectionsEl.innerHTML = html;
+
+        atEl.innerHTML = BOQ[bhk].atActual.map(function (a) {
+          var amt = 'At actual';
+          return '<li class="flex justify-between gap-4"><span>' + escHtml(a.name) + '</span><span class="boq-atamt text-gray-600 whitespace-nowrap">' + amt + '</span></li>';
+        }).join('');
+        totalEl.textContent = formatINR(bhkTotal(bhk));
+      }
+
+      // Updates the total in place, so typing does not lose focus
+      function refreshAmounts() {
+        var bhk = current;
+        BOQ[bhk].sections.forEach(function (sec, si) {
+          sec.lines.forEach(function (l) {
+            var rowEl = sectionsEl.querySelector('[data-row="' + l.id + '"]');
+            if (rowEl) { rowEl.classList.toggle('opacity-50', !getState(bhk, l).on); }
+          });
+        });
+        totalEl.textContent = formatINR(bhkTotal(bhk));
+      }
+
+      sectionsEl.addEventListener('change', onItemChange);
+      sectionsEl.addEventListener('input', onItemChange);
+      function onItemChange(e) {
+        var t = e.target;
+        var id = t.getAttribute('data-on') || t.getAttribute('data-qty');
+        if (!id) { return; }
+        var line = findLine(current, id);
+        if (!line) { return; }
+        var s = getState(current, line);
+        if (t.hasAttribute('data-on')) { s.on = t.checked; }
+        if (t.hasAttribute('data-qty')) {
+          var v = parseFloat(t.value);
+          s.qty = (isFinite(v) && v >= 0) ? v : 0;
+        }
+        refreshAmounts();
+      }
+
+      document.querySelectorAll('input[name="boq-bhk"]').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          if (radio.checked) { current = radio.value; renderSections(); }
+        });
+      });
+      resetBtn.addEventListener('click', function () {
+        state[current] = {};
+        renderSections();
+      });
+
+      var locationEl = document.getElementById('quote-location');
+      var locationOtherWrap = document.getElementById('quote-location-other-wrap');
+      var locationDetail = document.getElementById('quote-location-detail');
+      function isOtherLocation(v) { return v === 'Other Pune' || v === 'Outside Pune'; }
+      function syncLocationOther() {
+        var show = isOtherLocation(locationEl.value);
+        locationOtherWrap.classList.toggle('hidden', !show);
+        locationDetail.required = show;
+        if (!show) { locationDetail.value = ''; }
+      }
+      locationEl.addEventListener('change', syncLocationOther);
+
+      termsEl.innerHTML = BOQ.terms.map(function (t) { return '<li>' + escHtml(t) + '</li>'; }).join('');
+
+      function openQuote() {
+        lastFocus = document.activeElement;
+        wrap.classList.remove('hidden');
+        wrap.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        requestAnimationFrame(function () { panel.classList.remove('translate-x-full'); });
+      }
+      function closeQuote() {
+        panel.classList.add('translate-x-full');
+        wrap.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        setTimeout(function () { wrap.classList.add('hidden'); }, 300);
+        if (lastFocus) { lastFocus.focus({ preventScroll: true }); }
+      }
+
+      // Every link to #get-a-quote opens this pop-up instead of jumping on the page
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest ? e.target.closest('a[href="#get-a-quote"]') : null;
+        if (link) { e.preventDefault(); openQuote(); }
+      });
+      closeBtn.addEventListener('click', closeQuote);
+      backdrop.addEventListener('click', closeQuote);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !wrap.classList.contains('hidden')) { closeQuote(); }
+      });
+
+      renderSections();
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (form.querySelector('input[name="botcheck"]').checked) { return; }
+
+        var bhk = current;
+        var name = document.getElementById('quote-name').value.trim();
+        var email = document.getElementById('quote-email').value.trim();
+        var phone = document.getElementById('quote-phone').value.trim();
+        var location = document.getElementById('quote-location').value;
+        var locationDetail = document.getElementById('quote-location-detail').value.trim();
+        if (isOtherLocation(location)) {
+          location = location + ': ' + locationDetail;
+          if (!locationDetail) {
+            status.className = 'text-sm text-red-600';
+            status.textContent = 'Please mention your area or city.';
+            return;
+          }
+        }
+        document.getElementById('boq-estimate').classList.remove('hidden');
+        var note = document.getElementById('quote-message').value.trim();
+        var total = bhkTotal(bhk);
+
+        var rows = [];
+        var rule = '------------------------------------------------------------';
+        rows.push('HOME SIZE: ' + bhk);
+        rows.push('LOCATION: ' + location);
+        rows.push('APPROXIMATE TOTAL (before GST): Rs ' + formatINR(total));
+        rows.push('');
+        rows.push('BOQ (same order and columns as the standard BOQ)');
+        rows.push('Sr | Item | Description | Qty | Client rate | Amount');
+        rows.push(rule);
+        var unticked = [];
+        BOQ[bhk].sections.forEach(function (sec) {
+          var secLines = [];
+          sec.lines.forEach(function (l) {
+            var st = getState(bhk, l);
+            if (!st.on) { unticked.push(sec.name + ': ' + (l.sr || '-') + '. ' + l.item + (l.desc ? ' (' + l.desc + ')' : '')); return; }
+            var isLump = l.basis === 'lump sum';
+            var qty = isLump ? 'Lump sum' : st.qty + ' ' + l.basis;
+            var rate = isLump ? 'Lump sum' : 'Rs ' + formatINR(l.rate) + ' per ' + l.basis;
+            secLines.push((l.sr || '-') + ' | ' + l.item + (l.desc ? ' | ' + l.desc : ' | ') + ' | ' + qty + ' | ' + rate + ' | Rs ' + formatINR(lineAmount(bhk, l)));
+          });
+          if (secLines.length) {
+            rows.push(sec.name.toUpperCase());
+            rows = rows.concat(secLines);
+            rows.push('Room subtotal: Rs ' + formatINR(sectionTotal(bhk, sec)));
+            rows.push('');
+          }
+        });
+        rows.push(rule);
+        rows.push('TOTAL INCLUDED (before GST): Rs ' + formatINR(total));
+        rows.push('');
+        rows.push('UNTICKED ITEMS (not in total):');
+        rows = rows.concat(unticked.length ? unticked.map(function (t) { return '- ' + t; }) : ['- none']);
+        rows.push('');
+        rows.push('AT-ACTUAL ITEMS (charged at actual cost, not in total):');
+        rows = rows.concat(BOQ[bhk].atActual.map(function (a) {
+          return '- ' + a.name + ': ' + (a.amount == null ? 'at actual' : 'indicative Rs ' + formatINR(a.amount) + ' (at actual)');
+        }));
+        rows.push('');
+        rows.push('CLIENT NOTE: ' + (note || '(none)'));
+        var summary = rows.join('\n');
+
+        submitBtn.disabled = true;
+        status.className = 'text-sm';
+        status.textContent = 'Sending your enquiry...';
+        try {
+          await sendEnquiry({
+            subject: 'Quote enquiry: ' + bhk + ' from ' + name,
+            from_name: 'U&I Spaces website',
+            name: name,
+            email: email,
+            phone: phone,
+            location: location,
+            home_size: bhk,
+            approximate_quote: 'Rs ' + formatINR(total) + ' before GST',
+            message: summary
+          });
+          status.textContent = 'Thank you, ' + name + '. Your enquiry has been sent and our team will contact you soon.';
+          form.reset();
+          syncLocationOther();
+        } catch (err) {
+          status.className = 'text-sm text-red-600';
+          status.textContent = 'We could not send your enquiry just now. Please try again, or call 9822622667 or WhatsApp us.';
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+    })();
+  </script>
 </body>
 
 </html>
