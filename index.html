@@ -3524,27 +3524,46 @@
         var note = document.getElementById('quote-message').value.trim();
         var total = bhkTotal(bhk);
 
-        var included = [];
+        var rows = [];
+        var rule = '------------------------------------------------------------';
+        rows.push('HOME SIZE: ' + bhk);
+        rows.push('LOCATION: ' + location);
+        rows.push('APPROXIMATE TOTAL (before GST): Rs ' + formatINR(total));
+        rows.push('');
+        rows.push('BOQ (same order and columns as the standard BOQ)');
+        rows.push('Sr | Item | Description | Qty | Client rate | Amount');
+        rows.push(rule);
         var unticked = [];
         BOQ[bhk].sections.forEach(function (sec) {
+          var secLines = [];
           sec.lines.forEach(function (l) {
-            var s = getState(bhk, l);
-            var qtyText = l.basis === 'lump sum' ? 'lump sum' : s.qty + ' ' + l.basis;
-            var row = sec.name + ' | ' + l.item + (l.desc ? ' (' + l.desc + ')' : '') + ': ' + qtyText + ' = Rs ' + formatINR(lineAmount(bhk, l));
-            if (s.on) { included.push('- ' + row); } else { unticked.push('- ' + row); }
+            var st = getState(bhk, l);
+            if (!st.on) { unticked.push(sec.name + ': ' + (l.sr || '-') + '. ' + l.item + (l.desc ? ' (' + l.desc + ')' : '')); return; }
+            var isLump = l.basis === 'lump sum';
+            var qty = isLump ? 'Lump sum' : st.qty + ' ' + l.basis;
+            var rate = isLump ? 'Lump sum' : 'Rs ' + formatINR(l.rate) + ' per ' + l.basis;
+            secLines.push((l.sr || '-') + ' | ' + l.item + (l.desc ? ' | ' + l.desc : ' | ') + ' | ' + qty + ' | ' + rate + ' | Rs ' + formatINR(lineAmount(bhk, l)));
           });
+          if (secLines.length) {
+            rows.push(sec.name.toUpperCase());
+            rows = rows.concat(secLines);
+            rows.push('Room subtotal: Rs ' + formatINR(sectionTotal(bhk, sec)));
+            rows.push('');
+          }
         });
-        var atLines = BOQ[bhk].atActual.map(function (a) {
-          return '- ' + a.name + ': ' + (a.amount == null ? 'at actual' : 'Rs ' + formatINR(a.amount) + ' (at actual, not in total)');
-        });
-        var summary =
-          'HOME SIZE: ' + bhk + '\n' +
-          'LOCATION: ' + location + '\n' +
-          'APPROXIMATE TOTAL (before GST): Rs ' + formatINR(total) + '\n\n' +
-          'INCLUDED ITEMS:\n' + included.join('\n') + '\n\n' +
-          'UNTICKED ITEMS:\n' + (unticked.length ? unticked.join('\n') : '- none') + '\n\n' +
-          'AT-ACTUAL ITEMS (not in total):\n' + atLines.join('\n') + '\n\n' +
-          'CLIENT NOTE: ' + (note || '(none)');
+        rows.push(rule);
+        rows.push('TOTAL INCLUDED (before GST): Rs ' + formatINR(total));
+        rows.push('');
+        rows.push('UNTICKED ITEMS (not in total):');
+        rows = rows.concat(unticked.length ? unticked.map(function (t) { return '- ' + t; }) : ['- none']);
+        rows.push('');
+        rows.push('AT-ACTUAL ITEMS (charged at actual cost, not in total):');
+        rows = rows.concat(BOQ[bhk].atActual.map(function (a) {
+          return '- ' + a.name + ': ' + (a.amount == null ? 'at actual' : 'indicative Rs ' + formatINR(a.amount) + ' (at actual)');
+        }));
+        rows.push('');
+        rows.push('CLIENT NOTE: ' + (note || '(none)'));
+        var summary = rows.join('\n');
 
         submitBtn.disabled = true;
         status.className = 'text-sm';
